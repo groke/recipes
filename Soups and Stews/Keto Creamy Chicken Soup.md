@@ -22,7 +22,7 @@
 - 1 T dried parsley
 - 2 large bay leaves
 - 1 1/2 t Herbs of Provence
-- 1/4 t garlic powder or 1 t. chopped garlic (i use garlic
+- 1/4 t garlic powder or 1 t. chopped garlic
 - 3 cups rotisserie chicken - cubed or shredded and cooked
 
 ## Directions

@@ -9,10 +9,10 @@
 - 2 cups cooked chicken cut into chunks
 - 2 cups diced ham
 - 1 box Stuffing Mix
-- 1 cup shredded swiss cheese (I used 2 percent milk swiss
+- 1 cup shredded swiss cheese (2% milk Swiss works)
 - 1/4 cup reduced fat shredded cheddar
 - 1 cup non fat milk
-- 1 can cream of chicken soup (I used fat free cream of mu
+- 1 can cream of chicken soup (fat-free works)
 - 1 tsp. salt
 - 1 tsp. pepper
 

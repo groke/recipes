@@ -7,7 +7,7 @@
 ## Ingredients
 
 - 2 pounds pork shoulder
-- 1/2 cup freshly squeezed orange juice (about 1 large orang
+- 1/2 cup freshly squeezed orange juice (about 1 large orange)
 - 1/4 cup freshly squeezed lime juice (about 1 large lime)
 - 7 cloves garlic (whole intact)
 - 1/2 tablespoon kosher salt
