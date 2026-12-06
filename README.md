@@ -1,6 +1,6 @@
 # Recipes
 
-187 recipes.
+188 recipes.
 
 ## Appetizers
 
@@ -102,6 +102,7 @@
 - [Baked Sweet & Sour Chicken](<Main Dishes/Baked Sweet & Sour Chicken.md>)
 - [Balsamic Thyme Chicken](<Main Dishes/Balsamic Thyme Chicken.md>)
 - [Bang Bang Chicken](<Main Dishes/Bang Bang Chicken.md>)
+- [Butter Chicken](<Main Dishes/Butter Chicken.md>)
 - [Cafe Rio Chicken](<Main Dishes/Cafe Rio Chicken.md>)
 - [Carne Asada](<Main Dishes/Carne Asada.md>)
 - [Chicken Parmigiana](<Main Dishes/Chicken Parmigiana.md>)
