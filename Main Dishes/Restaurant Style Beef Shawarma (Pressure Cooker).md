@@ -1,0 +1,40 @@
+# Restaurant Style Beef Shawarma (Pressure Cooker)
+
+![Restaurant Style Beef Shawarma (Pressure Cooker)](<Restaurant Style Beef Shawarma (Pressure Cooker).jpg>)
+
+**Serves:** 8 · **Prep:** 30 min · **Cook:** 30 min · **Total:** 30 min
+
+**Source:** <http://littlespicejar.com/beef-shawarma/>
+
+## Ingredients
+
+- 2.5 pound beef chuck (trimmed of excess fat)
+- 4-5 clove garlic
+- 3 tablespoons homemade shawarma seasoning
+- 1/2 teaspoon salt
+- 4 tablespoons white vinegar divided
+- 2 tablespoons olive oil divided
+- 1 cup beef broth
+- 8 pitas
+- 1 clove garlic crushed
+- 1/4 cup Mayonnaise
+- 2 tomatoes sliced thin
+- 1 onion sliced (optional)
+- Pickles Sliced lengthwise (optional)
+
+## Directions
+
+1. Take the beef chuck roast and using a small paring knife, made 4-5 small ‘x’ marks into the meat. Take the garlic cloves and insert one into each of the ‘x’ marks pushing them in as deep as it’ll go.
+2. Combine the shawarma seasoning, salt, 2 tablespoons of vinegar, and 1 tablespoon of olive oil in a small bowl. Massage this paste onto the meat evenly on all sides. Cover and refrigerate for at least 8 hours and ideally for 24 hours.
+3. When you’re ready to cook, add the remaining tablespoon of oil to the instant pot on the sauté setting or in a regular pressure cooker. Sear the meat for about 6-8 minutes turning as require to brown all sides. Add the beef broth and the remaining 2 tablespoons of vinegar to the instant pot. Cover and hit the ‘beef/stew’ button and let cook for 60-65 minutes depending on the thickness of the meat (mine took exactly 65 minutes). Allow the pressure to release naturally or turn to the ‘vent’ setting if you’re impatient like me.
+4. Shred the meat using two forks. If you don’t want to crisp up the outside, let the meat rest for 10 minutes in the juices. If you want it crisp, preheat the broiler and spray a baking sheet with nonstick spray. Add the shredded meat in a single layer to the baking sheet drizzle in 1/4 cup of the juices and place under the broiler for 5-7 minutes keeping any eye on it and tossing with tongs after 2-3 minutes. The idea it to crisp *just* the outside.
+5. Blend mayo and garlic to make sauce.
+6. Serve on Pita with sauce and sliced tomatoes, onion and pickles.
+7. NOTES:
+8. Round bottom roast would be a good substitute for chuck roast.
+9. Freeze the leftover meat in zip top bags or make bowls out of them!
+10. This would also work in the slow cooker. I would sear the meat in a deep skillet and then pop it all into a slow cooker on the low setting for 6-8 hours or until the meat shreds easily with two forks. You could make it on high as well but the meat probably won’t be as tender.
+
+---
+
+BigOven: <https://www.bigoven.com/recipe/restaurant-style-beef-shawarma-pressure-cooker/2035580>
