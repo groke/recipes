@@ -34,7 +34,7 @@ Match the existing files. `Main Dishes/Chicken Shawarma.md` is a good model. Lay
 
 ![Title](<Title.jpg>)          ← only if a photo is saved (step 6)
 
-Optional one-line description (only if the source has one).
+Optional one-line description, in your own words (only if the source has one).
 
 **Cuisine:** Thai · **Serves:** 4 · **Prep:** 15 min · **Cook:** 30 min · **Total:** 45 min
 
@@ -42,12 +42,12 @@ Optional one-line description (only if the source has one).
 
 ## Ingredients
 
-- one bullet per ingredient, as written by the source
+- one bullet per ingredient, from the source
   (if the source groups them, use `### Dough`, `### Glaze` subheadings)
 
 ## Directions
 
-1. numbered steps, as written by the source
+1. numbered steps (see the wording rule below)
 
 ## Notes                         ← only if the source has a notes section
 
@@ -63,7 +63,8 @@ Subcategory: Cookies and Bars
 ````
 
 - `**Cuisine:**` is optional. `**Serves:**`, `**Prep:**`, `**Cook:**`, and `**Total:**` are always there. Use `0 min` when a time is unknown. Rising, chilling, and marinating time counts only toward Total.
-- Keep the source's wording in Ingredients and Directions. The grid holds the cleaned-up version.
+- **Wording:** for a URL, write the Directions and the description in your own words, shorter than the source, and keep every step, time, and temperature. A website's recipe text is the author's writing, so don't copy it word for word. Ingredient lists are plain facts: keep them close to the source, only tidying clutter such as doubled brackets. For pasted text, keep the user's own wording.
+- The grid holds the short, cleaned-up version of the steps.
 - Never add BigOven links. The user removed them on purpose.
 
 ## 5. Write the grid tree
@@ -77,7 +78,7 @@ How to turn a recipe into a tree:
 - **Step text:** short and imperative, like "Cream together", "Bake 375°F 8 min", or "Toss to coat". Put times and temperatures in the step.
 - **Hidden ingredients:** an ingredient that appears only in the directions (a garnish, a sauce item) becomes an ingredient row. Give no amount if the source gives none.
 - **Split ingredients:** if one ingredient is used in two places, split it into two rows ("3/4 cup sugar" and "rest of the sugar"). Each row feeds only one step.
-- **Tips:** sentences that are tips, serving ideas, or background ("doubled from the original", "serve with naan") go in the grid's `notes:` list, not in a step. Leave the Directions section as the source wrote it.
+- **Tips:** sentences that are tips, serving ideas, or background ("doubled from the original", "serve with naan") go in the grid's `notes:` list, not in a step. Don't remove them from the Directions section.
 - **Parts:** separate components (a sauce, a glaze, a filling) get their own part with an `id`. The part that uses them lists that id in a step's `with:`.
 - **Width:** a table can have at most 5 step columns, because a 6th runs off a printed page. If a chain of steps is longer, split it at a natural break (dough, filling) into a part with an `id`, and finish in a part that uses it.
 
