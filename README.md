@@ -1,6 +1,6 @@
 # Recipes
 
-188 recipes.
+187 recipes.
 
 ## Appetizers
 
@@ -65,7 +65,6 @@
 - [Lemon Cheesecake](<Desserts/Lemon Cheesecake.md>)
 - [Libby's Famous Pumpkin Pie](<Desserts/Libby's Famous Pumpkin Pie.md>)
 - [Molten Chocolate Cake](<Desserts/Molten Chocolate Cake.md>)
-- [Monster Cookies](<Desserts/Monster Cookies.md>)
 - [No Bake Cheesecake](<Desserts/No Bake Cheesecake.md>)
 - [No Bake Chocolate Lasagna](<Desserts/No Bake Chocolate Lasagna.md>)
 - [No Bake Cookies](<Desserts/No Bake Cookies.md>)
