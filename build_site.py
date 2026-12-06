@@ -78,6 +78,9 @@ def check(grid):
         if not steps:
             errors.append(f"{name}: no steps")
             continue
+        for ref in ingredients + [s["id"] for s in steps if s.get("id")]:
+            if ref in part_uses:
+                errors.append(f"{name}: '{ref}' is also a part id; rename one of them")
         uses = {i: 0 for i in ingredients}
         column = {}
         for n, s in enumerate(steps):

@@ -79,7 +79,7 @@ parts:
   - title: Chicken
     id: chicken
     ingredients:
-      - chicken: ½ kg (1.1 lbs) boneless chicken, 1-inch pieces
+      - pieces: ½ kg (1.1 lbs) boneless chicken, 1-inch pieces
       - lemon: ¾ to 1 Tbsp lemon juice
       - chili: ½ to ¾ tsp Kashmiri chili powder
       - salt: ¼ to ⅓ tsp salt
@@ -95,7 +95,7 @@ parts:
     steps:
       - id: first
         do: Toss; cover, rest 20 min
-        with: [chicken, lemon, chili, salt]
+        with: [pieces, lemon, chili, salt]
       - id: second
         do: Mix in; refrigerate 30 min to overnight; bring toward room temp
         with: [first, yogurt, methi, oil, turmeric, gg_paste, coriander, cumin, garam]
