@@ -15,6 +15,31 @@
 5. *For only ONE sheet of bacon, place sheet in center-most oven rack position and reduce time to 25 minutes total.
 6. *If NOT using THICK-SLICED bacon, reduce time to 15 minutes.
 
+## Grid
+
+```yaml
+setup:
+  - Set oven racks just above and just below center
+  - Preheat oven to 400°F
+  - Line two cookie sheets with parchment, 2 inches of overhang on all sides
+notes:
+  - The parchment holds most of the grease, so cleanup is easy. Let the grease cool and set before discarding.
+  - For only one sheet, use the center rack and bake 25 min total.
+  - If the bacon is not thick-sliced, reduce the time to 15 min.
+parts:
+  - ingredients:
+      - bacon: 2 lbs thick-sliced bacon
+    steps:
+      - id: arrange
+        do: Cover the sheets with strips; touching is fine, no overlapping
+        with: [bacon]
+      - id: bake
+        do: Bake both sheets 20 min; switch sheets; bake 15 min more
+        with: [arrange]
+      - do: Move at once to a paper-towel-lined plate
+        with: [bake]
+```
+
 ---
 
 Subcategory: Meat and Seafood

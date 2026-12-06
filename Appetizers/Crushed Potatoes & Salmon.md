@@ -30,6 +30,79 @@
 3. Prepare the toppings: Carefully flake the salmon fillets into small bite-size pieces. Fry the shallots: Separate the shallot slices into rings. Lightly dredge the rings in the flour. In a saute pan, heat 1/2 inch of olive oil to 350 degrees F. Fry the shallots for 2 to 3 minutes, until golden brown. Drain on paper towels and immediately season with kosher salt.
 4. To assemble, place a small dollop of vodka creme fraiche or sour cream on each piece of potato and top it with a piece of salmon. Garnish with the radish sprouts, chives and fried shallots. Season with fleur de sel and drizzle with a little extra-virgin olive oil. Cover and refrigerate if not serving immediately. Serve within two hours of finishing.
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 350°F
+notes:
+  - If using sour cream and no vodka, skip the vodka crème fraîche part.
+  - It's okay if the potato edges crack when pressed; they get extra crisp when fried.
+  - Cover and refrigerate if not serving right away. Serve within two hours.
+parts:
+  - title: Crushed potatoes
+    id: potatoes
+    ingredients:
+      - baby_potatoes: 1 1/2 lbs baby creamer or fingerling potatoes
+      - evoo: Extra-virgin olive oil
+      - salt: Kosher salt
+      - canola: Canola oil for frying
+      - salt_after: Kosher salt
+    steps:
+      - id: roast
+        do: Toss in a roasting pan; roast 30–35 min until soft; cool slightly
+        with: [baby_potatoes, evoo, salt]
+      - id: press
+        do: While warm, press each to about 3/4 inch thick, keeping it intact
+        with: [roast]
+      - id: fry
+        do: Fry in batches in 1/2 inch oil at 350°F, 5–6 min, until golden and crunchy; drain
+        with: [press, canola]
+      - do: Season
+        with: [fry, salt_after]
+  - title: Vodka crème fraîche
+    id: creme
+    ingredients:
+      - creme_fraiche: 1/2 cup crème fraîche or sour cream
+      - vodka: 2 Tbsp vodka (optional)
+      - salt: Kosher salt
+    steps:
+      - do: Whisk vigorously; season lightly; refrigerate until needed
+        with: [creme_fraiche, vodka, salt]
+  - title: Fried shallots
+    id: shallots
+    ingredients:
+      - shallot: 1 shallot, thinly sliced
+      - flour: 1/2 cup flour (or cornstarch for gluten-free)
+      - oil: Olive oil for shallow frying
+      - salt: Kosher salt
+    steps:
+      - id: rings
+        do: Separate into rings
+        with: [shallot]
+      - id: dredge
+        do: Dredge lightly
+        with: [rings, flour]
+      - do: Fry in 1/2 inch oil at 350°F, 2–3 min, until golden; drain; salt at once
+        with: [dredge, oil, salt]
+  - title: Assemble
+    ingredients:
+      - salmon: 8 oz smoked salmon, bones removed
+      - sprouts: Radish sprouts
+      - chives: Chopped fresh chives
+      - fleur: Fleur de sel
+      - evoo: Extra-virgin olive oil for drizzling
+    steps:
+      - id: flake
+        do: Flake into bite-size pieces
+        with: [salmon]
+      - id: top
+        do: Dollop crème fraîche on each potato; top with salmon
+        with: [potatoes, creme, flake]
+      - do: Garnish; season; drizzle
+        with: [top, sprouts, chives, shallots, fleur, evoo]
+```
+
 ---
 
 Subcategory: Vegetable

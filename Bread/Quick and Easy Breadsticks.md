@@ -23,6 +23,46 @@
 3. Knead 5-6 times in bowl; place on floured countertop and roll out into 9x13-inch rectangle. Then, sprinkle 1/2 teaspoon garlic powder and 1/2 teaspoon salt in the melted butter before placing dough in the pan.
 4. Lay dough in pre-heated 9x13-inch pan, atop the melted butter/oil. Breadsticks may be sprinkled with parmesan cheese before baking. Cut into 1/2" strips. Bake at 425 degrees for 20 minutes.
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 425°F
+notes:
+  - No need to measure the milk; just add it gradually until there's enough.
+parts:
+  - ingredients:
+      - flour: 3 cups flour
+      - salt: 1 tsp salt
+      - baking_powder: 1 Tbsp baking powder
+      - milk: 3/4 to 1 cup milk
+      - garlic: 1 tsp garlic powder
+      - parsley: 1 Tbsp parsley flakes
+      - butter: 1/4 cup butter or margarine
+      - oil: 1 Tbsp oil
+      - garlic_top: 1/2 tsp garlic powder
+      - salt_top: 1/2 tsp salt
+      - parmesan: Parmesan cheese (optional)
+    steps:
+      - id: dry
+        do: Stir together
+        with: [flour, salt, baking_powder]
+      - id: dough
+        do: Add gradually, stirring until dough forms and leaves the sides of the bowl
+        with: [dry, milk]
+      - id: knead
+        do: Mix in; knead 5–6 times in the bowl; roll out to 9x13 on a floured counter
+        with: [dough, garlic, parsley]
+      - id: melt
+        do: Melt in a 9x13 pan in the oven as it heats; don't let it burn
+        with: [butter, oil]
+      - id: pan
+        do: Sprinkle into the melted butter
+        with: [melt, garlic_top, salt_top]
+      - do: Lay dough in the pan; sprinkle with Parmesan if you like; cut into 1/2-inch strips; bake 425°F 20 min
+        with: [knead, pan, parmesan]
+```
+
 ---
 
 Subcategory: Rolls and Buns

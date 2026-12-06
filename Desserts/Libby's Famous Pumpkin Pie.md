@@ -27,6 +27,45 @@ traditional American pie for Thanksgiving and Christmas
 7. Note: Do not freeze pie as this will cause the crust to separate from the filling.
 8. 3 1/2 tsp pumpkin pie spice may be substituted for the cinnamon, ginger, and cloves, however, the taste will be slightly different.
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 425°F
+notes:
+  - Don't freeze the pie; it makes the crust separate from the filling.
+  - 3 1/2 tsp pumpkin pie spice can replace the cinnamon, ginger and cloves, though the taste will be slightly different.
+parts:
+  - ingredients:
+      - sugar: 1 1/2 cups granulated sugar
+      - salt: 1 tsp salt
+      - cinnamon: 2 tsp ground cinnamon
+      - ginger: 1 tsp ground ginger
+      - cloves: 1/2 tsp ground cloves
+      - eggs: 4 large eggs
+      - pumpkin: 29 oz Libby's canned pumpkin
+      - evap: 24 oz (2 × 12 oz cans) evaporated milk
+      - shells: 2 unbaked 9-inch deep-dish pie shells
+    steps:
+      - id: spice
+        do: Mix in a small bowl
+        with: [sugar, salt, cinnamon, ginger, cloves]
+      - id: beat
+        do: Beat in a large bowl
+        with: [eggs]
+      - id: filling
+        do: Stir in
+        with: [beat, pumpkin, spice]
+      - id: milk
+        do: Gradually add
+        with: [filling, evap]
+      - id: bake
+        do: Pour into shells; bake 425°F 15 min, then 350°F 40–50 min until a knife near the center comes out clean
+        with: [milk, shells]
+      - do: Cool on wire racks 2 hr; serve or refrigerate
+        with: [bake]
+```
+
 ---
 
 Subcategory: Pies

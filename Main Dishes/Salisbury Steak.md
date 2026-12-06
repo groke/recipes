@@ -40,6 +40,67 @@ Great with mashed potatoes
 7. Great with mashed potatoes, peas and carrots, and broccoli and cheese.
 8. *Do not freeze the gravy! The texture will be like applesauce and will not smooth out. Preparing the patties ahead of time is okay.
 
+## Grid
+
+```yaml
+setup:
+  - Heat oven to 200°F to keep the patties warm
+notes:
+  - Great with mashed potatoes, peas and carrots, and broccoli and cheese.
+  - Do not freeze the gravy; it turns grainy like applesauce and won't smooth out. Making the patties ahead is fine.
+parts:
+  - title: Steaks
+    id: steaks
+    ingredients:
+      - beef: 3 lbs ground beef
+      - crumbs: 1 cup bread crumbs
+      - cream: 1/3 cup heavy cream
+      - mustard: 4 tsp dry mustard
+      - bouillon: 1 tsp Better than Bouillon, beef
+      - worcestershire: 1 tsp Worcestershire sauce
+      - ketchup: 2 Tbsp ketchup
+      - salt: 1 tsp salt
+      - pepper: 1 tsp pepper
+      - oil: 2 Tbsp olive oil
+      - butter: 2 Tbsp butter
+    steps:
+      - id: mix
+        do: Combine in a bowl
+        with: [beef, crumbs, cream, mustard, bouillon, worcestershire, ketchup, salt, pepper]
+      - id: shape
+        do: Form 12 oblong patties
+        with: [mix]
+      - id: heat
+        do: Heat in a large skillet, medium-high
+        with: [oil, butter]
+      - do: Fry about 3 min per side until crusty and no longer pink; keep warm in the oven
+        with: [shape, heat]
+  - title: Gravy
+    ingredients:
+      - onion: 1 sweet onion, quartered and thinly sliced
+      - broth: 4 cups beef broth
+      - worcestershire: 1 tsp Worcestershire sauce
+      - ketchup: 2 Tbsp ketchup
+      - salt: 1/2 tsp salt
+      - cornstarch: 4 Tbsp cornstarch
+      - broth_rest: Remaining 1/2 cup beef broth
+    steps:
+      - id: saute
+        do: Sauté in the skillet 4 min
+        with: [onion]
+      - id: reduce
+        do: Add; cook 2–3 min to reduce slightly
+        with: [saute, broth, worcestershire, ketchup, salt]
+      - id: slurry
+        do: Mix into a slurry
+        with: [cornstarch, broth_rest]
+      - id: thicken
+        do: Stir in; cook 3–4 min
+        with: [reduce, slurry]
+      - do: Return the steaks to the skillet; spoon gravy over
+        with: [thicken, steaks]
+```
+
 ---
 
 Subcategory: Meat - Other

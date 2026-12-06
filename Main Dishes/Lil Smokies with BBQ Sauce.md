@@ -13,6 +13,18 @@
 
 1. Cook for a while
 
+## Grid
+
+```yaml
+parts:
+  - ingredients:
+      - smokies: 2 packages Lil' Smokies
+      - bbq: 1 bottle BBQ sauce
+    steps:
+      - do: Combine; cook for a while
+        with: [smokies, bbq]
+```
+
 ---
 
 Subcategory: Slow Cooker

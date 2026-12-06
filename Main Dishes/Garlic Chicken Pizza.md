@@ -16,6 +16,36 @@
 
 1. On rolled out pizza dough, spread butter evenly. Sprinkle garlic powder over butter. Add cheeses, chicken, and vegetables. There is no red sauce on this pizza. Bake at 425 until golden brown.
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 425°F
+notes:
+  - There is no red sauce on this pizza.
+parts:
+  - ingredients:
+      - dough: Pan pizza dough
+      - butter: 2 Tbsp butter or olive oil
+      - garlic: Garlic powder
+      - parmesan: 1/4 lb Parmesan cheese
+      - mozzarella: 1/2 lb mozzarella cheese
+      - chicken: 1 cooked chicken breast, chopped
+      - onion: Red onion, diced
+    steps:
+      - id: spread
+        do: Roll out; spread butter evenly
+        with: [dough, butter]
+      - id: garlic_on
+        do: Sprinkle over
+        with: [spread, garlic]
+      - id: top
+        do: Add
+        with: [garlic_on, parmesan, mozzarella, chicken, onion]
+      - do: Bake 425°F until golden brown
+        with: [top]
+```
+
 ---
 
 Subcategory: Pizza and Calzones

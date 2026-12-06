@@ -38,6 +38,45 @@
 13. Taste and salt now, not earlier. Top with fresh parsley.
 14. Don't fill past the half line, since pasta foams under pressure. If your penne box lists an al dente time other than 11 minutes, use half that minus a minute for step 6.
 
+## Grid
+
+```yaml
+notes:
+  - This grid covers the slow cooker method. For the Instant Pot method, follow the Directions.
+parts:
+  - ingredients:
+      - chicken: 4 boneless, skinless chicken breasts
+      - salt_pepper: Salt and pepper
+      - tomatoes: 2 (28 oz) cans crushed tomatoes
+      - onion: 1 onion, diced
+      - basil: 1 Tbsp dried basil
+      - oregano: 1 tsp dried oregano
+      - parsley: 1 tsp dried parsley
+      - pepper_flakes: 1/2 tsp crushed red pepper flakes (optional)
+      - penne: 1 lb penne
+      - mozzarella: 1 1/2 cups shredded mozzarella
+      - parmesan: 1/4 cup freshly grated Parmesan
+      - fresh_parsley: 2 Tbsp chopped fresh parsley
+    steps:
+      - id: season
+        do: Season; place in a 6-qt slow cooker
+        with: [chicken, salt_pepper]
+      - id: sauce
+        do: Combine in a large bowl
+        with: [tomatoes, onion, basil, oregano, parsley, pepper_flakes]
+      - id: cook
+        do: Stir in; toss gently; cover, cook on low 4 hours
+        with: [season, sauce]
+      - id: pasta
+        do: Cook in boiling salted water per package; drain
+        with: [penne]
+      - id: combine
+        do: Remove chicken and shred with two forks; stir it and the pasta back in; top with cheeses
+        with: [cook, pasta, mozzarella, parmesan]
+      - do: Cover, cook on low 10–20 min until cheese melts; garnish and serve
+        with: [combine, fresh_parsley]
+```
+
 ---
 
 Subcategory: Slow Cooker

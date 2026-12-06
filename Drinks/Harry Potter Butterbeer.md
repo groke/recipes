@@ -18,6 +18,23 @@ Harry Potter Drink
 
 1. Mix all together.
 
+## Grid
+
+```yaml
+parts:
+  - ingredients:
+      - butter: 1/2 cup butter, softened
+      - cream: 1 pint heavy cream
+      - ice_cream: 8 cups (1/2 gallon) vanilla ice cream, softened
+      - soda: 48 oz (4 cans) cream soda
+      - brown_sugar: 1 cup brown sugar
+      - salt: 1 tsp salt
+      - vanilla: 1 tsp vanilla extract
+    steps:
+      - do: Mix all together
+        with: [butter, cream, ice_cream, soda, brown_sugar, salt, vanilla]
+```
+
 ---
 
 Subcategory: Punch

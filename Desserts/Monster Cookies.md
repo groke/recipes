@@ -25,6 +25,38 @@ From the Haugens - Given to Kevin & Meg as part of a wedding gift
 4. Stir in chips, candies and oats.
 5. Use 1/4 cup of dough for each cookie. Flatten on ungreased cookie sheet - about 6 per pan. Bake at 350 degrees for 15 minutes.
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 350°F
+parts:
+  - ingredients:
+      - margarine: 1 cup margarine
+      - peanut_butter: 3 cups creamy peanut butter
+      - brown_sugar: 2 1/4 cups brown sugar
+      - sugar: 2 cups granulated sugar
+      - corn_syrup: 1/2 Tbsp light corn syrup
+      - vanilla: 1/2 Tbsp vanilla extract
+      - soda: 4 tsp baking soda
+      - eggs: Eggs
+      - chips: 6 oz chocolate chips
+      - candies: Candies
+      - oats: Oats
+    steps:
+      - id: cream
+        do: Cream together
+        with: [margarine, peanut_butter, brown_sugar, sugar]
+      - id: wet
+        do: Add; mix until well blended
+        with: [cream, corn_syrup, vanilla, soda, eggs]
+      - id: stir
+        do: Stir in
+        with: [wet, chips, candies, oats]
+      - do: Flatten 1/4 cup dough per cookie on an ungreased sheet, about 6 per pan; bake 15 min
+        with: [stir]
+```
+
 ---
 
 Subcategory: Cookies and Bars

@@ -22,6 +22,33 @@
 3. Split French rolls, and spread with butter. Bake 10 minutes, or until heated through.
 4. Slice the meat on the diagonal, and place on the rolls. Serve the sauce for dipping.
 
+## Grid
+
+```yaml
+notes:
+  - Preheat the oven to 350°F near the end of the 7 hours, for the rolls.
+parts:
+  - ingredients:
+      - roast: 4 lbs rump roast
+      - broth: 1 (10.5 oz) can beef broth
+      - soup: 1 (10.5 oz) can condensed French onion soup
+      - beer: 1 (12 fl oz) can or bottle beer
+      - rolls: 8 French rolls
+      - butter: 2 Tbsp butter
+    steps:
+      - id: trim
+        do: Trim excess fat; place in a slow cooker
+        with: [roast]
+      - id: slow
+        do: Add; cook on Low 7 hr
+        with: [trim, broth, soup, beer]
+      - id: toast
+        do: Split rolls; spread with butter; bake 350°F 10 min until heated through
+        with: [rolls, butter]
+      - do: Slice meat on the diagonal; place on rolls; serve the sauce for dipping
+        with: [slow, toast]
+```
+
 ---
 
 Subcategory: Slow Cooker

@@ -15,6 +15,20 @@ Harry Potter Potion
 
 1. Mix all together.
 
+## Grid
+
+```yaml
+parts:
+  - ingredients:
+      - soda: 1 cup club soda
+      - lemonade: 2 cups lemonade
+      - sorbet: 1/2 cup raspberry sorbet
+      - ice_cream: 1 cup vanilla ice cream
+    steps:
+      - do: Mix all together
+        with: [soda, lemonade, sorbet, ice_cream]
+```
+
 ---
 
 Subcategory: Punch

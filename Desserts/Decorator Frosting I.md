@@ -17,6 +17,20 @@
 
 1. Combine all ingredients in a mixing bowl. Beat on low speed of electric mixer until well blended and very smooth.
 
+## Grid
+
+```yaml
+parts:
+  - ingredients:
+      - shortening: 1 cup shortening
+      - sugar: 4 cups confectioners' sugar
+      - milk: 4 Tbsp milk
+      - almond: 1 1/2 tsp almond extract
+    steps:
+      - do: Beat on low speed until well blended and very smooth
+        with: [shortening, sugar, milk, almond]
+```
+
 ---
 
 Subcategory: Dessert Sauces

@@ -20,6 +20,35 @@
 
 1. Mix all. Bake at 325 for 1 hour in a greased loaf pan. Makes 2 loaves.
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 325°F
+  - Grease loaf pans
+notes:
+  - Makes 2 loaves.
+parts:
+  - ingredients:
+      - zucchini: 2 cups shredded zucchini
+      - vanilla: 1 tsp vanilla
+      - sugar: 2 cups sugar
+      - oil: 1 cup vegetable oil
+      - eggs: 3 eggs
+      - flour: 3 cups flour
+      - soda: 2 tsp baking soda
+      - cinnamon: 3 tsp cinnamon
+      - salt: 1 tsp salt
+      - powder: 2 tsp baking powder
+      - nuts: 1/2 cup nuts (optional)
+    steps:
+      - id: mix
+        do: Mix all
+        with: [zucchini, vanilla, sugar, oil, eggs, flour, soda, cinnamon, salt, powder, nuts]
+      - do: Bake 325°F 1 hr
+        with: [mix]
+```
+
 ---
 
 Subcategory: Zucchini Bread

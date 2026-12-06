@@ -27,6 +27,58 @@
 10. -Melt chocolate chips and drizzle thinly in stripes over cookies and let chocolate harden at room temperature.
 11. -Store in airtight container.
 
+## Grid
+
+```yaml
+setup:
+  - Grease a muffin tin
+notes:
+  - Store in an airtight container.
+parts:
+  - ingredients:
+      - cookies: 1 box shortbread cookies
+      - chips: 1 cup chocolate chips
+    steps:
+      - id: place
+        do: Place one in each muffin cup
+        with: [cookies]
+      - id: top
+        do: Spoon by teaspoonfuls over the cookies; cool completely
+        with: [place, caramel]
+      - id: unmold
+        do: Remove from tin onto waxed paper
+        with: [top]
+      - id: melt
+        do: Melt
+        with: [chips]
+      - do: Drizzle in thin stripes; let harden at room temperature
+        with: [unmold, melt]
+  - title: Coconut Caramel
+    id: caramel
+    ingredients:
+      - butter: 6 Tbsp butter
+      - sugar: 1/2 cup granulated sugar
+      - corn_syrup: 1/2 cup light corn syrup
+      - condensed: 1/2 cup sweetened condensed milk
+      - vanilla: 1/2 tsp vanilla
+      - coconut: 4 cups toasted coconut
+    steps:
+      - id: boil
+        do: Heat in a 2-qt pan over medium-low to a full boil, stirring; boil 3 min, stirring
+        with: [butter, sugar, corn_syrup]
+      - id: milk
+        do: Pour in slowly, stirring
+        with: [boil, condensed]
+      - id: cook
+        do: Cook on low to 220–228°F; remove from heat
+        with: [milk]
+      - id: beat
+        do: Stir in; beat until creamy
+        with: [cook, vanilla]
+      - do: Stir in right away
+        with: [beat, coconut]
+```
+
 ---
 
 Subcategory: Cookies and Bars

@@ -26,6 +26,36 @@
 2. Place all items on serving table in this order:
 3. Tins or plates, tortillas, beans, rice, meat, lettuce, cheese, pico, guacamole, dressing, sour cream, tortilla strips, cilantro and lime slices.
 
+## Grid
+
+```yaml
+notes:
+  - Set out tins or plates first, at the start of the line.
+parts:
+  - ingredients:
+      - flour_tortillas: Flour tortillas
+      - beans: Cafe Rio Black Beans
+      - rice: Cafe Rio Cilantro-Lime Rice
+      - pork: Cafe Rio Sweet Pork
+      - lettuce: Romaine lettuce, washed and chopped
+      - cheese: Mexican blend cheese
+      - pico: Pico de Gallo
+      - guacamole: Chunky Guacamole
+      - dressing: Cafe Rio Cilantro Dressing
+      - sour_cream: Sour cream
+      - corn_tortillas: Corn tortillas
+      - oil: Oil for frying
+      - salt: Salt
+      - cilantro: Fresh cilantro
+      - lime: Lime slices
+    steps:
+      - id: strips
+        do: Cut into strips; fry over medium-high; drain on paper towels; sprinkle with salt
+        with: [corn_tortillas, oil, salt]
+      - do: Set out on the serving table in this order
+        with: [flour_tortillas, beans, rice, pork, lettuce, cheese, pico, guacamole, dressing, sour_cream, strips, cilantro, lime]
+```
+
 ---
 
 Subcategory: Meat and Seafood

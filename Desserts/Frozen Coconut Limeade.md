@@ -19,6 +19,20 @@ Alaina & Meg really like
 
 1. Place all ingredients into a blender & blend on high until smooth.
 
+## Grid
+
+```yaml
+parts:
+  - ingredients:
+      - ice: 5 cups ice
+      - coconut: 3/4 cup Lite Coco Lopez cream of coconut (with the alcoholic mixers)
+      - limeade: 4–6 Tbsp frozen limeade concentrate
+      - water: 3 Tbsp water
+    steps:
+      - do: Blend on high until smooth
+        with: [ice, coconut, limeade, water]
+```
+
 ---
 
 Subcategory: Frozen Treats

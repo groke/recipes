@@ -22,6 +22,40 @@
 6. Return to oven and bake another 20 minutes.
 7. Serve warm with Homemade Fry Sauce.
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 450°F
+  - Line a baking sheet with foil
+notes:
+  - Serve warm with Homemade Fry Sauce.
+parts:
+  - ingredients:
+      - oil: 4 Tbsp olive oil
+      - potatoes: 4 large baking potatoes
+      - flour: 1/2 cup flour
+      - onion_powder: 4 tsp onion powder
+      - garlic_powder: 4 tsp garlic powder
+      - seasoned_salt: 2 tsp seasoned salt
+      - pepper: 1/2 tsp black pepper
+    steps:
+      - id: oil_pan
+        do: Pour onto the foil; spread with a pastry brush
+        with: [oil]
+      - id: cut
+        do: Halve lengthwise; cut each half into 4 wedges; cut each wedge in half crosswise
+        with: [potatoes]
+      - id: coat
+        do: Toss in a large bowl until evenly coated
+        with: [cut, flour, onion_powder, garlic_powder, seasoned_salt, pepper]
+      - id: spread
+        do: Spread on the oiled foil in a single layer
+        with: [coat, oil_pan]
+      - do: Bake 450°F 15 min; turn each wedge; bake 20 min more
+        with: [spread]
+```
+
 ---
 
 Subcategory: Potatoes

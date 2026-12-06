@@ -25,6 +25,30 @@
 2. Combine all the ingredients in a bowl or ziplock bag. Store in an airtight container in a cool, dry place.
 3. TO MARINATE THE SHAWARMA MEAT: you’ll need 2 tablespoons olive oil + 1 tablespoon white vinegar + 1/2 teaspoon salt. Allow chicken to marinate for 10-20 minutes and 1 hour to 24 hours for beef.
 
+## Grid
+
+```yaml
+notes:
+  - Makes enough for about 21 lbs of meat. Use about 1 Tbsp per pound of chicken or beef.
+  - Double, triple, or halve the batch as needed.
+  - "To marinate shawarma meat: per batch of meat, add 2 Tbsp olive oil, 1 Tbsp white vinegar, and 1/2 tsp salt. Marinate chicken 10–20 min, beef 1–24 hours."
+parts:
+  - ingredients:
+      - pepper: 1/4 cup ground black pepper
+      - allspice: 1/4 cup ground allspice
+      - garlic: 1/4 cup garlic powder
+      - cloves: 2 Tbsp ground cloves
+      - cinnamon: 2 Tbsp ground cinnamon
+      - nutmeg: 2 Tbsp ground nutmeg
+      - cardamom: 2 Tbsp ground cardamom
+      - chili: 1 Tbsp chili powder
+      - oregano: 1 Tbsp dried oregano
+      - salt: 1 Tbsp salt
+    steps:
+      - do: Combine in a bowl or zip-top bag; store airtight in a cool, dry place
+        with: [pepper, allspice, garlic, cloves, cinnamon, nutmeg, cardamom, chili, oregano, salt]
+```
+
 ---
 
 Subcategory: Other - Misc

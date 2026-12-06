@@ -36,6 +36,41 @@
 11. Remove foil and bake another 5-10 minutes.
 12. Let stand 5 minutes before cutting.
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 400°F
+parts:
+  - ingredients:
+      - onion: 1 medium onion, diced
+      - beef: 2 lbs ground beef
+      - jars: 2 jars (24 oz) spaghetti sauce (not Hunt's), 1 meat, 1 garlic and onion
+      - tomato_sauce: 1 can (15 oz) tomato sauce
+      - garlic: 10 cloves garlic, minced
+      - herbs: 2 tsp herbes de Provence
+      - marjoram: 2 tsp marjoram
+      - basil: 1 tsp basil
+      - bouillon: 1 tsp beef Better Than Bouillon
+      - noodles: 1 pkg (8 oz) oven-ready lasagna noodles
+      - mozzarella: 10 cups mozzarella, grated
+    steps:
+      - id: saute
+        do: Sauté several minutes in a large pot
+        with: [onion]
+      - id: brown
+        do: Add; cook until browned
+        with: [saute, beef]
+      - id: sauce
+        do: Add; simmer
+        with: [brown, jars, tomato_sauce, garlic, herbs, marjoram, basil, bouillon]
+      - id: layer
+        do: Ladle a thin layer of sauce into a 9x13 pan; layer noodles, sauce, cheese 3 times
+        with: [sauce, noodles, mozzarella]
+      - do: Cover with foil; bake 400°F 35 min; uncover, bake 5–10 min more; stand 5 min before cutting
+        with: [layer]
+```
+
 ---
 
 Subcategory: Pasta

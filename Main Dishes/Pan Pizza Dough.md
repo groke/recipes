@@ -21,6 +21,44 @@
 6. Top with desired ingredients.
 7. Bake at 425 until golden brown and cheese is melted.
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 425°F
+notes:
+  - "Bread machine: put the flours and salt in the pan and stir. Add the yeast, sugar and water; run the dough setting. Then top and bake as below."
+parts:
+  - ingredients:
+      - bread_flour: 1 1/4 cups bread flour
+      - ap_flour: 1 1/4 cups all-purpose flour
+      - salt: 1 tsp salt
+      - yeast: 1 tsp yeast
+      - sugar: 1 tsp sugar
+      - water: 1/4 cup warm water
+      - water_rest: 1/2 cup warm water
+      - oil: Oil
+      - toppings: Toppings
+    steps:
+      - id: dry
+        do: Sift into a bowl
+        with: [bread_flour, ap_flour, salt]
+      - id: proof
+        do: Combine in a small bowl; set in a warm place until frothy
+        with: [yeast, sugar, water]
+      - id: dough
+        do: Mix to a soft dough; knead 10 min until smooth
+        with: [dry, proof, water_rest, oil]
+      - id: rise
+        do: Put in a greased bowl; cover with plastic wrap; rise 45 min or until doubled
+        with: [dough]
+      - id: shape
+        do: Punch down; knead briefly; press to the edges of an oiled 12-inch pizza pan; pinch up a rim
+        with: [rise]
+      - do: Top; bake 425°F until golden brown and the cheese melts
+        with: [shape, toppings]
+```
+
 ---
 
 Subcategory: Pizza and Calzones

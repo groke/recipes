@@ -24,6 +24,36 @@
 7. Serve immediately in your favorite Mexican meal.
 8. Refrigerate leftovers in an airtight container for up to 7 days after cooking or freeze for up to 3 months.
 
+## Grid
+
+```yaml
+notes:
+  - Serve right away in your favorite Mexican meal.
+  - Refrigerate leftovers airtight up to 7 days, or freeze up to 3 months.
+parts:
+  - ingredients:
+      - oil: 1 cup avocado oil
+      - lime: 2 cups lime juice
+      - cilantro: 1 cup fresh cilantro (or 1/2 cup dried)
+      - garlic: 1/3 cup minced garlic (or 1 head)
+      - cumin: 2 Tbsp cumin
+      - chili: 1 Tbsp chili powder
+      - salt: 1 Tbsp salt
+      - steak: 3 lbs flank steak
+    steps:
+      - id: marinade
+        do: Whisk together in a medium bowl
+        with: [oil, lime, cilantro, garlic, cumin, chili, salt]
+      - id: marinate
+        do: Add; press under the marinade (top up with water or oil if needed); cover, refrigerate 2–20 hours
+        with: [marinade, steak]
+      - id: grill
+        do: Grill on medium-high 5–7 min per side; discard marinade
+        with: [marinate]
+      - do: Rest 10 min; slice thinly at an angle across the grain
+        with: [grill]
+```
+
 ---
 
 Subcategory: Tacos, Burritos and Enchiladas

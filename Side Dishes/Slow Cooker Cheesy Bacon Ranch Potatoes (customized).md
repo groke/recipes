@@ -23,6 +23,37 @@
 5. Sprinkle the reserved cheese on top; cover until melted, 1-2 minutes.
 6. Serve garnished with chives.
 
+## Grid
+
+```yaml
+setup:
+  - Heat oven to 400°F
+  - Line the slow cooker with foil, leaving enough overhang to cover the top; spray with nonstick spray
+parts:
+  - ingredients:
+      - bacon: 6 slices bacon
+      - potatoes: 3 lbs red potatoes, chopped
+      - cheese: 1 cup shredded cheddar cheese
+      - ranch: 1 Tbsp Ranch seasoning mix (or more, to taste)
+      - cheese_top: 1/2 cup shredded cheddar cheese
+      - chives: 2 Tbsp chopped chives
+    steps:
+      - id: crisp
+        do: Bake on a foil-lined sheet until crisp, 12–14 min; cool and crumble
+        with: [bacon]
+      - id: layer
+        do: Layer in the slow cooker in three rounds
+        with: [potatoes, cheese, ranch, crisp]
+      - id: cook
+        do: Fold foil over; cover; cook on low 7–8 hr or high 3–4 hr until tender
+        with: [layer]
+      - id: melt
+        do: Sprinkle on; cover until melted, 1–2 min
+        with: [cook, cheese_top]
+      - do: Garnish and serve
+        with: [melt, chives]
+```
+
 ---
 
 Subcategory: Potatoes

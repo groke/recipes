@@ -19,3 +19,29 @@
 4. Remove the dish from the oven and set to cool. Then cover and refrigerate.
 5. The next morning scoop the thickened cream into a jar or jars, and cover and put back in the refrigerator. You can use the leftover cream for baking..
 6. Spread the clotted cream on freshly baked scones.
+
+## Grid
+
+```yaml
+setup:
+  - Set oven to 180°F
+notes:
+  - The 12 hr bake works well overnight.
+  - Use the leftover cream for baking.
+  - Spread the clotted cream on freshly baked scones.
+parts:
+  - ingredients:
+      - cream: 2 pints heavy cream (not ultrapasteurized)
+    steps:
+      - id: pour
+        do: Pour into a heavy casserole dish, 1–3 inches deep
+        with: [cream]
+      - id: bake
+        do: Bake uncovered and undisturbed 12 hr (leave the oven on)
+        with: [pour]
+      - id: chill
+        do: Remove; cool; cover and refrigerate overnight
+        with: [bake]
+      - do: Scoop the thickened cream into jars; cover and refrigerate
+        with: [chill]
+```

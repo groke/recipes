@@ -30,6 +30,51 @@ Tastes like homemade Rice-a-Roni
 7. Transfer chicken to a cutting board and tent with aluminum foil; allow to rest 10 minutes then shred chicken.
 8. Fluff rice with a fork, add chicken to rice. Serve with vegetables.
 
+## Grid
+
+```yaml
+notes:
+  - Serve with vegetables.
+parts:
+  - ingredients:
+      - salt: 2 tsp salt
+      - italian: 2 tsp + 1 tsp Italian blend seasoning
+      - garlic_powder: 2 tsp garlic powder
+      - onion_powder: 1 tsp onion powder
+      - paprika: 1 tsp paprika
+      - chicken: 4 medium chicken breasts, boneless and skinless
+      - oil_coat: 2 Tbsp olive oil
+      - oil_pot: 2 Tbsp olive oil
+      - butter: 2 Tbsp butter
+      - garlic: 1 Tbsp garlic, minced
+      - rice: 2 cups long grain rice
+      - broth: 4 cups chicken bone broth
+    steps:
+      - id: seasoning
+        do: Mix in a small bowl
+        with: [salt, italian, garlic_powder, onion_powder, paprika]
+      - id: coat
+        do: Coat chicken with oil; sprinkle with the seasoning
+        with: [chicken, oil_coat, seasoning]
+      - id: heat
+        do: Heat in the pot on SAUTE, medium
+        with: [oil_pot]
+      - id: brown
+        do: Brown 2 min per side; set aside on a plate
+        with: [coat, heat]
+      - id: aromatics
+        do: Sauté in the pot 1 min
+        with: [butter, garlic]
+      - id: rice_in
+        do: Stir in with any leftover seasoning; make sure all the rice is under the broth
+        with: [aromatics, rice, broth]
+      - id: pressure
+        do: Set chicken on a steam rack over the rice; pressure cook 5 min; natural release 5 min
+        with: [rice_in, brown]
+      - do: Rest chicken 10 min under foil, then shred; fluff rice; stir in the chicken
+        with: [pressure]
+```
+
 ---
 
 Subcategory: Poultry - Chicken

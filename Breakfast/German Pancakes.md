@@ -24,6 +24,34 @@ Easy breakfast recipe to use a lot of eggs in a hurry.
 6. Remove from oven and let cool for a few minutes; the pancake will shrink .
 7. Cut and serve with sprinkled powdered sugar or maple syrup.
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 400°F
+parts:
+  - ingredients:
+      - butter: 2 Tbsp butter
+      - eggs: 10 eggs
+      - flour: 1 cup flour
+      - milk: 1 cup milk
+      - salt: 1 tsp salt
+      - sugar: Powdered sugar
+      - syrup: Maple syrup
+    steps:
+      - id: melt
+        do: Melt in a 9x13 pan on the middle rack while the oven preheats
+        with: [butter]
+      - id: batter
+        do: Mix thoroughly in a blender
+        with: [eggs, flour, milk, salt]
+      - id: bake
+        do: Pour over the melted butter; bake 20 min (it puffs up a lot)
+        with: [melt, batter]
+      - do: Cool a few min (it shrinks); cut; serve with powdered sugar or maple syrup
+        with: [bake, sugar, syrup]
+```
+
 ---
 
 Subcategory: Egg Dishes

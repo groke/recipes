@@ -28,6 +28,34 @@ Side Dish
 3. Add cheese, peppers, celery, green onions, tomatoes, mayonnaise and seasonings. Mix well and refrigerate until chilled.
 4. **When making this for kids leave the onions out. Our family doesn't like this recipe but Meg and other adults do.
 
+## Grid
+
+```yaml
+notes:
+  - When making this for kids, leave the onions out.
+parts:
+  - ingredients:
+      - macaroni: 1 1/2 cups macaroni
+      - vinegar: 2 Tbsp cider vinegar
+      - cheese: 1 cup shredded cheddar cheese
+      - pepper: 1/2 cup chopped green bell pepper
+      - celery: 1/4 cup chopped celery
+      - green_onion: 3 Tbsp thinly sliced green onion
+      - tomatoes: 8 cherry tomatoes
+      - mayo: 1 cup mayonnaise
+      - salt_pepper: Salt and pepper to taste
+      - beau_monde: 1/4 tsp Beau Monde seasoning
+    steps:
+      - id: cook
+        do: Cook in salted boiling water until al dente; rinse under cold water; drain
+        with: [macaroni]
+      - id: soak
+        do: Mix in a large bowl; let sit 15–20 min
+        with: [cook, vinegar]
+      - do: Add; mix well; refrigerate until chilled
+        with: [soak, cheese, pepper, celery, green_onion, tomatoes, mayo, salt_pepper, beau_monde]
+```
+
 ---
 
 Subcategory: Pasta Salads

@@ -27,6 +27,42 @@
 6. Carefully spread mashed potatoes over meat mixture. Top with cheese.
 7. Bake for 20 minutes or until cheese is melted and the meat mixture is bubbly.
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 400°F
+parts:
+  - ingredients:
+      - beef: 1 lb ground beef
+      - onions: 1/2 cup diced onions
+      - garlic: 2 tsp minced garlic
+      - flour: 3 Tbsp flour
+      - tomato_paste: 1 Tbsp tomato paste
+      - worcestershire: 1 Tbsp Worcestershire sauce
+      - soy: 1 Tbsp soy sauce or coconut aminos
+      - broth: 1 (14.5 oz) can beef bone broth
+      - salt: 1 tsp salt
+      - vegetables: 2 cups frozen mixed vegetables
+      - potatoes: 1 (13.75 oz) box instant mashed potatoes, prepared (or 5 cups mashed potatoes)
+      - cheese: 1 cup shredded cheddar
+    steps:
+      - id: brown
+        do: Sauté in a large skillet until the beef is cooked through
+        with: [beef, onions, garlic]
+      - id: thicken
+        do: Stir in
+        with: [brown, flour]
+      - id: sauce
+        do: Add; cook 5 min until the sauce starts to thicken
+        with: [thicken, tomato_paste, worcestershire, soy, broth, salt]
+      - id: veg
+        do: Stir in; pour into a 9x13 dish
+        with: [sauce, vegetables]
+      - do: Spread potatoes over; top with cheese; bake 20 min until cheese melts and filling bubbles
+        with: [veg, potatoes, cheese]
+```
+
 ---
 
 Subcategory: Casseroles

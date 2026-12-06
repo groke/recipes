@@ -31,6 +31,50 @@
 
 This recipe has half the sour cream as the original
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 350°F
+notes:
+  - This recipe has half the sour cream of the original.
+parts:
+  - title: Bacon
+    id: bacon_crumbled
+    ingredients:
+      - bacon: 8 slices bacon
+    steps:
+      - do: Cook in a large deep skillet, medium-high, until evenly brown; drain and crumble
+        with: [bacon]
+  - title: Potatoes
+    ingredients:
+      - potatoes: 4 large baking potatoes
+      - sour_cream: 1/2 cup sour cream
+      - milk: 1/2 cup milk
+      - butter: 4 Tbsp butter
+      - salt: 1/2 tsp salt
+      - pepper: 1/2 tsp pepper
+      - cheese: 1/2 cup shredded Cheddar
+      - onions: 4 green onions, sliced
+      - cheese_rest: Remaining 1/2 cup Cheddar
+      - onions_rest: Remaining 4 green onions
+    steps:
+      - id: bake
+        do: Bake 1 hr; cool 10 min
+        with: [potatoes]
+      - id: scoop
+        do: Halve lengthwise; scoop flesh into a large bowl; save skins
+        with: [bake]
+      - id: mash
+        do: Beat with a hand mixer until creamy
+        with: [scoop, sour_cream, milk, butter, salt, pepper, cheese, onions]
+      - id: fill
+        do: Spoon into the skins; top each
+        with: [mash, cheese_rest, onions_rest, bacon_crumbled]
+      - do: Bake 15 min more
+        with: [fill]
+```
+
 ---
 
 Subcategory: Potatoes

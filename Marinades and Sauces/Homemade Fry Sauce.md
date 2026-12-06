@@ -15,6 +15,24 @@
 
 1. Combine all ingredients together well. Serve with Baked Potato Wedges.
 
+## Grid
+
+```yaml
+notes:
+  - Serve with Baked Potato Wedges.
+parts:
+  - ingredients:
+      - mayo: 1 cup mayo
+      - ketchup: 1/2 cup ketchup
+      - pickle_juice: 1 tsp bread and butter pickle juice
+      - paprika: 1/4 tsp paprika
+      - salt: 1/4 tsp salt
+      - pepper: 1/8 tsp black pepper
+    steps:
+      - do: Combine well
+        with: [mayo, ketchup, pickle_juice, paprika, salt, pepper]
+```
+
 ---
 
 Subcategory: Sauce

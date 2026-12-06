@@ -14,6 +14,21 @@
 
 1. Mix in Blender
 
+## Grid
+
+```yaml
+parts:
+  - ingredients:
+      - watermelon: 4 cups frozen watermelon, cubed
+      - strawberries: 1/2 cup frozen strawberries
+      - lemon: 1/4 cup lemon juice
+      - sugar: 1/2 cup sugar
+      - liquid: 1 cup water, 7-Up or Sprite
+    steps:
+      - do: Mix in a blender
+        with: [watermelon, strawberries, lemon, sugar, liquid]
+```
+
 ---
 
 Subcategory: Frozen Treats

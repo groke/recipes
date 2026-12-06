@@ -27,6 +27,42 @@
 4. Remove chicken and vegetables from cooker to a serving dish using a slotted spoon. Cover with aluminum foil; keep warm. Increase cooker to high heat setting. Mix milk and flour into the liquid in the cooker. Cover and cook 15 minutes; pour over chicken and vegetables.
 5. Serve with biscuits or breadsticks.
 
+## Grid
+
+```yaml
+notes:
+  - Serve with biscuits or breadsticks.
+parts:
+  - ingredients:
+      - carrots: 4 cups baby carrots, halved
+      - potatoes: 4 Yukon gold potatoes, 1-inch pieces
+      - onion: 1 cup onion, chopped
+      - celery: 1 cup celery, sliced
+      - thyme: 1 tsp dried thyme
+      - herbes: 2 tsp Herbes de Provence
+      - salt: 2 tsp salt
+      - chicken: 3 chicken breasts, boneless and skinless
+      - broth: 3 cups chicken broth
+      - peas: 1 cup frozen peas
+      - milk: 1 cup whole milk or half and half
+      - flour: 3/4 cup white flour
+    steps:
+      - id: layer
+        do: Put vegetables and seasonings in the slow cooker; set chicken on top; pour broth over
+        with: [carrots, potatoes, onion, celery, thyme, herbes, salt, chicken, broth]
+      - id: cook
+        do: Cover; cook low 7 hr or high 4 hr
+        with: [layer]
+      - id: peas_in
+        do: Add; cook 10 min
+        with: [cook, peas]
+      - id: thicken
+        do: Lift chicken and vegetables to a dish, cover with foil; turn cooker to high; stir into the liquid; cover, cook 15 min
+        with: [peas_in, milk, flour]
+      - do: Pour the sauce over the chicken and vegetables
+        with: [thicken]
+```
+
 ---
 
 Subcategory: Stews

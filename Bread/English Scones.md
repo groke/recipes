@@ -27,6 +27,47 @@
 8. Serve with Devon Cream, softly whipped cream, or clotted cream, and jam or curd. These scones are best the day they are made but can be covered and stored for a few days. They also freeze very well.
 9. Makes about 10 2 ½ inch round scones.
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 375°F, rack in the middle
+  - Line a baking sheet with parchment
+notes:
+  - Serve with Devon cream, softly whipped cream, or clotted cream, and jam or curd.
+  - Best the day they are made, but they keep covered for a few days and freeze very well.
+  - Makes about 10 scones.
+parts:
+  - ingredients:
+      - flour: 2 cups all-purpose flour
+      - sugar: 1/4 cup sugar
+      - baking_powder: 2 tsp baking powder
+      - salt: 1/4 tsp salt
+      - butter: 1/3 cup cold unsalted butter, in small pieces
+      - milk: 1/2 cup milk, half-and-half, or heavy cream
+      - egg: 1 large egg, beaten
+      - vanilla: 1 tsp pure vanilla extract
+      - cream: A little cream for brushing
+    steps:
+      - id: dry
+        do: Whisk or sift together in a large bowl
+        with: [flour, sugar, baking_powder, salt]
+      - id: crumbs
+        do: Cut in with a pastry blender until like coarse crumbs
+        with: [dry, butter]
+      - id: wet
+        do: Whisk together
+        with: [milk, egg, vanilla]
+      - id: dough
+        do: Stir just until combined; don't overmix
+        with: [crumbs, wet]
+      - id: shape
+        do: Knead gently 4–5 times on a floured surface; pat into a 7-inch round; cut 2 1/2-inch rounds; place 2 inches apart on the sheet
+        with: [dough]
+      - do: Brush tops; bake 15–18 min until browned and a toothpick comes out clean; cool on a rack
+        with: [shape, cream]
+```
+
 ---
 
 Subcategory: Quick Bread

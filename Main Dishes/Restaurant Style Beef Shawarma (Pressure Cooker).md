@@ -34,3 +34,58 @@
 8. Round bottom roast would be a good substitute for chuck roast.
 9. Freeze the leftover meat in zip top bags or make bowls out of them!
 10. This would also work in the slow cooker. I would sear the meat in a deep skillet and then pop it all into a slow cooker on the low setting for 6-8 hours or until the meat shreds easily with two forks. You could make it on high as well but the meat probably won’t be as tender.
+
+## Grid
+
+```yaml
+notes:
+  - "For crisp edges: preheat the broiler, spread the shredded meat on a sprayed baking sheet, drizzle with 1/4 cup of the juices, and broil 5–7 min, tossing after 2–3 min."
+  - Round bottom roast is a good substitute for chuck roast.
+  - Freeze leftover meat in zip-top bags, or make bowls with it.
+  - "Slow cooker: sear the meat in a deep skillet, then cook on low 6–8 hr until it shreds easily (high works but is less tender)."
+parts:
+  - title: Beef
+    id: beef
+    ingredients:
+      - seasoning: 3 Tbsp homemade shawarma seasoning
+      - salt: 1/2 tsp salt
+      - vinegar: 2 Tbsp white vinegar
+      - oil: 1 Tbsp olive oil
+      - chuck: 2.5 lbs beef chuck, trimmed of excess fat
+      - garlic: 4–5 cloves garlic
+      - sear_oil: Rest of the olive oil (1 Tbsp)
+      - broth: 1 cup beef broth
+      - vinegar_rest: Rest of the vinegar (2 Tbsp)
+    steps:
+      - id: paste
+        do: Combine in a small bowl
+        with: [seasoning, salt, vinegar, oil]
+      - id: stud
+        do: Cut 4–5 small x's; push a garlic clove deep into each
+        with: [chuck, garlic]
+      - id: marinate
+        do: Massage paste onto all sides; cover, refrigerate 8–24 hr
+        with: [stud, paste]
+      - id: sear
+        do: Sear in pressure cooker on sauté, 6–8 min, turning to brown all sides
+        with: [marinate, sear_oil]
+      - id: pressure
+        do: Add; cook on beef/stew setting 60–65 min; release pressure
+        with: [sear, broth, vinegar_rest]
+      - do: Shred with two forks; rest 10 min in the juices
+        with: [pressure]
+  - title: Shawarma
+    ingredients:
+      - mayo: 1/4 cup mayonnaise
+      - crushed_garlic: 1 clove garlic, crushed
+      - pitas: 8 pitas
+      - tomatoes: 2 tomatoes, sliced thin
+      - onion: 1 onion, sliced (optional)
+      - pickles: Pickles, sliced lengthwise (optional)
+    steps:
+      - id: sauce
+        do: Blend to make sauce
+        with: [mayo, crushed_garlic]
+      - do: Serve on pitas with sauce, tomatoes, onion and pickles
+        with: [beef, pitas, sauce, tomatoes, onion, pickles]
+```

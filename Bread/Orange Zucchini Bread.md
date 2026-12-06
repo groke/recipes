@@ -33,6 +33,58 @@
 9. In a small mixing bowl, mix glaze. Pour over breads while they're warm.
 10. Wrap leftovers tightly and refrigerate.
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 350°F
+  - Grease two loaf pans
+notes:
+  - Wrap leftovers tightly and refrigerate.
+parts:
+  - title: Bread
+    id: bread
+    ingredients:
+      - eggs: 4 eggs
+      - sugar: 1 1/2 cups sugar
+      - oil: 3/4 cup oil
+      - oj: 2/3 cup orange juice
+      - zucchini: 2 cups zucchini, shredded
+      - flour: 3 1/4 cups flour
+      - bp: 1 1/2 tsp baking powder
+      - soda: 1 1/2 tsp baking soda
+      - salt: 1 tsp salt
+      - rind: 2 tsp grated orange rind
+      - cinnamon: 2 1/2 tsp cinnamon
+      - cloves: 1/2 tsp ground cloves
+      - nuts: 1/2 cup nuts (optional)
+    steps:
+      - id: beat
+        do: Beat eggs in a large bowl until thick and lemon colored; gradually beat in sugar
+        with: [eggs, sugar]
+      - id: wet
+        do: Add
+        with: [beat, oil, oj, zucchini]
+      - id: batter
+        do: Add; mix well
+        with: [wet, flour, bp, soda, salt, rind, cinnamon, cloves, nuts]
+      - id: bake
+        do: Pour into the pans; bake 350°F 45–55 min until a knife in the middle comes out clean
+        with: [batter]
+      - do: Cool 10 min; turn out onto a rack
+        with: [bake]
+  - title: Glaze
+    ingredients:
+      - powdered: 1 cup powdered sugar
+      - oj: 3 Tbsp orange juice
+    steps:
+      - id: mix
+        do: Mix in a small bowl
+        with: [powdered, oj]
+      - do: Pour over the warm breads
+        with: [bread, mix]
+```
+
 ---
 
 Subcategory: Zucchini Bread

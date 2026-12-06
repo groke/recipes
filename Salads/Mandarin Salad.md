@@ -32,6 +32,59 @@ Betty Crocker
 5. Toss until salad greens and oranges are well coated. Serve immediately. Garnish with almonds.
 6. Variation: fresh mandarins, canned or fresh pineapple chunks, chow mein noodles
 
+## Grid
+
+```yaml
+setup:
+  - Set out a large piece of waxed or parchment paper
+notes:
+  - Tearing the lettuce instead of cutting helps it last longer.
+  - "Variations: fresh mandarins, canned or fresh pineapple chunks, chow mein noodles."
+parts:
+  - title: Candied almonds
+    id: almonds
+    ingredients:
+      - sliced_almonds: 1/4 cup sliced almonds
+      - sugar: 1 Tbsp plus 1 tsp sugar
+    steps:
+      - id: candy
+        do: Cook over low heat, stirring constantly, until sugar melts and coats the almonds
+        with: [sliced_almonds, sugar]
+      - do: Spread on the paper at once; cool; break into bite-size pieces
+        with: [candy]
+  - title: Sweet and sour dressing
+    id: dressing
+    ingredients:
+      - oil: 1/4 cup vegetable oil
+      - salt: 1/2 tsp salt
+      - sugar: 2 Tbsp sugar
+      - pepper: 1 dash pepper
+      - vinegar: 2 Tbsp apple cider vinegar
+      - parsley: 1 Tbsp fresh parsley, minced
+    steps:
+      - do: Blend together
+        with: [oil, salt, sugar, pepper, vinegar, parsley]
+  - title: Salad
+    ingredients:
+      - lettuce: 1/4 head lettuce
+      - romaine: 1/4 bunch romaine
+      - celery: 2 medium stalks celery, diced
+      - onions: 2 green onions, sliced
+      - oranges: 1 (11 oz) can mandarin oranges
+    steps:
+      - id: greens
+        do: Wash, dry, and cut or tear into bite-size pieces
+        with: [lettuce, romaine]
+      - id: salad
+        do: Add
+        with: [greens, celery, onions, oranges]
+      - id: tossed
+        do: Pour over; toss until well coated
+        with: [salad, dressing]
+      - do: Garnish; serve immediately
+        with: [tossed, almonds]
+```
+
 ---
 
 Subcategory: Green Salads

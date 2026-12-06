@@ -19,6 +19,39 @@
 7. Refrigerate for 1-2 hours
 8. Snap into bite-size chunks
 
+## Grid
+
+```yaml
+setup:
+  - Line a 9x13 pan with parchment paper
+parts:
+  - ingredients:
+      - dark: 1/2 lb semi-sweet chocolate
+      - white: 1/2 lb white chocolate
+      - canes: 4–5 peppermint candy canes
+    steps:
+      - id: melt_dark
+        do: Microwave 1 min at a time at 60–70% power, stirring, until smooth
+        with: [dark]
+      - id: pour_dark
+        do: Pour into the pan; let cool and harden
+        with: [melt_dark]
+      - id: melt_white
+        do: Microwave 1 min at a time at 60% power (about 2 min)
+        with: [white]
+      - id: smash
+        do: Smash into chunks in a plastic bag with a mallet
+        with: [canes]
+      - id: layer
+        do: Spread evenly on top
+        with: [pour_dark, melt_white]
+      - id: top
+        do: Sift the dust on first, then press larger pieces in with the back of a spoon
+        with: [layer, smash]
+      - do: Refrigerate 1–2 hr; snap into bite-size chunks
+        with: [top]
+```
+
 ---
 
 Subcategory: Candies

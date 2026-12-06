@@ -31,6 +31,46 @@
 2. Mix Dressing Ingredients in blender
 3. Combine salad ingredients, serve dressing on the side
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 300°F
+parts:
+  - title: Sugared Pecans
+    id: pecans
+    ingredients:
+      - raw_pecans: 2 cups pecans
+      - egg_white: 1 egg white
+      - sugar: 1/4 cup sugar
+      - cinnamon: Cinnamon (optional)
+    steps:
+      - do: Mix; spread on a sheet; bake 300°F 15–20 min, stirring halfway
+        with: [raw_pecans, egg_white, sugar, cinnamon]
+  - title: Dressing
+    id: dressing
+    ingredients:
+      - onion: 1/4 red onion, chopped
+      - oil: 3/4 cup oil
+      - vinegar: 1/3 cup white vinegar
+      - sugar: 1/4 cup sugar
+    steps:
+      - do: Mix in a blender
+        with: [onion, oil, vinegar, sugar]
+  - title: Salad
+    ingredients:
+      - greens: Mixed baby greens
+      - feta: 1 (3 oz) package feta cheese
+      - craisins: Craisins
+      - apples: Apples, sliced and tossed in lemon juice
+    steps:
+      - id: toss
+        do: Combine
+        with: [greens, feta, craisins, apples, pecans]
+      - do: Serve with the dressing on the side
+        with: [toss, dressing]
+```
+
 ---
 
 Subcategory: Green Salads

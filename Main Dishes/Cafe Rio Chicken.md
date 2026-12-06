@@ -19,6 +19,27 @@
 
 1. Place all ingredients in a crock pot. Cover with lid. Cook on High 3 hours OR on Low for 5 hours. Shred chicken with fork and serve in salads, burritos, tacos.. whatever you want!
 
+## Grid
+
+```yaml
+notes:
+  - Serve in salads, burritos, tacos, or whatever you want.
+parts:
+  - ingredients:
+      - chicken: 2 lbs boneless skinless chicken breasts
+      - dressing: 1/2 cup zesty Italian dressing
+      - garlic: 1/2 Tbsp minced garlic
+      - ranch: 1 (1 oz) packet ranch dressing mix, mixed with 1/2 cup water
+      - chili: 1/2 Tbsp chili powder
+      - cumin: 1/2 Tbsp ground cumin
+    steps:
+      - id: cook
+        do: Put in a crock pot; cover; cook on High 3 hr or Low 5 hr
+        with: [chicken, dressing, garlic, ranch, chili, cumin]
+      - do: Shred chicken with a fork
+        with: [cook]
+```
+
 ---
 
 Subcategory: Poultry - Chicken

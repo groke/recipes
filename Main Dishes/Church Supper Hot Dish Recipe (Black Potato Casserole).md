@@ -27,6 +27,48 @@
 3. Sprinkle half of the chow mein noodles into a greased shallow 2-qt. baking dish. Spoon meat mixture over noodles. Cover and bake 20 minutes. Top with cheese and remaining noodles. Bake, uncovered, 10 minutes longer or until heated through.
 4. Don't try to prep the potatoes too far ahead of time, especially overnight, - they turn black!!
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 350°F
+  - Grease a shallow 2-qt baking dish
+notes:
+  - Don't prep the potatoes too far ahead, especially overnight; they turn black.
+parts:
+  - ingredients:
+      - beef: 1 lb ground beef
+      - potatoes: 2 cups peeled, sliced potatoes
+      - celery: 2 cups finely chopped celery
+      - carrots: 3/4 cup finely chopped carrots
+      - pepper: 1/4 cup finely chopped green pepper
+      - onion: 1/4 cup finely chopped onion
+      - butter: 2 Tbsp butter
+      - water: 1 cup water
+      - soup: 2 (10 3/4 oz) cans condensed cream of mushroom soup
+      - noodles: Half of a 5 oz can chow mein noodles
+      - cheese: 1 cup shredded cheddar
+      - noodles_rest: Rest of the chow mein noodles
+    steps:
+      - id: brown
+        do: Cook in a large skillet over medium heat until no longer pink; drain
+        with: [beef]
+      - id: saute
+        do: Sauté in the same skillet 5 min
+        with: [potatoes, celery, carrots, pepper, onion, butter]
+      - id: simmer
+        do: Add; cover, simmer 10 min until tender
+        with: [saute, water]
+      - id: filling
+        do: Stir in until blended
+        with: [simmer, soup, brown]
+      - id: layer
+        do: Sprinkle noodles in the dish; spoon filling over; cover, bake 20 min
+        with: [noodles, filling]
+      - do: Top; bake uncovered 10 min until heated through
+        with: [layer, cheese, noodles_rest]
+```
+
 ---
 
 Subcategory: Casseroles

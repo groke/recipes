@@ -27,6 +27,47 @@ Cheesy potatoes with onions
 3. Bake at 400 degrees for 40 minutes.
 4. Mix ½ cup of cheese, all the panko bread crumbs, and optional fried onions if using. Sprinkle over top. Bake an additional 15 minutes or until top is brown and bubbly.
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 400°F
+parts:
+  - ingredients:
+      - potatoes: 2 lbs (about 6 medium) potatoes, thinly sliced
+      - margarine: 1/4 cup margarine or butter
+      - onion: 1 medium onion, chopped (about 1/2 cup)
+      - flour: 1 Tbsp flour
+      - salt: 1 tsp salt
+      - pepper: 1/4 tsp pepper
+      - milk: 2 cups milk
+      - cheese: 1 1/2 cups shredded cheddar cheese
+      - cheese_top: 1/2 cup shredded cheddar cheese
+      - panko: 1/2 panko bread crumbs (unit not given)
+      - fried_onions: French's fried onions (optional)
+    steps:
+      - id: dish
+        do: Place in a 1 1/2 qt casserole or 9x13 pan
+        with: [potatoes]
+      - id: saute
+        do: Sauté in a saucepan until tender
+        with: [margarine, onion]
+      - id: thicken
+        do: Stir in; cook over low heat until thick
+        with: [saute, flour, salt, pepper]
+      - id: sauce
+        do: Add; heat to boiling, stirring constantly
+        with: [thicken, milk, cheese]
+      - id: bake
+        do: Pour over potatoes; cover with foil; bake 400°F 40 min
+        with: [dish, sauce]
+      - id: topping
+        do: Mix
+        with: [cheese_top, panko, fried_onions]
+      - do: Sprinkle over top; bake 15 min more until brown and bubbly
+        with: [bake, topping]
+```
+
 ---
 
 Subcategory: Potatoes

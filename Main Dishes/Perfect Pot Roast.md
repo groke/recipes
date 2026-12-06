@@ -31,6 +31,45 @@ Feed your family with Ree Drummond's Perfect Pot Roast recipe from Food Network.
 7. Add in the onions and the carrots, along with the fresh herbs.
 8. Put the lid on, then roast for 3 hours for a 3-pound roast. For a 4 to 5-pound roast, plan on 4 hours. The roast is ready when it's fall-apart tender.
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 275°F
+parts:
+  - ingredients:
+      - oil: 2 Tbsp olive oil
+      - onions: 2 whole onions, peeled and halved
+      - carrots: 6 whole carrots, unpeeled, in 2-inch pieces
+      - roast: One 3- to 5-lb chuck roast
+      - salt_pepper: Salt and freshly ground black pepper
+      - wine: 1 cup red wine (optional; or 1 cup of the broth)
+      - broth: 3 cups beef broth
+      - rosemary: 2–3 sprigs fresh rosemary
+      - thyme: 2–3 sprigs fresh thyme
+    steps:
+      - id: brown_onions
+        do: Brown both sides in hot oil in a Dutch oven over medium-high; remove
+        with: [oil, onions]
+      - id: brown_carrots
+        do: Toss in the same hot pot about 1 min until slightly browned; remove
+        with: [carrots]
+      - id: season
+        do: Season generously
+        with: [roast, salt_pepper]
+      - id: sear
+        do: Sear about 1 min per side until brown all over (add oil if needed); remove
+        with: [season]
+      - id: deglaze
+        do: Deglaze the pot over high heat, scraping with a whisk
+        with: [wine]
+      - id: liquid
+        do: Return roast; add broth to cover it halfway
+        with: [sear, deglaze, broth]
+      - do: Add with the herbs; cover; roast 3 hr for 3 lb, 4 hr for 4–5 lb, until fall-apart tender
+        with: [brown_onions, brown_carrots, liquid, rosemary, thyme]
+```
+
 ---
 
 Subcategory: Roasts

@@ -32,6 +32,57 @@
 10. Bake in a 375 degree oven until the cheese is sufficiently melted, less than 5 minutes.
 11. Take out of oven and sprinkle chopped tomatoes on top. Wait 1-2 minutes and then serve.
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 375°F
+parts:
+  - title: Taco meat
+    id: meat
+    ingredients:
+      - beef: 1 lb ground beef
+      - seasoning: 1 package taco seasoning
+      - water: Water as the package directs
+    steps:
+      - id: brown
+        do: Brown; drain
+        with: [beef]
+      - do: Add; cook as the package directs
+        with: [brown, seasoning, water]
+  - title: Beans
+    id: beans
+    ingredients:
+      - refried: 1 can refried beans
+      - cheese: 1 cup Monterey Jack cheese
+      - salsa: 1 cup mild salsa
+    steps:
+      - id: heat
+        do: Heat on the stove
+        with: [refried]
+      - do: Stir in until combined
+        with: [heat, cheese, salsa]
+  - title: Casserole
+    ingredients:
+      - chips: 2 cups corn chips, coarsely crushed
+      - cheese: 1 cup Monterey Jack cheese
+      - onions: 1 green onion, chopped
+      - olives: 1 (2 1/3 oz) can sliced black olives
+      - tomato: 1 tomato, chopped
+    steps:
+      - id: layer
+        do: Spread chips in an 8x8 dish; pour beans over; top with meat
+        with: [chips, beans, meat]
+      - id: top
+        do: Sprinkle over
+        with: [layer, cheese, onions, olives]
+      - id: bake
+        do: Bake until the cheese melts, under 5 min
+        with: [top]
+      - do: Sprinkle on; wait 1–2 min, then serve
+        with: [bake, tomato]
+```
+
 ---
 
 Subcategory: Casseroles

@@ -39,6 +39,60 @@ family favorite
 7. Whisk egg in a small bowl and brush over the top of the pot pie. Lightly salt the top of the pot pie.
 8. Bake for 30 minutes, or until the top is golden brown. Remove from oven, garnish with fresh parsley and serve.
 
+## Grid
+
+```yaml
+setup:
+  - Thaw the puff pastry out of its carton and paper wrapper
+  - Preheat oven to 400°F
+  - Spray a sheet pan with nonstick cooking spray
+parts:
+  - title: Filling
+    id: filling
+    ingredients:
+      - butter: 2 Tbsp butter
+      - celery: 4 celery stalks, diced
+      - carrots: 6 carrots, sliced
+      - onion: 1 sweet onion, diced
+      - potatoes: 2 red potatoes, diced
+      - garlic: 2 tsp minced garlic
+      - salt: 1 tsp salt
+      - pepper: Pepper to taste
+      - flour: 1/4 cup flour
+      - broth: 2 cups chicken broth
+      - cream_cheese: 1 (8 oz) package cream cheese
+      - chicken: 2 cups rotisserie chicken, shredded
+      - herbes: 1 tsp Herbes de Provence
+      - peas: 1/2 cup frozen peas
+    steps:
+      - id: saute
+        do: Melt butter in a large saucepan over medium-high; sauté 8–10 min until starting to soften
+        with: [butter, celery, carrots, onion, potatoes]
+      - id: sauce
+        do: Add garlic and season; mix in the rest; cook 5 min, stirring constantly
+        with: [saute, garlic, salt, pepper, flour, broth, cream_cheese]
+      - do: Fold in; pour onto the sheet pan
+        with: [sauce, chicken, herbes, peas]
+  - title: Pot Pie
+    ingredients:
+      - pastry: 1 (17.3 oz) package Pepperidge Farm puff pastry sheets
+      - egg: 1 egg
+      - salt_top: Pinch of salt
+      - parsley: 2 Tbsp fresh parsley, finely minced
+    steps:
+      - id: strips
+        do: Roll 2 sheets to the pan's width; cut into 1-inch strips; lay over the filling; trim the overhang
+        with: [filling, pastry]
+      - id: glaze
+        do: Whisk egg and brush over the top; salt lightly
+        with: [strips, egg, salt_top]
+      - id: bake
+        do: Bake 400°F 30 min until golden brown
+        with: [glaze]
+      - do: Garnish and serve
+        with: [bake, parsley]
+```
+
 ---
 
 Subcategory: Cream-style Soups

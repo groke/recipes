@@ -26,6 +26,38 @@
 5. Heat oven to 325°F. Place pie crust in 9-inch glass pie plate as directed on box for One-Crust Filled Pie. Pour filling into crust-lined plate. Arrange pecan halves in concentric circles on top of filling. With fork, gently press pecans into filling to glaze, keeping pecans in circular pattern.
 6. Bake 50 to 55 minutes or until filling is set and crust is golden brown. Cover crust edge with strips of foil after 40 minutes to prevent excessive browning. Cool completely on cooling rack, 3 to 4 hours, before slicing.
 
+## Grid
+
+```yaml
+setup:
+  - Heat oven to 325°F
+parts:
+  - ingredients:
+      - butter: 1/2 cup butter (not margarine)
+      - sugar: 1 cup sugar
+      - corn_syrup: 1 cup light corn syrup
+      - vanilla: 1 tsp vanilla bean paste or vanilla
+      - salt: 1/4 tsp salt
+      - eggs: 4 eggs, beaten
+      - crust: 1 Pillsbury refrigerated pie crust, softened as on box
+      - pecans: 1 1/4 cups pecan halves
+    steps:
+      - id: brown
+        do: Melt in a 2-quart saucepan, medium heat; cook 2–5 min, stirring, until foaming stops and brown bits form
+        with: [butter]
+      - id: dissolve
+        do: Stir in; cook on low 15–18 min, stirring often, until sugar dissolves; cool 1 hr
+        with: [brown, sugar, corn_syrup]
+      - id: filling
+        do: Add; whisk until well blended
+        with: [dissolve, vanilla, salt, eggs]
+      - id: fill
+        do: Pour filling into crust in a 9-inch glass pie plate; arrange pecans in circles on top and press in gently with a fork
+        with: [filling, crust, pecans]
+      - do: Bake 50–55 min until set and golden (foil on crust edge after 40 min); cool completely, 3–4 hr
+        with: [fill]
+```
+
 ---
 
 Subcategory: Pies

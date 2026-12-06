@@ -28,6 +28,41 @@ Easy dinner for a crowd or meal batching; freezes well.
 6. Secure the lid, turn the knob to Sealing position, set for 5 minutes.
 7. Natural release for 5 minutes then quick release. Stir and serve with garlic bread and salad.
 
+## Grid
+
+```yaml
+notes:
+  - Serve with garlic bread and salad.
+parts:
+  - ingredients:
+      - oil: 4 Tbsp olive oil
+      - onion: 1/2 cup sweet onion, diced
+      - garlic: 2 Tbsp garlic, minced
+      - beef: 1 to 2 lbs ground beef
+      - salt: 2 tsp salt
+      - water: 4 cups water
+      - basil: 1 tsp dried basil
+      - marjoram: 1 tsp dried marjoram
+      - spaghetti: 16 oz dry thin spaghetti
+      - sauce_garlic: 1 (24 oz) jar onion and garlic spaghetti sauce
+      - sauce_meat: 1 (24 oz) jar meat-flavored spaghetti sauce
+    steps:
+      - id: saute
+        do: Heat pot on Sauté (medium); add; sauté 3 min
+        with: [oil, onion]
+      - id: brown
+        do: Stir in; cook until most of the pink is gone (120°F)
+        with: [saute, garlic, beef, salt]
+      - id: deglaze
+        do: Press Cancel, then Manual; add water; scrape the bottom clean
+        with: [brown, water]
+      - id: layer
+        do: Add herbs; break spaghetti in thirds and lay on top; pour sauces over; fold in with tongs until all is covered
+        with: [deglaze, basil, marjoram, spaghetti, sauce_garlic, sauce_meat]
+      - do: Seal; cook 5 min; natural release 5 min, then quick release; stir
+        with: [layer]
+```
+
 ---
 
 Subcategory: Pasta

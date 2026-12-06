@@ -23,6 +23,45 @@
 5. Bake at 375 to 400 degrees for 8 to 10 minutes. Rub with butter immediately.
 6. Yields 2 to 3 dozen rolls, depending on size.
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 375–400°F
+notes:
+  - Makes 2 to 3 dozen rolls, depending on size.
+parts:
+  - ingredients:
+      - yeast: 2 yeast cakes
+      - warm_water: 1/4 cup warm water
+      - sugar_tsp: 1 tsp sugar
+      - sugar: 1/2 cup sugar
+      - butter: 1/2 cup butter
+      - salt: 2 tsp salt
+      - boiling: 1 cup boiling water
+      - eggs: 3 eggs, beaten
+      - flour: 4 1/2 cups flour
+      - butter_top: Butter for rubbing on top
+    steps:
+      - id: proof
+        do: Dissolve yeast in water; sprinkle with sugar; set aside
+        with: [yeast, warm_water, sugar_tsp]
+      - id: cream
+        do: Cream together in a large bowl
+        with: [sugar, butter, salt]
+      - id: hot
+        do: Stir in well; let cool
+        with: [cream, boiling]
+      - id: dough
+        do: Add yeast and eggs; stir in flour, mixing well
+        with: [hot, proof, eggs, flour]
+      - id: rise
+        do: Rise until doubled and bubbly; punch down; shape rolls on a cookie sheet; rise until doubled again
+        with: [dough]
+      - do: Bake 375–400°F 8–10 min; rub with butter right away
+        with: [rise, butter_top]
+```
+
 ---
 
 Subcategory: Rolls and Buns

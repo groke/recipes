@@ -27,6 +27,36 @@ Beef Stew made in an Instant Pot!
 1. Place everything in the Instant Pot and select the stew/meat setting (about 35 minutes). After it's done, allow 10 minutes before releasing the steam.
 2. Mix potato starch with a little beef broth then pour into stew while still hot to thicken. Heat with Saute function if needed.
 
+## Grid
+
+```yaml
+parts:
+  - title: Stew
+    ingredients:
+      - beef: 2 lbs beef chuck roast, fat trimmed, cut into 1–2 inch pieces
+      - onion: 1 medium onion, thinly sliced
+      - celery: 2 stalks celery, thickly sliced
+      - carrots: 6 carrots, thickly sliced
+      - potatoes: 2 very large potatoes, cut into 1–2 inch pieces
+      - tomato: 1/2 cup tomato juice
+      - salt: 2 tsp Redmond's salt
+      - broth: 1/3 cup beef broth
+    steps:
+      - id: pressure
+        do: Put everything in the Instant Pot; stew/meat setting (about 35 min); wait 10 min before releasing steam
+        with: [beef, onion, celery, carrots, potatoes, tomato, salt, broth]
+      - do: Pour into the hot stew to thicken; heat on Sauté if needed
+        with: [pressure, roux]
+  - title: Roux
+    id: roux
+    ingredients:
+      - cold_broth: 1/4 cup cold beef broth
+      - starch: 2 Tbsp potato starch
+    steps:
+      - do: Mix
+        with: [starch, cold_broth]
+```
+
 ---
 
 Subcategory: Stews

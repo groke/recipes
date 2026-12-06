@@ -27,6 +27,40 @@ like chicken stew
 6. Add chicken back into the pot, stir to combine.
 7. Serve with a bread product like biscuits or dinner rolls or in a pie crust if desired.
 
+## Grid
+
+```yaml
+notes:
+  - Serve with biscuits or dinner rolls, or in a pie crust if you like.
+parts:
+  - ingredients:
+      - broth: 1 3/4 cups chicken broth
+      - potatoes: 6 medium potatoes, peeled and cubed
+      - carrots: 2 cups baby carrots
+      - onion: 1/2 cup minced onion
+      - chicken: 10 chicken tenderloins, thawed
+      - salt: 1 tsp salt
+      - peas: 1 cup frozen peas
+      - milk: 1 cup milk
+      - butter: 2 Tbsp butter
+      - flour: 2 Tbsp flour
+    steps:
+      - id: pressure
+        do: Cook on Manual HIGH 3 min; natural release 6 min, then quick release
+        with: [broth, potatoes, carrots, onion, chicken, salt]
+      - id: cool
+        do: Take out the chicken, rest 5 min and shred; add peas to cool the pot so the milk won't curdle, then stir in milk
+        with: [pressure, peas, milk]
+      - id: paste
+        do: Mix into a paste
+        with: [butter, flour]
+      - id: thicken
+        do: Turn on sauté; when it bubbles, stir in the paste until melted and thickened
+        with: [cool, paste]
+      - do: Stir the shredded chicken back in
+        with: [thicken]
+```
+
 ---
 
 Subcategory: Soups and Stews - Other

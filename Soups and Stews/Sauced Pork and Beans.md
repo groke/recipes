@@ -15,6 +15,25 @@
 
 1. Cook about 2 hours on high or 4 hours on low.
 
+## Grid
+
+```yaml
+parts:
+  - ingredients:
+      - beans: 8 cans pork and beans
+      - bacon: 2 lbs bacon, 1-inch pieces, cooked
+      - brown_sugar: Brown sugar
+      - bbq: BBQ sauce
+      - ketchup: Ketchup
+      - onion: Onion
+    steps:
+      - id: combine
+        do: Combine in a slow cooker
+        with: [beans, bacon, brown_sugar, bbq, ketchup, onion]
+      - do: Cook about 2 hr on high or 4 hr on low
+        with: [combine]
+```
+
 ---
 
 Subcategory: Beans and Legumes

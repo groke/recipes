@@ -16,6 +16,21 @@
 
 1. Mix
 
+## Grid
+
+```yaml
+parts:
+  - ingredients:
+      - cocoa: 2/3 cup cocoa powder
+      - powdered_sugar: 3 cups powdered sugar
+      - butter: 1/2 cup butter
+      - vanilla: 1 tsp vanilla
+      - milk: 1/3 cup milk
+    steps:
+      - do: Mix
+        with: [cocoa, powdered_sugar, butter, vanilla, milk]
+```
+
 ---
 
 Subcategory: Desserts - Other

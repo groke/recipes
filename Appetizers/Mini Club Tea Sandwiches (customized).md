@@ -31,6 +31,39 @@ mini sandwiches great for appetizers or parties
 5. 1 slice of cheese, 1 slice of tomato, a slice of turkey, a slice of avocado and two pieces of bacon.
 6. Top with a second slice of bread and skewer with cocktails forks. Sprinkle with a pinch of sea salt and drizzle with olive oil.
 
+## Grid
+
+```yaml
+parts:
+  - ingredients:
+      - bread: 1 loaf sliced bread (about 20 slices)
+      - mayo: 3/4 cup mayonnaise
+      - salt_pepper: Kosher salt and freshly ground black pepper
+      - lettuce: 1 head Boston lettuce, separated into leaves
+      - cheese: 5 slices mild cheddar cheese
+      - tomato: 10 slices cocktail tomatoes
+      - turkey: 1 1/2 lbs store-bought carved turkey
+      - avocado: 1 avocado, thinly sliced
+      - bacon: 14 slices cooked bacon, halved
+      - sea_salt: Sea salt
+      - oil: Extra-virgin olive oil for drizzling
+    steps:
+      - id: toast
+        do: Trim crusts; halve slices if desired; toast lightly on both sides
+        with: [bread]
+      - id: spread
+        do: Spread mayo on the bread; season
+        with: [toast, mayo, salt_pepper]
+      - id: layer
+        do: Layer a lettuce leaf (torn to size), 1 slice each of cheese, tomato, turkey and avocado, and 2 pieces of bacon
+        with: [spread, lettuce, cheese, tomato, turkey, avocado, bacon]
+      - id: top
+        do: Top with a second slice of bread; skewer with cocktail forks
+        with: [layer]
+      - do: Sprinkle with a pinch of sea salt; drizzle with olive oil
+        with: [top, sea_salt, oil]
+```
+
 ---
 
 Subcategory: Wraps and Rolls

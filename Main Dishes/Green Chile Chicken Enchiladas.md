@@ -27,6 +27,54 @@
 10. Remove from oven, sprinkle remaining 1/2 cup of cheese over all the enchiladas. Bake for another 5 to 10 minutes until the cheese is melted.
 11. Serve with Mexican or Spanish rice, corn, sour cream, and salsa or pico de gallo.
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 400°F
+notes:
+  - Serve with Mexican or Spanish rice, corn, sour cream, and salsa or pico de gallo.
+parts:
+  - title: Enchiladas
+    ingredients:
+      - tortillas: 12 flour tortillas
+      - sauce: 2 (28 oz) cans Macado green chile enchilada sauce
+      - salt_sauce: 1 tsp salt
+      - cheese_fill: Shredded cheddar for filling (1/4 cup per tortilla)
+      - cheese_top: Remaining 1/2 cup shredded cheddar (4 1/2 cups in all)
+    steps:
+      - id: griddle
+        do: If raw, cook on a griddle until lightly golden on each side
+        with: [tortillas]
+      - id: heat
+        do: Heat in the chicken's skillet
+        with: [sauce, salt_sauce]
+      - id: split
+        do: Spread 1 cup sauce in a 9x13 dish; stir the diced chicken into the rest
+        with: [heat, cooked_chicken]
+      - id: fill
+        do: Fill each with 1/3 cup chicken mix and 1/4 cup cheese; wrap like a burrito; roll in the dish's sauce and place in the dish; pour leftover sauce over
+        with: [griddle, split, cheese_fill]
+      - id: bake
+        do: Cover with foil; bake 400°F 20 min
+        with: [fill]
+      - do: Sprinkle on; bake 5–10 min more until melted
+        with: [bake, cheese_top]
+  - title: Chicken
+    id: cooked_chicken
+    ingredients:
+      - chicken: 6 chicken breasts, boneless and skinless
+      - garlic: 1 tsp garlic powder
+      - salt: 1 tsp salt
+      - oil: 2 Tbsp olive oil
+    steps:
+      - id: season
+        do: Season
+        with: [chicken, garlic, salt]
+      - do: Cook in hot oil in a skillet to 165°F; rest 10 min; dice
+        with: [season, oil]
+```
+
 ---
 
 Subcategory: Tacos, Burritos and Enchiladas

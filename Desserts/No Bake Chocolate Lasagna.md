@@ -24,6 +24,44 @@
 6. Allow the dessert to rest for about 5 minutes so that the pudding can firm up further.
 7. Spread the remaining Cool Whip over the top. Sprinkle mini chocolate chips evenly over the top. Place in the freezer for 1 hour, or the refrigerator for 4 hours before serving.
 
+## Grid
+
+```yaml
+parts:
+  - ingredients:
+      - oreos: 1 package regular Oreo cookies (~36)
+      - butter: 6 Tbsp butter, melted
+      - cream_cheese: 1 (8 oz) package cream cheese, softened
+      - milk_small: 2 Tbsp cold milk
+      - sugar: 1/4 cup sugar
+      - cool_whip: 1 1/4 cups Cool Whip (from a 12 oz tub)
+      - pudding: 2 (3.9 oz) packages chocolate instant pudding
+      - milk: 3 1/4 cups cold milk
+      - cool_whip_rest: Rest of the Cool Whip
+      - chips: 1 1/2 cups mini chocolate chips
+    steps:
+      - id: crumbs
+        do: Crush into fine crumbs
+        with: [oreos]
+      - id: crust
+        do: Stir in; press into a 9x13 dish; refrigerate
+        with: [crumbs, butter]
+      - id: beat
+        do: Beat with a mixer until light and fluffy
+        with: [cream_cheese]
+      - id: cream_layer
+        do: Mix in well, then stir in the Cool Whip
+        with: [beat, milk_small, sugar, cool_whip]
+      - id: pudding_layer
+        do: Whisk several minutes until it starts to thicken
+        with: [pudding, milk]
+      - id: layers
+        do: Spread the cream cheese layer over the crust, then the pudding over that; rest 5 min
+        with: [crust, cream_layer, pudding_layer]
+      - do: Spread on top; sprinkle with chips; freeze 1 hour or refrigerate 4 hours
+        with: [layers, cool_whip_rest, chips]
+```
+
 ---
 
 Subcategory: Cookies and Bars

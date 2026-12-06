@@ -34,6 +34,56 @@
 10. crushed red pepper flakes
 11. sauteed zucchini or yellow squash
 
+## Grid
+
+```yaml
+notes:
+  - You can cook the rice in a rice cooker or Instant Pot instead.
+  - You can bake the bacon instead (separate recipe).
+  - "Optional add-ins: sliced scallions, fresh cilantro, grape or cherry tomatoes, sriracha mayo, crushed red pepper flakes, sautéed zucchini or yellow squash."
+parts:
+  - title: Fried rice
+    ingredients:
+      - water: 7 cups water
+      - rice: 5 cups uncooked white rice
+      - bacon: 12+ slices bacon
+      - onion: 1 large yellow onion, diced
+      - peppers: 1 cup bell peppers, diced
+      - sausage: 1 lb Jimmy Dean breakfast sausage
+      - eggs: 10 eggs, beaten
+      - peas: 1 cup frozen peas
+    steps:
+      - id: cook_rice
+        do: Boil; cover and simmer on medium-low until tender and water is absorbed, 20–25 min
+        with: [water, rice]
+      - id: cook_bacon
+        do: Cook in a large skillet, medium-high, turning, until browned, about 10 min; drain and crumble; keep the fat in the skillet
+        with: [bacon]
+      - id: veg
+        do: Cook in the bacon fat, stirring often, until onion is translucent
+        with: [onion, peppers]
+      - id: cook_sausage
+        do: Cook until no longer pink
+        with: [sausage]
+      - id: scramble
+        do: Scramble in the same skillet, medium heat, until slightly set, 1–3 min
+        with: [eggs]
+      - id: bowl
+        do: Combine in your biggest mixing bowl
+        with: [peas, cook_bacon, veg, cook_sausage, scramble, cook_rice]
+      - do: Pour sauce over; fold until evenly mixed
+        with: [bowl, sauce]
+  - title: Sauce
+    id: sauce
+    ingredients:
+      - aminos: 1/2 cup coconut aminos or soy sauce
+      - olive: 1/4 cup olive oil
+      - sesame: 1/2 tsp sesame oil
+    steps:
+      - do: Stir together in a liquid measuring cup
+        with: [aminos, olive, sesame]
+```
+
 ---
 
 Subcategory: Egg Dishes

@@ -63,6 +63,84 @@ This cake is so good no frosting is needed. The frosting tastes just like Oreo c
 27. Generously pipe the frosting onto the cupcakes. Top immediately with crushed Oreo pieces, a drizzle of ganache and/or mini Oreo cookies.
 28. Refrigerate unused frosting.
 
+## Grid
+
+```yaml
+setup:
+  - Put liners in cupcake tins
+  - Preheat oven to 350°F
+notes:
+  - The time estimate is a guess.
+  - You'll need a stand mixer with whisk and paddle attachments, a large piping bag, and a Wilton 1M piping tip.
+  - Lay a damp kitchen towel over the mixing bowl to cut down on powdered sugar clouds.
+  - If the frosting is too thick, add cream 1 Tbsp at a time. If too thin, add powdered sugar 1/4 cup at a time.
+  - Refrigerate unused frosting.
+parts:
+  - title: Cupcakes
+    id: cupcakes
+    ingredients:
+      - hot_water: 3/4 cup very hot water
+      - espresso: 1 1/2 tsp instant espresso or coffee
+      - chips: 1/3 cup chocolate chips, dark or milk
+      - cocoa: 1/3 cup black cocoa powder
+      - flour: 3/4 cup all-purpose flour
+      - sugar: 3/4 cup sugar
+      - salt: 1/2 tsp salt
+      - soda: 1/2 tsp baking soda
+      - eggs: 2 large eggs, room temperature
+      - oil: 1/3 cup vegetable oil
+      - vinegar: 1 tsp white vinegar
+      - vanilla: 1 tsp vanilla extract
+      - oreos: 1 cup Oreos, roughly chopped
+    steps:
+      - id: melt
+        do: Stir espresso into hot water until dissolved; add chips and cocoa, sit 2 min, stir
+        with: [hot_water, espresso, chips, cocoa]
+      - id: dry
+        do: Stir in until just combined (don't overmix)
+        with: [melt, flour, sugar, salt, soda]
+      - id: wet
+        do: Mix in eggs one at a time, then the rest until smooth (batter is thin)
+        with: [dry, eggs, oil, vinegar, vanilla]
+      - id: fold
+        do: Fold in with a spatula
+        with: [wet, oreos]
+      - do: Fill liners 3/4 full; bake 18 min until a toothpick comes out mostly clean; cool in pan 10 min, then freeze 15 min
+        with: [fold]
+  - title: Oreo buttercream frosting
+    id: frosting
+    ingredients:
+      - butter: 1 cup unsalted butter, room temperature
+      - powdered: 3 1/2 cups (1 lb box) powdered sugar
+      - cream: 1/4 cup heavy whipping cream
+      - frost_salt: 1/2 tsp salt
+      - frost_vanilla: 2 tsp vanilla extract
+      - frost_oreos: Oreo cookies, enough for 1/2 cup fine crumbs
+    steps:
+      - id: beat
+        do: Beat with paddle on medium until smooth, 30 sec
+        with: [butter]
+      - id: sweeten
+        do: Add sugar a cup at a time, alternating with splashes of cream
+        with: [beat, powdered, cream]
+      - id: oreo_prep
+        do: Open; scrape out the cream filling and save it; crush the cookies super fine (to pass the piping tip)
+        with: [frost_oreos]
+      - do: Add salt, vanilla, Oreo cream and crumbs; mix on low until incorporated
+        with: [sweeten, frost_salt, frost_vanilla, oreo_prep]
+  - title: Finish
+    ingredients:
+      - crushed: Roughly crushed Oreos (optional)
+      - ganache: Ganache (optional)
+      - mini: Mini Oreo cookies (optional)
+    steps:
+      - id: pipe
+        do: Spoon frosting into the piping bag; pipe generously onto cupcakes
+        with: [cupcakes, frosting]
+      - do: Top right away
+        with: [pipe, crushed, ganache, mini]
+```
+
 ---
 
 Subcategory: Cakes

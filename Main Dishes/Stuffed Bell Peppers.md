@@ -25,6 +25,45 @@ Seasoned ground beef and rice baked in bell peppers
 5. Preheat oven to 350 degrees.
 6. Fill the pepper "bowls" with the meat and rice mixture. Spoon the remaining tomato sauce over the top of the stuffed peppers. Cover and bake until the peppers are tender, about 30 minutes.
 
+## Grid
+
+```yaml
+setup:
+  - Preheat oven to 350°F
+parts:
+  - ingredients:
+      - peppers: 10 large bell peppers
+      - water: 8 cups water
+      - ice: Ice water
+      - beef: 2 lbs ground beef or ground chicken
+      - onion: 1 1/2 cups onion, diced
+      - garlic: 2 tsp garlic, minced
+      - sauce: Half of the tomato sauce (1 3/4 cups / 14 oz can)
+      - parsley: 2 Tbsp fresh parsley, minced, or 1 Tbsp dried
+      - salt: 2 tsp sea salt
+      - pepper: 1/2 tsp black pepper
+      - rice: 4 cups cooked rice
+      - rest_sauce: Rest of the tomato sauce
+    steps:
+      - id: cut
+        do: Cut off tops; remove seeds
+        with: [peppers]
+      - id: blanch
+        do: Blanch in boiling water 1–2 min until tender-crisp; drain; cool in ice water 3 min; set in a casserole dish
+        with: [cut, water, ice]
+      - id: brown
+        do: Cook in a large sauté pan, crumbling, until barely done (150°F); drain fat
+        with: [beef, onion]
+      - id: season
+        do: Stir in
+        with: [brown, garlic, sauce, parsley, salt, pepper]
+      - id: filling
+        do: Stir in
+        with: [season, rice]
+      - do: Fill peppers; spoon sauce over; cover and bake about 30 min until peppers are tender
+        with: [blanch, filling, rest_sauce]
+```
+
 ---
 
 Subcategory: Stuffed Peppers

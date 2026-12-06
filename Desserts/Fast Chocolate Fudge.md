@@ -21,6 +21,44 @@
 5. Remove bowl from heat and continue to stir until chocolate is fully melted and mixture is smooth, about 2 minutes. Stir in walnuts. Transfer fudge to prepared pan and spread in even layer with spatula. Refrigerate until set, about 2 hours. Remove fudge from pan using foil and cut into squares.
 6. TO MAKE DOUBLE BATCH: Line 13 by 9-inch pan with two sheets of foil placed perpendicular to each other and double amounts of all ingredients. In step 2, use large heatproof bowl and Dutch oven containing 4 cups simmering water.
 
+## Grid
+
+```yaml
+setup:
+  - Fold a 12-inch length of extra-wide heavy foil to 7 1/2 inches wide; fit it, folds down, into an 8-inch square pan with the ends overhanging
+  - Spray the foil with nonstick cooking spray
+notes:
+  - Chocolate quality affects flavor and texture; Ghirardelli semisweet and unsweetened are preferred.
+  - Don't leave out the walnuts; they are crucial to the texture. Toasted nuts work too.
+  - Take the bowl off the heat before the chocolate is fully melted, or it can separate and turn greasy.
+  - The fudge gets drier the longer it is stored. Wrap tightly in plastic; keep in a cool place up to 2 weeks or freeze up to 3 months. Bring frozen fudge to room temperature before cutting.
+  - "Double batch: line a 13x9 pan with two sheets of foil placed crosswise, double everything, and use a large bowl over a Dutch oven with 4 cups simmering water."
+parts:
+  - ingredients:
+      - semisweet: 16 oz semisweet chocolate, chopped fine
+      - unsweetened: 2 oz unsweetened chocolate, chopped fine
+      - soda: 1/2 tsp baking soda
+      - salt: 1/8 tsp salt
+      - milk: 14 oz can sweetened condensed milk
+      - vanilla: 1 Tbsp vanilla extract
+      - walnuts: 1 cup chopped walnuts
+    steps:
+      - id: toss
+        do: Toss in a medium heatproof bowl until the soda is evenly spread
+        with: [semisweet, unsweetened, soda, salt]
+      - id: stir
+        do: Stir in
+        with: [toss, milk, vanilla]
+      - id: melt
+        do: Set over a saucepan with 2 cups simmering water; stir until almost melted, 2–4 min
+        with: [stir]
+      - id: smooth
+        do: Off heat, stir until smooth, about 2 min; stir in
+        with: [melt, walnuts]
+      - do: Spread in the pan; refrigerate until set, about 2 hours; lift out by the foil and cut into squares
+        with: [smooth]
+```
+
 ---
 
 Subcategory: Chocolate
