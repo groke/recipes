@@ -29,4 +29,4 @@ traditional American pie for Thanksgiving and Christmas
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/libbys-famous-pumpkin-pie/2953725> · Subcategory: Pies
+Subcategory: Pies

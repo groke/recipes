@@ -35,4 +35,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/chicken-stir-fry-with-rice-noodles/2035625> · Subcategory: Stir-Fries
+Subcategory: Stir-Fries

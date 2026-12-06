@@ -27,4 +27,4 @@ Seasoned ground beef and rice baked in bell peppers
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/stuffed-bell-peppers/2428403> · Subcategory: Stuffed Peppers
+Subcategory: Stuffed Peppers

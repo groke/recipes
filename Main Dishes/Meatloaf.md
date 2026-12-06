@@ -25,4 +25,4 @@ Golden on the outside, tender on the inside.
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/meatloaf/2340746> · Subcategory: Meatloaf
+Subcategory: Meatloaf

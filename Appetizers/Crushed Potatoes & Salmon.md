@@ -32,4 +32,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/crushed-potatoes-salmon/2035598> · Subcategory: Vegetable
+Subcategory: Vegetable

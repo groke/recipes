@@ -19,4 +19,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/easy-salsa/2476793> · Subcategory: Other - Misc
+Subcategory: Other - Misc

@@ -25,4 +25,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/chicken-quesadillas/1883227> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

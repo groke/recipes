@@ -29,4 +29,4 @@ like chicken stew
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/instant-pot-crustless-chicken-pot-pie/2724097> · Subcategory: Soups and Stews - Other
+Subcategory: Soups and Stews - Other

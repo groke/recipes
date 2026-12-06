@@ -20,4 +20,4 @@ One-Crust Pie
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/standard-pie-crust/1909611> · Subcategory: Pies
+Subcategory: Pies

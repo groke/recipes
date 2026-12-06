@@ -21,4 +21,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/peppermint-bark/1909704> · Subcategory: Candies
+Subcategory: Candies

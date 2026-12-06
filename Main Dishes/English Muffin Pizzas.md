@@ -21,4 +21,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/english-muffin-pizzas/1883322> · Subcategory: Pizza and Calzones
+Subcategory: Pizza and Calzones

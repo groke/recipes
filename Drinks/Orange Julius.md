@@ -21,4 +21,4 @@ Orange juice with a hint of vanilla gives this smoothie a delightful flavor.
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/orange-julius/1909732> · Subcategory: Smoothies
+Subcategory: Smoothies

@@ -28,4 +28,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/z-cafe-rio-sweet-pork-salad-assembly/1909569> · Subcategory: Meat and Seafood
+Subcategory: Meat and Seafood

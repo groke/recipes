@@ -34,4 +34,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/hawaiian-haystacks/1883222> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

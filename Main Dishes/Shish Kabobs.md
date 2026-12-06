@@ -36,4 +36,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/shish-kabobs/1883293> · Subcategory: Meat - Steaks and Chops
+Subcategory: Meat - Steaks and Chops

@@ -33,4 +33,4 @@ Adapted from rice cooker method
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/mexican-rice/2649804> · Subcategory: Rice
+Subcategory: Rice

@@ -22,4 +22,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/cilantro-ranch-dressing/1909556> · Subcategory: Dressings and Vinaigrettes
+Subcategory: Dressings and Vinaigrettes

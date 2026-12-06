@@ -17,4 +17,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/sauced-pork-and-beans/1883556> · Subcategory: Beans and Legumes
+Subcategory: Beans and Legumes

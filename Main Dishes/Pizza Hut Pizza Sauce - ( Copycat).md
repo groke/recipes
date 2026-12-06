@@ -26,4 +26,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/pizza-hut-pizza-sauce-copycat/1883339> · Subcategory: Pizza and Calzones
+Subcategory: Pizza and Calzones

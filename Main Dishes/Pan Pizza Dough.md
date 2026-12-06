@@ -23,4 +23,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/pan-pizza-dough/1883332> · Subcategory: Pizza and Calzones
+Subcategory: Pizza and Calzones

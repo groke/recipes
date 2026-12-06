@@ -26,4 +26,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/black-bean-soup/1883552> · Subcategory: Beans and Legumes
+Subcategory: Beans and Legumes

@@ -35,4 +35,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/taco-soup/1883304> · Subcategory: Beans and Legumes
+Subcategory: Beans and Legumes

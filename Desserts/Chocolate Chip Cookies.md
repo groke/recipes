@@ -25,4 +25,4 @@ Kevin's Favorite from Betty Crocker
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/chocolate-chip-cookies/1909577> · Subcategory: Cookies and Bars
+Subcategory: Cookies and Bars

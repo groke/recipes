@@ -24,4 +24,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/natalyn-calzone-dough/2022950> · Subcategory: Pizza and Calzones
+Subcategory: Pizza and Calzones

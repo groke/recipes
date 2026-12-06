@@ -20,4 +20,4 @@ Moist, refreshing cake with glaze instead of frosting. Great for potlucks, funer
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/lemon-cake/1909618> · Subcategory: Cakes
+Subcategory: Cakes

@@ -2,7 +2,7 @@
 
 **Serves:** 1 · **Prep:** 15 min · **Cook:** 15 min · **Total:** 30 min
 
-**Source:** <https://www.justapinch.com/recipes/skinny-chicken-cordon-bleu-bake.html> (BigOven linked to <https://www.mastercook.com/app/recipe/WebRecipeDetails?recipeId=11223697>, which is gone)
+**Source:** <https://www.justapinch.com/recipes/skinny-chicken-cordon-bleu-bake.html>
 
 ## Ingredients
 
@@ -23,7 +23,3 @@
 3. Spread chicken in the dish; season with salt and pepper. Layer ham and swiss cheese on top.
 4. Pour the soup mixture over, top with stuffing, and sprinkle with cheddar.
 5. Cover with foil and bake 35-40 minutes, uncovering for the last 10 so the cheese melts.
-
----
-
-BigOven: <https://www.bigoven.com/recipe/skinny-chicken-cordon-bleu-bake/2335538>

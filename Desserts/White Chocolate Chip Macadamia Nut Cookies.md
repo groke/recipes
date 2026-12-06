@@ -25,4 +25,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/white-chocolate-chip-macadamia-nut-cookies/1909605> · Subcategory: Cookies and Bars
+Subcategory: Cookies and Bars

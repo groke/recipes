@@ -20,4 +20,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/no-bake-cookies/1909754> · Subcategory: Cookies and Bars
+Subcategory: Cookies and Bars

@@ -31,4 +31,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/thai-peanut-chicken-noodles/2022992> · Subcategory: Stir-Fries
+Subcategory: Stir-Fries

@@ -38,4 +38,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/chicken-shawarma/2022970> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

@@ -16,4 +16,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/white-rice/2491476> · Subcategory: Rice
+Subcategory: Rice

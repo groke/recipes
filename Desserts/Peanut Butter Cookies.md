@@ -22,4 +22,4 @@ From Grace Walker Maupin
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/peanut-butter-cookies/1909581> · Subcategory: Cookies and Bars
+Subcategory: Cookies and Bars

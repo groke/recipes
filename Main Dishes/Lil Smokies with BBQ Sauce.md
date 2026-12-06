@@ -15,4 +15,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/lil-smokies-with-bbq-sauce/2011607> · Subcategory: Slow Cooker
+Subcategory: Slow Cooker

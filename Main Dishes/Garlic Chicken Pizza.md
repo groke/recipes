@@ -18,4 +18,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/garlic-chicken-pizza/1883329> · Subcategory: Pizza and Calzones
+Subcategory: Pizza and Calzones

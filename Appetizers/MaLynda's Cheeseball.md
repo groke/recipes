@@ -20,4 +20,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/malyndas-cheeseball/1883484> · Subcategory: Cheese
+Subcategory: Cheese

@@ -29,4 +29,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/theresas-hamburger-soup/1883587> · Subcategory: Meat and Poultry
+Subcategory: Meat and Poultry

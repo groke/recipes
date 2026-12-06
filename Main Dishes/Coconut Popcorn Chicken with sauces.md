@@ -38,4 +38,4 @@ at-home takeout
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/coconut-popcorn-chicken-with-sauces/2679999> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

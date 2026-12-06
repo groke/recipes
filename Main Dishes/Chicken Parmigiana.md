@@ -33,4 +33,4 @@ Easy and delicious dish for when company comes.
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/chicken-parmigiana/1883100> · Subcategory: Pasta
+Subcategory: Pasta

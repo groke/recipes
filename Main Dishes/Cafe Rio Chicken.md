@@ -21,4 +21,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/cafe-rio-chicken/1909560> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

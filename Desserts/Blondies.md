@@ -27,4 +27,4 @@ SimplyRecipes.com
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/blondies/1909608> · Subcategory: Cookies and Bars
+Subcategory: Cookies and Bars

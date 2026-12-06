@@ -20,4 +20,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/roasted-vegetables/1883574> · Subcategory: Vegetables
+Subcategory: Vegetables

@@ -22,7 +22,3 @@
 ## Directions
 
 1. Wash your potatoes then cut them into quarters. Add the cut potatoes, butter, water, garlic, salt, and pepper to the Instant Pot. Seal the lid and set to cook for 6 minutes on high pressure. (Make sure your knob is set to "sealing") When the potatoes are done cooking, switch the steam to vent. Once that is complete, open the pot and add the milk and sour cream. Mash with a potato masher or use a handheld mixer. Add in the half the green onions, half the bacon and 1.5 cups of cheese. Use a spatula or spoon to combine well. (Add more salt & pepper to taste, if needed) Place in a baking dish (I use an 8x8) top with the additional cheese, bacon and green onions. Bake at 350 F for 20 minutes. Serve & enjoy immediately.
-
----
-
-BigOven: <https://www.bigoven.com/recipe/instant-pot-twice-baked-potato-casserole-recipe/2299687>

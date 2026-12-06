@@ -24,4 +24,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/creamy-tuscan-garlic-chicken/1995144> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

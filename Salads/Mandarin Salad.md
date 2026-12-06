@@ -34,4 +34,4 @@ Betty Crocker
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/mandarin-salad/1883580> · Subcategory: Green Salads
+Subcategory: Green Salads

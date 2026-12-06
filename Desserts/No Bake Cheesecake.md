@@ -27,4 +27,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/no-bake-cheesecake/1909629> · Subcategory: Cakes
+Subcategory: Cakes

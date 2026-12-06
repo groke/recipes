@@ -25,4 +25,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/deannas-rolls/1883429> · Subcategory: Rolls and Buns
+Subcategory: Rolls and Buns

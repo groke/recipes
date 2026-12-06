@@ -19,4 +19,4 @@ Serve with rice or as an appetizer
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/grape-jelly-meatballs/1883557> · Subcategory: Main Dish - Other
+Subcategory: Main Dish - Other

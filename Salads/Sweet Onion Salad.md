@@ -33,4 +33,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/sweet-onion-salad/1883585> · Subcategory: Green Salads
+Subcategory: Green Salads

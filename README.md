@@ -1,6 +1,6 @@
 # Recipes
 
-187 recipes exported from BigOven.
+187 recipes.
 
 ## Appetizers
 

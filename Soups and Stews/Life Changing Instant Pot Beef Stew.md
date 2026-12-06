@@ -29,4 +29,4 @@ Beef Stew made in an Instant Pot!
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/life-changing-instant-pot-beef-stew/2061646> · Subcategory: Stews
+Subcategory: Stews

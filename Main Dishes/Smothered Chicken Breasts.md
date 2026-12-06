@@ -25,4 +25,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/smothered-chicken-breasts/1883093> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

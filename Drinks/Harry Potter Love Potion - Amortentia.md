@@ -17,4 +17,4 @@ Harry Potter Potion
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/harry-potter-love-potion-amortentia/2147086> · Subcategory: Punch
+Subcategory: Punch

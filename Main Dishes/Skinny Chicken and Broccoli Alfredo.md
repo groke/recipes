@@ -28,4 +28,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/skinny-chicken-and-broccoli-alfredo/1883012> · Subcategory: Pasta
+Subcategory: Pasta

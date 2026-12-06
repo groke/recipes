@@ -34,7 +34,3 @@
 8. Round bottom roast would be a good substitute for chuck roast.
 9. Freeze the leftover meat in zip top bags or make bowls out of them!
 10. This would also work in the slow cooker. I would sear the meat in a deep skillet and then pop it all into a slow cooker on the low setting for 6-8 hours or until the meat shreds easily with two forks. You could make it on high as well but the meat probably won’t be as tender.
-
----
-
-BigOven: <https://www.bigoven.com/recipe/restaurant-style-beef-shawarma-pressure-cooker/2035580>

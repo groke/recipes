@@ -40,4 +40,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/slow-cooker-chicken-parmesan-pasta/2071409> · Subcategory: Slow Cooker
+Subcategory: Slow Cooker

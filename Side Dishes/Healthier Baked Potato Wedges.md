@@ -24,4 +24,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/healthier-baked-potato-wedges/2491525> · Subcategory: Potatoes
+Subcategory: Potatoes

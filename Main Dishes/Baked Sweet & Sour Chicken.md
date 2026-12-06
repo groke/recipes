@@ -31,4 +31,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/baked-sweet-sour-chicken/1882978> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

@@ -32,4 +32,4 @@ Great for camping and at home.
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/walking-tacos/1896932> · Subcategory: Tacos, Burritos and Enchiladas
+Subcategory: Tacos, Burritos and Enchiladas

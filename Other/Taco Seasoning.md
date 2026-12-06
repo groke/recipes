@@ -20,4 +20,4 @@ use with 10 lbs ground meat
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/taco-seasoning/1883318> · Subcategory: Other - Misc
+Subcategory: Other - Misc

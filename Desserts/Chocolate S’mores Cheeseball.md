@@ -27,4 +27,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/chocolate-smores-cheeseball/2074939> · Subcategory: Cookies and Bars
+Subcategory: Cookies and Bars

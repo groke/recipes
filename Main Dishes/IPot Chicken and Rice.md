@@ -32,4 +32,4 @@ Tastes like homemade Rice-a-Roni
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/ipot-chicken-and-rice/2601420> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

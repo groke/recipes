@@ -27,4 +27,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/donut-muffins/1928394> · Subcategory: Desserts - Other
+Subcategory: Desserts - Other

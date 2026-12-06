@@ -16,4 +16,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/bright-red-smoothie/2690850> · Subcategory: Smoothies
+Subcategory: Smoothies

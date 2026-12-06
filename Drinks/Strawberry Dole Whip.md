@@ -18,4 +18,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/strawberry-dole-whip/1958676> · Subcategory: Shakes and Floats
+Subcategory: Shakes and Floats

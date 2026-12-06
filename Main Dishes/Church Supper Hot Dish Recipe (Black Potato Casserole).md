@@ -29,4 +29,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/church-supper-hot-dish-recipe-black-potato-casserole/1883287> · Subcategory: Casseroles
+Subcategory: Casseroles

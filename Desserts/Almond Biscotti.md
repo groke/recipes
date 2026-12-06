@@ -27,4 +27,4 @@ One of Grandma Theresa's favorites that we make for her each Christmas
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/almond-biscotti/1909600> · Subcategory: Cookies and Bars
+Subcategory: Cookies and Bars

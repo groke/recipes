@@ -18,4 +18,4 @@ From Grandmother Virginia McHarg
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/simple-cole-slaw-dressing/1883581> · Subcategory: Coleslaw
+Subcategory: Coleslaw

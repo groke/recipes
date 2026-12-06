@@ -23,4 +23,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/fast-chocolate-fudge/2497349> · Subcategory: Chocolate
+Subcategory: Chocolate

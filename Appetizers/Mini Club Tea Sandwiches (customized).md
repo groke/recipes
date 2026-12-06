@@ -33,4 +33,4 @@ mini sandwiches great for appetizers or parties
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/mini-club-tea-sandwiches-customized/2329475> · Subcategory: Wraps and Rolls
+Subcategory: Wraps and Rolls

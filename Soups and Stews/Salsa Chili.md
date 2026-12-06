@@ -24,4 +24,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/salsa-chili/1883563> · Subcategory: Chili
+Subcategory: Chili

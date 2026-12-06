@@ -28,4 +28,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/white-chocolate-dipped-peppermint-sugar-cookies/2063338> · Subcategory: Cookies and Bars
+Subcategory: Cookies and Bars

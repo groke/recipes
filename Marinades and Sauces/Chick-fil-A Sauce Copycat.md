@@ -16,4 +16,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/chick-fil-a-sauce-copycat/2724095> · Subcategory: Sauce
+Subcategory: Sauce

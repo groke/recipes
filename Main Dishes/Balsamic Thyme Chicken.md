@@ -26,4 +26,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/balsamic-thyme-chicken/1883112> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

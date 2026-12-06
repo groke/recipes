@@ -38,4 +38,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/keto-creamy-chicken-soup/1883568> · Subcategory: Cream-style Soups
+Subcategory: Cream-style Soups

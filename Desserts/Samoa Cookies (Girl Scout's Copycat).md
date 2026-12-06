@@ -29,4 +29,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/samoa-cookies-girl-scouts-copycat/1909713> · Subcategory: Cookies and Bars
+Subcategory: Cookies and Bars

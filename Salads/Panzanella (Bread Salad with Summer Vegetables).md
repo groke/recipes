@@ -33,7 +33,3 @@
 2. In a large serving bowl combine peas, tomatoes, cucumber, sweet peppers, red onion, olives and basil.
 3. For dressing: In a small screw-top jar combine the 1/4 cup olive oil, the vinegar, mustard, garlic, 1/2 teaspoon salt and 1/8 teaspoon pepper. Cover and shake well to combine.
 4. Add bread and dress salad when ready to serve.
-
----
-
-BigOven: <https://www.bigoven.com/recipe/panzanella-bread-salad-with-summer-vegetables/2017965>

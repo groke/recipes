@@ -36,7 +36,3 @@
 6. Add cabbage and carrot; toss on high heat 2-3 minutes, until tender but still crunchy.
 7. Add noodles, bok choy and the rest of the sauce. Toss on high heat until coated and hot.
 8. Garnish with green onion (and sesame seeds) to serve.
-
----
-
-BigOven: <https://www.bigoven.com/recipe/yaki-udon-noodles-stir-fry/3048597>

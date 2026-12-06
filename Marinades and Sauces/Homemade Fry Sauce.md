@@ -17,4 +17,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/homemade-fry-sauce/2491528> · Subcategory: Sauce
+Subcategory: Sauce

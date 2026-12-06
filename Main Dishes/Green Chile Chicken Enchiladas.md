@@ -29,4 +29,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/green-chile-chicken-enchiladas/2308569> · Subcategory: Tacos, Burritos and Enchiladas
+Subcategory: Tacos, Burritos and Enchiladas

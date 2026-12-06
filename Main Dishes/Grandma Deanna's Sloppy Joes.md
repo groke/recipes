@@ -21,4 +21,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/grandma-deannas-sloppy-joes/1883562> · Subcategory: Sandwiches and Wraps
+Subcategory: Sandwiches and Wraps

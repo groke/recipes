@@ -28,4 +28,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/cucumber-tomato-salad/1883582> · Subcategory: Vegetable Salads
+Subcategory: Vegetable Salads

@@ -35,4 +35,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/chili-con-carne/1883285> · Subcategory: Meat - Other
+Subcategory: Meat - Other

@@ -26,4 +26,4 @@ Easy breakfast recipe to use a lot of eggs in a hurry.
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/german-pancakes/1882942> · Subcategory: Egg Dishes
+Subcategory: Egg Dishes

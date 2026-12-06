@@ -19,7 +19,3 @@
 4. Remove the dish from the oven and set to cool. Then cover and refrigerate.
 5. The next morning scoop the thickened cream into a jar or jars, and cover and put back in the refrigerator. You can use the leftover cream for baking..
 6. Spread the clotted cream on freshly baked scones.
-
----
-
-BigOven: <https://www.bigoven.com/recipe/homemade-clotted-cream/1939164>

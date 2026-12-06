@@ -23,4 +23,4 @@ from Where's Mom Now That I Need Her
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/simple-corn-bread/1883381> · Subcategory: Baked Goods
+Subcategory: Baked Goods

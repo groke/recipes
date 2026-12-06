@@ -24,4 +24,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/easy-slow-cooker-french-dip/2042700> · Subcategory: Slow Cooker
+Subcategory: Slow Cooker

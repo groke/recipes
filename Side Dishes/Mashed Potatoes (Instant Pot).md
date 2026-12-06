@@ -22,4 +22,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/mashed-potatoes-instant-pot/1883468> · Subcategory: Potatoes
+Subcategory: Potatoes

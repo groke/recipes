@@ -26,4 +26,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/carne-asada/2484570> · Subcategory: Tacos, Burritos and Enchiladas
+Subcategory: Tacos, Burritos and Enchiladas

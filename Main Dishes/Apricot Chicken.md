@@ -18,4 +18,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/apricot-chicken/1883554> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

@@ -21,4 +21,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/apple-crisp/2476798> · Subcategory: Fruit Crisps
+Subcategory: Fruit Crisps

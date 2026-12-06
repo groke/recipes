@@ -28,7 +28,3 @@
 ## Directions
 
 1. Heat oil in a large pot over medium-high heat. Add carrots, onion and celery and saute 3 minutes. Add garlic and saute 30 seconds longer. Stir in vegetable broth, tomatoes, farro, oregano, bay leaf and season with salt to taste. Lay parsley in a mound on top of soup and bring soup to a boil. Reduce heat just below medium. Cover and cook 20 minutes, then remove parsley, stir in kale and cook 10 - 15 minutes longer, adding in cannellini beans during last few minutes of cooking, until both farro and kale are tender.Remove bay leaf, stir in lemon juice and add additional vegetable broth or some water to thin soup as desired (the farro will absorb more liquid as the soup rests). Serve warm topping each serving with feta cheese.Recipe source: adapted from BHG
-
----
-
-BigOven: <https://www.bigoven.com/recipe/mediterranean-kale-cannellini-and-farro-stew/1928390>

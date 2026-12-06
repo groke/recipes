@@ -33,4 +33,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/chocolate-chip-pumpkin-bread/1883417> · Subcategory: Pumpkin Bread
+Subcategory: Pumpkin Bread

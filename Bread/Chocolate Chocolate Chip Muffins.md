@@ -23,4 +23,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/chocolate-chocolate-chip-muffins/1883392> · Subcategory: Muffins
+Subcategory: Muffins

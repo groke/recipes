@@ -28,4 +28,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/browned-butter-pecan-pie/1909744> · Subcategory: Pies
+Subcategory: Pies

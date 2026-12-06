@@ -27,4 +27,4 @@ From the Haugens - Given to Kevin & Meg as part of a wedding gift
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/monster-cookies/1909753> · Subcategory: Cookies and Bars
+Subcategory: Cookies and Bars

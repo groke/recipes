@@ -18,4 +18,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/italian-chicken/1883560> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

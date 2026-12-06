@@ -22,4 +22,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/restaurant-style-pizza-crust/1883336> · Subcategory: Pizza and Calzones
+Subcategory: Pizza and Calzones

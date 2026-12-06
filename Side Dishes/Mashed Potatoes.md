@@ -25,4 +25,4 @@ basic mashed potatoes for any occasion
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/mashed-potatoes/2776492> · Subcategory: Potatoes
+Subcategory: Potatoes

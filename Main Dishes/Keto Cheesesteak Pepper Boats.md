@@ -26,4 +26,4 @@ Similar to stuffed pepper but assembled differently
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/keto-cheesesteak-pepper-boats/2476568> · Subcategory: Stuffed Peppers
+Subcategory: Stuffed Peppers

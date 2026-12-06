@@ -36,4 +36,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/navajo-tacos/2042720> · Subcategory: Tacos, Burritos and Enchiladas
+Subcategory: Tacos, Burritos and Enchiladas

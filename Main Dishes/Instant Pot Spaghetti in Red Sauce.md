@@ -30,4 +30,4 @@ Easy dinner for a crowd or meal batching; freezes well.
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/instant-pot-spaghetti-in-red-sauce/2724099> · Subcategory: Pasta
+Subcategory: Pasta

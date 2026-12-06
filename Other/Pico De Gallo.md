@@ -20,4 +20,4 @@ This favorite Mexican condiment pairs well with most Mexican dishes or is great 
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/pico-de-gallo/1883593> · Subcategory: Other - Misc
+Subcategory: Other - Misc

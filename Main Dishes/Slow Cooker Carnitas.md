@@ -25,4 +25,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/slow-cooker-carnitas/1909773> · Subcategory: Meat - Other
+Subcategory: Meat - Other

@@ -25,4 +25,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/chicken-with-creamy-sundried-tomato-basil-pesto-sauce-speckle-sauce/1883232> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

@@ -21,4 +21,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/baked-spaghetti/1883281> · Subcategory: Pasta
+Subcategory: Pasta

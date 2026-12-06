@@ -19,4 +19,4 @@ Sweet Pork that can be used for salads, tacos, or burritos.
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/copycat-cafe-rio-sweet-pork/1909549> · Subcategory: Meat - Steaks and Chops
+Subcategory: Meat - Steaks and Chops

@@ -16,4 +16,4 @@ Frozen treat
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/dole-whip/2578333> · Subcategory: Frozen Treats
+Subcategory: Frozen Treats

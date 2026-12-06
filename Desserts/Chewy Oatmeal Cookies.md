@@ -27,4 +27,4 @@ Mom's Best Cookie – a Nancy Hunter recipe ** “We ate thousands of these!” 
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/chewy-oatmeal-cookies/1909594> · Subcategory: Cookies and Bars
+Subcategory: Cookies and Bars

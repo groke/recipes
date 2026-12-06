@@ -24,4 +24,4 @@ Also works well with turkey or turkey breast, just double the recipe according t
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/herb-roasted-chicken/1883116> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

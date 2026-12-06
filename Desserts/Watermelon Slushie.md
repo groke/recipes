@@ -16,4 +16,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/watermelon-slushie/1909727> · Subcategory: Frozen Treats
+Subcategory: Frozen Treats

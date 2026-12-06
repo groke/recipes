@@ -21,4 +21,4 @@ Passed down from Grandma's Grace Walker Maupin and Ruby June Maupin Emerson. The
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/z-blanch-cookies/1909602> · Subcategory: Cookies and Bars
+Subcategory: Cookies and Bars

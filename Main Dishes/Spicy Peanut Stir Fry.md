@@ -23,4 +23,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/spicy-peanut-stir-fry/1883207> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

@@ -26,4 +26,4 @@ Steak is excellent on its own. Serve with grilled French bread. Would be easy to
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/santa-maria-bbq-tri-tip-steak/2601480> · Subcategory: Meat - Steaks and Chops
+Subcategory: Meat - Steaks and Chops

@@ -24,4 +24,4 @@ Both a dessert and a post workout treat
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/pb-protein-cups/3032869> · Subcategory: Cereals
+Subcategory: Cereals

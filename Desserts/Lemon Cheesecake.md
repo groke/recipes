@@ -34,4 +34,4 @@ Great Cake, crust is only okay
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/lemon-cheesecake/1909716> · Subcategory: Cakes
+Subcategory: Cakes

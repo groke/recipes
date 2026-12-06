@@ -18,4 +18,4 @@ also known as Camel's Eye, egg in a hole
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/powerhouse/1883386> · Subcategory: Egg Dishes
+Subcategory: Egg Dishes

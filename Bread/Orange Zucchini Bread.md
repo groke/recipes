@@ -35,4 +35,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/orange-zucchini-bread/2441015> · Subcategory: Zucchini Bread
+Subcategory: Zucchini Bread

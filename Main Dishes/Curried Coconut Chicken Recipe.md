@@ -27,4 +27,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/curried-coconut-chicken-recipe/2126722> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

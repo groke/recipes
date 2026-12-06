@@ -40,4 +40,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/bang-bang-chicken/2035623> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

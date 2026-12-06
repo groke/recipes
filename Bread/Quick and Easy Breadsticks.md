@@ -25,4 +25,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/quick-and-easy-breadsticks/1883478> · Subcategory: Rolls and Buns
+Subcategory: Rolls and Buns

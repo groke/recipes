@@ -23,4 +23,4 @@ Easy and filling recipe great for lunch or dinner.
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/crock-pot-corn-chowder/1922724> · Subcategory: Chowders
+Subcategory: Chowders

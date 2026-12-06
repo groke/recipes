@@ -18,4 +18,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/pudding-filled-chocolate-cupcakes-with-ganache/1909685> · Subcategory: Cakes
+Subcategory: Cakes

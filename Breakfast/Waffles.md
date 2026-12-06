@@ -24,4 +24,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/waffles/1883378> · Subcategory: Waffles
+Subcategory: Waffles

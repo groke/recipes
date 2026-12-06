@@ -21,4 +21,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/tater-tot-casserole/1883216> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

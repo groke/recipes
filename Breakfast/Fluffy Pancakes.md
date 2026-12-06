@@ -23,4 +23,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/fluffy-pancakes/2011595> · Subcategory: Pancakes
+Subcategory: Pancakes

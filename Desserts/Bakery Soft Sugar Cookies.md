@@ -24,4 +24,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/bakery-soft-sugar-cookies/1909580> · Subcategory: Cookies and Bars
+Subcategory: Cookies and Bars

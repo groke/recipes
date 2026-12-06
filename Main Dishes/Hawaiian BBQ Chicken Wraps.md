@@ -25,4 +25,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/hawaiian-bbq-chicken-wraps/2035605> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

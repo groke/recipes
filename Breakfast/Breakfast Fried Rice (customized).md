@@ -36,4 +36,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/breakfast-fried-rice-customized/2966282> · Subcategory: Egg Dishes
+Subcategory: Egg Dishes

@@ -45,4 +45,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/cinnabon-copycat/1883480> · Subcategory: Baked Goods
+Subcategory: Baked Goods

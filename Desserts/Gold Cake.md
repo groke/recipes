@@ -20,4 +20,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/gold-cake/1909622> · Subcategory: Cakes
+Subcategory: Cakes

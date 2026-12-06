@@ -25,4 +25,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/slow-cooker-cheesy-bacon-ranch-potatoes-customized/2023046> · Subcategory: Potatoes
+Subcategory: Potatoes

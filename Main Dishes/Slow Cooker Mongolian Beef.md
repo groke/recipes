@@ -24,4 +24,4 @@ at-home takeout
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/slow-cooker-mongolian-beef/2680010> · Subcategory: Meat - Other
+Subcategory: Meat - Other

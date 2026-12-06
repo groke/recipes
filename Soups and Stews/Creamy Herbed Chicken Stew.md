@@ -29,4 +29,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/creamy-herbed-chicken-stew/1883553> · Subcategory: Stews
+Subcategory: Stews

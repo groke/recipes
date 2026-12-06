@@ -19,4 +19,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/vinaigrette-salad-dressing/2495351> · Subcategory: Other - Misc
+Subcategory: Other - Misc

@@ -17,4 +17,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/peanut-butter-rice-crispy-bars/1909771> · Subcategory: Cookies and Bars
+Subcategory: Cookies and Bars

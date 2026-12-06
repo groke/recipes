@@ -29,4 +29,4 @@ Reminds us of a homemade Rice-a-Roni but better and with chicken.
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/chicken-scampi-and-garlic-parmesan-rice/2680166> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

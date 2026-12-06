@@ -29,4 +29,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/english-scones/1883406> · Subcategory: Quick Bread
+Subcategory: Quick Bread

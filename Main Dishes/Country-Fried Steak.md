@@ -32,4 +32,4 @@ Also known as chicken fried steak. Not to be confused with chicken. When they do
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/country-fried-steak/1883236> · Subcategory: Meat - Steaks and Chops
+Subcategory: Meat - Steaks and Chops

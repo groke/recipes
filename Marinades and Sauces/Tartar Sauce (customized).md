@@ -25,4 +25,4 @@ Sauce
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/tartar-sauce-customized/2341701> · Subcategory: Sauce
+Subcategory: Sauce

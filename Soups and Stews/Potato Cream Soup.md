@@ -28,4 +28,4 @@ adapted from guest chef Lindsey Sorgard, at TammysRecipes.com
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/potato-cream-soup/1883590> · Subcategory: Cream-style Soups
+Subcategory: Cream-style Soups

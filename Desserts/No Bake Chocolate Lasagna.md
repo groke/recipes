@@ -26,4 +26,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/no-bake-chocolate-lasagna/1909683> · Subcategory: Cookies and Bars
+Subcategory: Cookies and Bars

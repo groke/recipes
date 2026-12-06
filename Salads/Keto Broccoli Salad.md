@@ -27,4 +27,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/keto-broccoli-salad/2476553> · Subcategory: Vegetable Salads
+Subcategory: Vegetable Salads

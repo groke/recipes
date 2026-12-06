@@ -34,4 +34,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/chinese-fried-rice/1882995> · Subcategory: Stir-Fries
+Subcategory: Stir-Fries

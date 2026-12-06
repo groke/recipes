@@ -22,4 +22,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/crepes/1883441> · Subcategory: Pancakes
+Subcategory: Pancakes

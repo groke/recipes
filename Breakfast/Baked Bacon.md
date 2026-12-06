@@ -17,4 +17,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/baked-bacon/2584850> · Subcategory: Meat and Seafood
+Subcategory: Meat and Seafood

@@ -32,4 +32,4 @@ almost like a muffin
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/keto-breakfast-bombs/2484595> · Subcategory: Baked Goods
+Subcategory: Baked Goods

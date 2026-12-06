@@ -20,4 +20,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/deannas-zucchini-bread/1883415> · Subcategory: Zucchini Bread
+Subcategory: Zucchini Bread

@@ -33,4 +33,4 @@ This recipe has half the sour cream as the original
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/twice-baked-potatoes/2001629> · Subcategory: Potatoes
+Subcategory: Potatoes

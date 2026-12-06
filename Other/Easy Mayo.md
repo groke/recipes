@@ -20,4 +20,4 @@ Great alone or use as the base to make aioli.
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/easy-mayo/2819461> · Subcategory: Other - Misc
+Subcategory: Other - Misc

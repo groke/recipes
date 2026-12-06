@@ -27,4 +27,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/prince-funeral-potatoes/2126676> · Subcategory: Potatoes
+Subcategory: Potatoes

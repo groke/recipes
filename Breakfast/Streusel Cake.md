@@ -36,4 +36,4 @@ from Betty Crocker
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/streusel-cake/1883395> · Subcategory: Baked Goods
+Subcategory: Baked Goods

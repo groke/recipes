@@ -31,4 +31,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/lemon-bars/1909739> · Subcategory: Cookies and Bars
+Subcategory: Cookies and Bars

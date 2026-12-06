@@ -23,4 +23,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/fried-chicken-and-gravy/1883209> · Subcategory: Poultry - Chicken
+Subcategory: Poultry - Chicken

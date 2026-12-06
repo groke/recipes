@@ -27,4 +27,4 @@ Soft caramels we made as gifts at the holidays
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/homemade-caramels/2956861> · Subcategory: Candies
+Subcategory: Candies

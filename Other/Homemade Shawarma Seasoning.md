@@ -27,4 +27,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/homemade-shawarma-seasoning/2035589> · Subcategory: Other - Misc
+Subcategory: Other - Misc

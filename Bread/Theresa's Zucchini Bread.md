@@ -22,4 +22,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/theresas-zucchini-bread/1883411> · Subcategory: Zucchini Bread
+Subcategory: Zucchini Bread

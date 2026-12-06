@@ -23,4 +23,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/chocolate-fudge-icing/1909784> · Subcategory: Dessert Sauces
+Subcategory: Dessert Sauces

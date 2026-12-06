@@ -20,4 +20,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/alfredo-pasta-and-chicken/1883041> · Subcategory: Pasta
+Subcategory: Pasta

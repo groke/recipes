@@ -23,4 +23,4 @@
 
 ---
 
-BigOven: <https://www.bigoven.com/recipe/monkey-bread/1883425> · Subcategory: Popovers and Yorkshire Puddings
+Subcategory: Popovers and Yorkshire Puddings
