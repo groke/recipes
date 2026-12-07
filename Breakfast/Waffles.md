@@ -52,3 +52,4 @@ parts:
 ---
 
 Subcategory: Waffles
+Tags: vegetarian, quick, sweet, warm

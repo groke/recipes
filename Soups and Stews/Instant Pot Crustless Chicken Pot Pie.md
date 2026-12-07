@@ -64,3 +64,4 @@ parts:
 ---
 
 Subcategory: Soups and Stews - Other
+Tags: chicken, instant-pot, savory, warm

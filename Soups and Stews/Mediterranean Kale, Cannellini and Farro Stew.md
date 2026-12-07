@@ -70,3 +70,7 @@ parts:
       - do: Remove bay leaf; stir in lemon juice; thin as you like; top each serving with feta
         with: [simmer, lemon, thin, feta]
 ```
+
+---
+
+Tags: vegetarian, stovetop, savory, warm

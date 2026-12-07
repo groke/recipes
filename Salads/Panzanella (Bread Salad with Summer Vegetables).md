@@ -79,3 +79,7 @@ parts:
       - do: Shake in a covered jar to combine
         with: [oil, vinegar, mustard, garlic, salt, pepper]
 ```
+
+---
+
+Tags: vegetarian, grill, oven, quick, savory, cold

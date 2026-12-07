@@ -69,3 +69,4 @@ parts:
 ---
 
 Subcategory: Poultry - Chicken
+Tags: chicken, oven, fried, sweet, savory, warm

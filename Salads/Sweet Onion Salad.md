@@ -74,3 +74,4 @@ parts:
 ---
 
 Subcategory: Green Salads
+Tags: vegetarian, oven, quick, sweet, savory, cold

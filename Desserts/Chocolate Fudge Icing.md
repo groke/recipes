@@ -50,3 +50,4 @@ parts:
 ---
 
 Subcategory: Dessert Sauces
+Tags: vegetarian, stovetop, quick, sweet

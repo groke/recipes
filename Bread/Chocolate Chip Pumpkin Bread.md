@@ -78,3 +78,4 @@ parts:
 ---
 
 Subcategory: Pumpkin Bread
+Tags: vegetarian, oven, sweet

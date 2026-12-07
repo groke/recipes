@@ -66,3 +66,4 @@ parts:
 ---
 
 Subcategory: Cream-style Soups
+Tags: pork, stovetop, savory, warm

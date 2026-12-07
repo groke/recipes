@@ -74,3 +74,4 @@ parts:
 ---
 
 Subcategory: Cakes
+Tags: vegetarian, no-cook, sweet, cold, make-ahead

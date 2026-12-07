@@ -81,3 +81,4 @@ parts:
 ---
 
 Subcategory: Poultry - Chicken
+Tags: chicken, fried, quick, savory, warm

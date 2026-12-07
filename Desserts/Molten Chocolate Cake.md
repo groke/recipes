@@ -69,3 +69,4 @@ parts:
 ---
 
 Subcategory: Cakes
+Tags: vegetarian, oven, quick, sweet, warm

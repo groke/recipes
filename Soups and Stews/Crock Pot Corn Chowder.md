@@ -50,3 +50,4 @@ parts:
 ---
 
 Subcategory: Chowders
+Tags: pork, slow-cooker, savory, warm

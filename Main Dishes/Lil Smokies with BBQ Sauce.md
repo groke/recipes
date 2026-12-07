@@ -28,3 +28,4 @@ parts:
 ---
 
 Subcategory: Slow Cooker
+Tags: pork, slow-cooker, sweet, savory, warm

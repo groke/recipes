@@ -89,3 +89,7 @@ parts:
       - do: Serve on pitas with sauce, tomatoes, onion and pickles
         with: [beef, pitas, sauce, tomatoes, onion, pickles]
 ```
+
+---
+
+Tags: beef, instant-pot, savory, warm, make-ahead

@@ -66,3 +66,4 @@ parts:
 ---
 
 Subcategory: Rolls and Buns
+Tags: vegetarian, oven, savory, warm

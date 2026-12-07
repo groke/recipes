@@ -104,3 +104,7 @@ parts:
       - do: Season; serve with the pea sauce
         with: [fry, salt, pea_sauce]
 ```
+
+---
+
+Tags: pork, stovetop, fried, savory, warm, make-ahead

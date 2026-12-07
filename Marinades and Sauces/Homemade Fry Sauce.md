@@ -36,3 +36,4 @@ parts:
 ---
 
 Subcategory: Sauce
+Tags: vegetarian, no-cook, quick, savory

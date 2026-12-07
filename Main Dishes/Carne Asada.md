@@ -57,3 +57,4 @@ parts:
 ---
 
 Subcategory: Tacos, Burritos and Enchiladas
+Tags: beef, grill, savory, warm, make-ahead

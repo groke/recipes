@@ -71,3 +71,4 @@ parts:
 ---
 
 Subcategory: Quick Bread
+Tags: vegetarian, oven, sweet, warm, make-ahead

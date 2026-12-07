@@ -48,3 +48,4 @@ parts:
 ---
 
 Subcategory: Baked Goods
+Tags: vegetarian, oven, quick, sweet, warm

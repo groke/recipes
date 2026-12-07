@@ -48,3 +48,4 @@ parts:
 ---
 
 Subcategory: Sauce
+Tags: vegetarian, no-cook, savory, make-ahead

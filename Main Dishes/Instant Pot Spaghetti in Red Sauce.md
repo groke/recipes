@@ -66,3 +66,4 @@ parts:
 ---
 
 Subcategory: Pasta
+Tags: beef, instant-pot, savory, warm, make-ahead

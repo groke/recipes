@@ -50,3 +50,4 @@ parts:
 ---
 
 Subcategory: Pizza and Calzones
+Tags: chicken, oven, savory, warm

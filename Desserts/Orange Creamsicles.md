@@ -47,3 +47,4 @@ parts:
 ---
 
 Subcategory: Frozen Treats
+Tags: vegetarian, no-cook, sweet, cold, make-ahead

@@ -66,3 +66,4 @@ parts:
 ---
 
 Subcategory: Casseroles
+Tags: beef, oven, stovetop, savory, warm

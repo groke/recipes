@@ -61,3 +61,7 @@ parts:
       - do: Bake 350°F 20 min; serve right away
         with: [top]
 ```
+
+---
+
+Tags: pork, instant-pot, oven, savory, warm

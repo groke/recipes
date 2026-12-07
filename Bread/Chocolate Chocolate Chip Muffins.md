@@ -63,3 +63,4 @@ parts:
 ---
 
 Subcategory: Muffins
+Tags: vegetarian, oven, sweet, warm

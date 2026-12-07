@@ -73,3 +73,4 @@ parts:
 ---
 
 Subcategory: Roasts
+Tags: beef, oven, stovetop, savory, warm

@@ -55,3 +55,4 @@ parts:
 ---
 
 Subcategory: Egg Dishes
+Tags: vegetarian, oven, quick, sweet, warm

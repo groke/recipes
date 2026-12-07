@@ -59,3 +59,4 @@ parts:
 ---
 
 Subcategory: Meatloaf
+Tags: beef, oven, savory, warm

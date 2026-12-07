@@ -35,3 +35,4 @@ parts:
 ---
 
 Subcategory: Coleslaw
+Tags: vegetarian, stovetop, quick, sweet

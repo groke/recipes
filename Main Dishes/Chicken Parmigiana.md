@@ -93,3 +93,4 @@ parts:
 ---
 
 Subcategory: Pasta
+Tags: chicken, oven, stovetop, fried, savory, warm

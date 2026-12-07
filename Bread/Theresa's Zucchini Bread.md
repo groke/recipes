@@ -52,3 +52,4 @@ parts:
 ---
 
 Subcategory: Zucchini Bread
+Tags: vegetarian, oven, sweet

@@ -62,3 +62,4 @@ parts:
 ---
 
 Subcategory: Cakes
+Tags: vegetarian, oven, sweet, make-ahead

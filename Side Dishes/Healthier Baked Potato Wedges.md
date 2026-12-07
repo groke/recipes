@@ -59,3 +59,4 @@ parts:
 ---
 
 Subcategory: Potatoes
+Tags: vegetarian, oven, savory, warm

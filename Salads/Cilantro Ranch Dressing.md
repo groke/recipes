@@ -47,3 +47,4 @@ parts:
 ---
 
 Subcategory: Dressings and Vinaigrettes
+Tags: vegetarian, no-cook, quick, savory, make-ahead

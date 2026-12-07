@@ -66,3 +66,4 @@ parts:
 ---
 
 Subcategory: Stews
+Tags: chicken, slow-cooker, savory, warm

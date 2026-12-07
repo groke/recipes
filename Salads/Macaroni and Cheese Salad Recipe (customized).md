@@ -59,3 +59,4 @@ parts:
 ---
 
 Subcategory: Pasta Salads
+Tags: vegetarian, stovetop, savory, cold

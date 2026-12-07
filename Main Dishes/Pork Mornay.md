@@ -89,3 +89,4 @@ parts:
 ---
 
 Subcategory: Meat - Other
+Tags: pork, stovetop, fried, savory, warm, make-ahead

@@ -47,3 +47,4 @@ parts:
 ---
 
 Subcategory: Sandwiches and Wraps
+Tags: beef, stovetop, sweet, savory, warm

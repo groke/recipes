@@ -75,3 +75,4 @@ parts:
 ---
 
 Subcategory: Beans and Legumes
+Tags: beef, stovetop, quick, savory, warm

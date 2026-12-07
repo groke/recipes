@@ -49,3 +49,4 @@ parts:
 ---
 
 Subcategory: Cakes
+Tags: vegetarian, oven, stovetop, sweet

@@ -58,3 +58,7 @@ parts:
       - do: Fry in the hot oil until golden brown; drain on paper towels
         with: [roll, oil]
 ```
+
+---
+
+Tags: chicken, stovetop, fried, savory, warm

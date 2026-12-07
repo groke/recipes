@@ -40,3 +40,4 @@ parts:
 ---
 
 Subcategory: Shakes and Floats
+Tags: vegetarian, no-cook, quick, sweet, cold

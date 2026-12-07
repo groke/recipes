@@ -60,3 +60,7 @@ parts:
       - do: Cover with foil; bake 35–40 min, uncovering for the last 10
         with: [top]
 ```
+
+---
+
+Tags: chicken, pork, oven, stovetop, savory, warm

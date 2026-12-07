@@ -45,3 +45,7 @@ parts:
       - do: Scoop the thickened cream into jars; cover and refrigerate
         with: [chill]
 ```
+
+---
+
+Tags: vegetarian, oven, sweet, cold, make-ahead

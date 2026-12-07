@@ -62,3 +62,4 @@ parts:
 ---
 
 Subcategory: Potatoes
+Tags: oven, stovetop, savory, warm

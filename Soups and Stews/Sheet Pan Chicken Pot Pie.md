@@ -96,3 +96,4 @@ parts:
 ---
 
 Subcategory: Cream-style Soups
+Tags: chicken, oven, stovetop, savory, warm

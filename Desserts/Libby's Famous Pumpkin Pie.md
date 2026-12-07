@@ -69,3 +69,4 @@ parts:
 ---
 
 Subcategory: Pies
+Tags: vegetarian, oven, sweet, cold

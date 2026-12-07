@@ -44,3 +44,4 @@ parts:
 ---
 
 Subcategory: Other - Misc
+Tags: vegetarian, no-cook, quick, savory

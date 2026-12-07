@@ -43,3 +43,4 @@ parts:
 ---
 
 Subcategory: Meat and Seafood
+Tags: pork, oven, savory, warm

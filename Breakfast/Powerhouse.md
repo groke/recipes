@@ -45,3 +45,4 @@ parts:
 ---
 
 Subcategory: Egg Dishes
+Tags: vegetarian, stovetop, quick, savory, warm

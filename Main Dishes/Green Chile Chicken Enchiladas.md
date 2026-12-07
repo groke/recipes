@@ -78,3 +78,4 @@ parts:
 ---
 
 Subcategory: Tacos, Burritos and Enchiladas
+Tags: chicken, oven, stovetop, savory, warm

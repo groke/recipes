@@ -44,3 +44,4 @@ parts:
 ---
 
 Subcategory: Pizza and Calzones
+Tags: pork, oven, quick, savory, warm

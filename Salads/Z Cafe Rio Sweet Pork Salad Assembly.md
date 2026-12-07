@@ -59,3 +59,4 @@ parts:
 ---
 
 Subcategory: Meat and Seafood
+Tags: pork, fried, savory, warm

@@ -43,3 +43,4 @@ parts:
 ---
 
 Subcategory: Poultry - Chicken
+Tags: chicken, slow-cooker, savory, warm

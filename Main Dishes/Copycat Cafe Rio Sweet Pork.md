@@ -44,3 +44,4 @@ parts:
 ---
 
 Subcategory: Meat - Steaks and Chops
+Tags: pork, slow-cooker, sweet, savory, warm

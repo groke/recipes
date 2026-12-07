@@ -51,3 +51,4 @@ parts:
 ---
 
 Subcategory: Vegetables
+Tags: vegetarian, oven, savory, warm

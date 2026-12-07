@@ -66,3 +66,4 @@ parts:
 ---
 
 Subcategory: Cookies and Bars
+Tags: vegetarian, no-cook, sweet, cold, make-ahead

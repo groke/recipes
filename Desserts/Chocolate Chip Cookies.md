@@ -63,3 +63,4 @@ parts:
 ---
 
 Subcategory: Cookies and Bars
+Tags: vegetarian, oven, sweet

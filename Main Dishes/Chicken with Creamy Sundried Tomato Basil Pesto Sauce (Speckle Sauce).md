@@ -60,3 +60,4 @@ parts:
 ---
 
 Subcategory: Poultry - Chicken
+Tags: chicken, stovetop, savory, warm

@@ -53,3 +53,4 @@ parts:
 ---
 
 Subcategory: Popovers and Yorkshire Puddings
+Tags: vegetarian, oven, sweet, warm

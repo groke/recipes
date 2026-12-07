@@ -56,3 +56,4 @@ parts:
 ---
 
 Subcategory: Poultry - Chicken
+Tags: chicken, stovetop, fried, savory, warm

@@ -65,3 +65,4 @@ parts:
 ---
 
 Subcategory: Desserts - Other
+Tags: vegetarian, oven, quick, sweet, warm

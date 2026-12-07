@@ -80,3 +80,4 @@ parts:
 ---
 
 Subcategory: Slow Cooker
+Tags: chicken, instant-pot, slow-cooker, stovetop, savory, warm

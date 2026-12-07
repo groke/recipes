@@ -46,3 +46,4 @@ parts:
 ---
 
 Subcategory: Cookies and Bars
+Tags: vegetarian, stovetop, quick, sweet

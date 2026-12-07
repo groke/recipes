@@ -55,3 +55,7 @@ parts:
       - do: Top each with a roasted tomato
         with: [rub, roast]
 ```
+
+---
+
+Tags: vegetarian, oven, savory, warm

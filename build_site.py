@@ -17,6 +17,9 @@ Format:
           - do: Final step               # last step: the rightmost cell
 
 Ingredient rows are drawn in the order the steps use them.
+
+Tags go in a "Tags: chicken, quick, warm" line after the closing ---,
+and must come from TAGS.
 Run: python build_site.py
 """
 import html
@@ -33,6 +36,11 @@ ROOT = Path(__file__).parent
 SITE = ROOT / "site"
 PHOTO_WIDTH = 800
 MAX_STEP_COLUMNS = 5  # more than this runs off a printed letter page
+TAGS = {
+    "chicken", "beef", "pork", "seafood", "vegetarian",
+    "instant-pot", "slow-cooker", "grill", "oven", "stovetop", "fried", "no-cook",
+    "quick", "sweet", "savory", "spicy", "cold", "warm", "keto", "make-ahead",
+}
 CSS = """
 body { font: 16px/1.45 Georgia, serif; max-width: 52rem; margin: 2rem auto; padding: 0 1rem; color: #222; }
 a { color: #8a3b12; }
@@ -49,9 +57,13 @@ table.grid { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 
 .grid td.part { font-style: italic; background: #f3f3f3; }
 .grid td.step { background: #fbf1e3; }
 .grid td.setup { background: #e8eef5; font-style: italic; }
+.tags a { display: inline-block; margin: 0 .3rem .3rem 0; padding: .05rem .5rem; border-radius: 1rem; background: #f3e6da; text-decoration: none; font-size: .85rem; }
+#cloud { text-align: center; line-height: 2; margin: .5rem 0 1rem; }
+#cloud button { font: inherit; color: #8a3b12; background: none; border: 1px solid transparent; border-radius: 1rem; padding: 0 .4rem; cursor: pointer; }
+#cloud button.on { background: #8a3b12; color: #fff; }
 @media print {
   body { margin: 0; max-width: none; font-size: 11pt; }
-  .nav, .footer, #search { display: none; }
+  .nav, .footer, #search, .tags { display: none; }
   h1 { font-size: 18pt; }
   h2 { font-size: 13pt; margin: .4rem 0; }
   .photo { max-height: 1.3in; }
@@ -220,13 +232,25 @@ def copy_photo(src, dest):
 def build_recipe(md_path, failures):
     title, header, sections, footer = split_md(md_path.read_text(encoding="utf-8"))
     category = md_path.parent.name
+    tags = []
+    match = re.search(r"^Tags:(.*)$", footer, flags=re.M)
+    if match:
+        footer = (footer[:match.start()] + footer[match.end():]).strip()
+        tags = [t.strip() for t in match.group(1).split(",") if t.strip()]
+        unknown = [t for t in tags if t not in TAGS]
+        if unknown:
+            failures.append((md_path, [f"unknown tags {unknown}; add them to TAGS or fix the spelling"]))
     header = re.sub(r"^!\[.*\]\(.*\)\s*$", "", header, flags=re.M)
     body = [f'<p class="nav"><a href="../index.html">All recipes</a> › {html.escape(category)}</p>']
     photo = md_path.with_suffix(".jpg")
     if photo.exists():
         copy_photo(photo, SITE / "img" / category / photo.name)
         body.append(f'<img class="photo" src="../img/{quote(category)}/{quote(photo.name)}" alt="">')
-    body += [f"<h1>{html.escape(title)}</h1>", markdown.markdown(header)]
+    body.append(f"<h1>{html.escape(title)}</h1>")
+    if tags:
+        body.append('<p class="tags">' + "".join(
+            f'<a href="../index.html#tag={quote(t)}">{html.escape(t)}</a>' for t in tags) + "</p>")
+    body.append(markdown.markdown(header))
 
     grid = None
     if "Grid" in sections:
@@ -250,7 +274,7 @@ def build_recipe(md_path, failures):
     out = SITE / category / (md_path.stem + ".html")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page(title, "\n".join(body), "../style.css"), encoding="utf-8")
-    return category, title, f"{quote(category)}/{quote(out.name)}", bool(grid)
+    return category, title, f"{quote(category)}/{quote(out.name)}", bool(grid), tags
 
 
 def main():
@@ -262,23 +286,50 @@ def main():
             recipes.append(build_recipe(md_path, failures))
 
     body = ['<h1>Recipes</h1>',
-            '<input id="search" type="search" placeholder="Search recipes" autofocus>']
+            '<input id="search" type="search" placeholder="Search recipes or tags" autofocus>']
+    counts = {}
+    for r in recipes:
+        for t in r[4]:
+            counts[t] = counts.get(t, 0) + 1
+    if counts:
+        most = max(counts.values())
+        body.append('<div id="cloud">' + " ".join(
+            f'<button data-tag="{html.escape(t)}" title="{n} recipes" '
+            f'style="font-size:{0.85 + 1.4 * (n / most) ** 0.5:.2f}rem">{html.escape(t)}</button>'
+            for t, n in sorted(counts.items())) + "</div>")
     for category in sorted({r[0] for r in recipes}):
-        items = "".join(f'<li><a href="{href}">{html.escape(t)}</a>{" ▦" if g else ""}</li>'
-                        for c, t, href, g in recipes if c == category)
+        items = "".join(f'<li data-tags="{" ".join(tags)}"><a href="{href}">{html.escape(t)}</a>'
+                        f'{" ▦" if g else ""}</li>'
+                        for c, t, href, g, tags in recipes if c == category)
         body.append(f'<section><h2>{html.escape(category)}</h2><ul>{items}</ul></section>')
     body.append("""<script>
-document.getElementById('search').addEventListener('input', e => {
-  const q = e.target.value.toLowerCase();
+const search = document.getElementById('search');
+const picked = new Set();
+function filter() {
+  const q = search.value.toLowerCase();
   for (const s of document.querySelectorAll('section')) {
     let any = false;
     for (const li of s.querySelectorAll('li')) {
-      const hit = li.textContent.toLowerCase().includes(q);
+      const tags = li.dataset.tags.split(' ');
+      const hit = (li.textContent.toLowerCase().includes(q) || tags.some(t => t.startsWith(q)))
+        && [...picked].every(t => tags.includes(t));
       li.hidden = !hit; any ||= hit;
     }
     s.hidden = !any;
   }
+  for (const b of document.querySelectorAll('#cloud button'))
+    b.classList.toggle('on', picked.has(b.dataset.tag));
+  history.replaceState(null, '', picked.size ? '#tag=' + [...picked].join(',') : location.pathname);
+}
+search.addEventListener('input', filter);
+document.getElementById('cloud')?.addEventListener('click', e => {
+  const t = e.target.dataset.tag;
+  if (!t) return;
+  picked.has(t) ? picked.delete(t) : picked.add(t);
+  filter();
 });
+const m = location.hash.match(/^#tag=(.+)/);
+if (m) { decodeURIComponent(m[1]).split(',').forEach(t => picked.add(t)); filter(); }
 </script>""")
     (SITE / "index.html").write_text(page("Recipes", "\n".join(body), "style.css"), encoding="utf-8")
 

@@ -37,3 +37,4 @@ parts:
 ---
 
 Subcategory: Beans and Legumes
+Tags: pork, slow-cooker, sweet, savory, warm

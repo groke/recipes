@@ -78,3 +78,4 @@ parts:
 ---
 
 Subcategory: Potatoes
+Tags: pork, oven, stovetop, savory, warm

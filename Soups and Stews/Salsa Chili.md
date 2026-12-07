@@ -49,3 +49,4 @@ parts:
 ---
 
 Subcategory: Chili
+Tags: beef, slow-cooker, stovetop, savory, spicy, warm

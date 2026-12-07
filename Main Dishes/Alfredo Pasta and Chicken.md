@@ -49,3 +49,4 @@ parts:
 ---
 
 Subcategory: Pasta
+Tags: chicken, stovetop, quick, savory, warm

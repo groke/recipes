@@ -41,3 +41,4 @@ parts:
 ---
 
 Subcategory: Cheese
+Tags: vegetarian, no-cook, savory, spicy, cold

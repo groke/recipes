@@ -53,3 +53,4 @@ parts:
 ---
 
 Subcategory: Pizza and Calzones
+Tags: vegetarian, stovetop, savory

@@ -144,3 +144,4 @@ parts:
 ---
 
 Subcategory: Cakes
+Tags: vegetarian, oven, sweet

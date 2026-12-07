@@ -48,3 +48,4 @@ parts:
 ---
 
 Subcategory: Fruit Crisps
+Tags: vegetarian, oven, sweet, warm

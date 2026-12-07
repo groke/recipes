@@ -62,3 +62,4 @@ parts:
 ---
 
 Subcategory: Pizza and Calzones
+Tags: vegetarian, oven, savory

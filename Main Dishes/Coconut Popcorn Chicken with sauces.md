@@ -101,3 +101,4 @@ parts:
 ---
 
 Subcategory: Poultry - Chicken
+Tags: chicken, oven, quick, savory, warm

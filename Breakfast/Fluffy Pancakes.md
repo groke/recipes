@@ -57,3 +57,4 @@ parts:
 ---
 
 Subcategory: Pancakes
+Tags: vegetarian, stovetop, quick, sweet, warm

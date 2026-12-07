@@ -60,3 +60,4 @@ parts:
 ---
 
 Subcategory: Potatoes
+Tags: vegetarian, instant-pot, stovetop, quick, savory, warm

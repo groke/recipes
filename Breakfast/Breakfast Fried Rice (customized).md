@@ -87,3 +87,4 @@ parts:
 ---
 
 Subcategory: Egg Dishes
+Tags: pork, stovetop, savory, warm

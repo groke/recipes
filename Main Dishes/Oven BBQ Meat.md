@@ -41,3 +41,4 @@ parts:
 ---
 
 Subcategory: Meat - Other
+Tags: chicken, beef, pork, oven, sweet, savory, warm

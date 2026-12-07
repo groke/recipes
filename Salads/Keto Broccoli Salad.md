@@ -67,3 +67,4 @@ parts:
 ---
 
 Subcategory: Vegetable Salads
+Tags: pork, stovetop, quick, savory, cold, keto

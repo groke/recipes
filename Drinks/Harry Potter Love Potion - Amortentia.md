@@ -32,3 +32,4 @@ parts:
 ---
 
 Subcategory: Punch
+Tags: vegetarian, no-cook, quick, sweet, cold

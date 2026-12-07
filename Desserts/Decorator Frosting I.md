@@ -34,3 +34,4 @@ parts:
 ---
 
 Subcategory: Dessert Sauces
+Tags: vegetarian, no-cook, quick, sweet

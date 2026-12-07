@@ -51,3 +51,4 @@ parts:
 ---
 
 Subcategory: Pies
+Tags: vegetarian, oven, quick

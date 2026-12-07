@@ -78,3 +78,4 @@ parts:
 ---
 
 Subcategory: Poultry - Chicken
+Tags: chicken, instant-pot, savory, warm

@@ -77,3 +77,4 @@ parts:
 ---
 
 Subcategory: Meat - Steaks and Chops
+Tags: beef, stovetop, fried, quick, savory, warm

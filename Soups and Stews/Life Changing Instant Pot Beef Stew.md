@@ -60,3 +60,4 @@ parts:
 ---
 
 Subcategory: Stews
+Tags: beef, instant-pot, savory, warm

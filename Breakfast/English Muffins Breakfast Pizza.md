@@ -46,3 +46,4 @@ parts:
 ---
 
 Subcategory: Egg Dishes
+Tags: pork, oven, quick, savory, warm

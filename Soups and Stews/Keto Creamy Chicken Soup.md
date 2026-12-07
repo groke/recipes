@@ -89,3 +89,4 @@ parts:
 ---
 
 Subcategory: Cream-style Soups
+Tags: chicken, stovetop, savory, warm, keto, make-ahead

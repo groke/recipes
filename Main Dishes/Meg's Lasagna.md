@@ -74,3 +74,4 @@ parts:
 ---
 
 Subcategory: Pasta
+Tags: beef, oven, stovetop, savory, warm

@@ -60,3 +60,4 @@ parts:
 ---
 
 Subcategory: Meat - Other
+Tags: pork, slow-cooker, savory, warm

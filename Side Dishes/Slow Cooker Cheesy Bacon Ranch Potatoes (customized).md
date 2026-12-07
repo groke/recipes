@@ -57,3 +57,4 @@ parts:
 ---
 
 Subcategory: Potatoes
+Tags: pork, slow-cooker, oven, savory, warm

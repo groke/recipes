@@ -48,3 +48,4 @@ parts:
 ---
 
 Subcategory: Poultry - Chicken
+Tags: chicken, oven, savory, warm

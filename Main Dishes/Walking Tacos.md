@@ -69,3 +69,4 @@ parts:
 ---
 
 Subcategory: Tacos, Burritos and Enchiladas
+Tags: beef, stovetop, quick, savory, warm

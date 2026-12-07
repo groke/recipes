@@ -64,3 +64,4 @@ parts:
 ---
 
 Subcategory: Beans and Legumes
+Tags: chicken, slow-cooker, savory, warm

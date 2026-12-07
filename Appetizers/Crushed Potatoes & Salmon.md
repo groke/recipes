@@ -106,3 +106,4 @@ parts:
 ---
 
 Subcategory: Vegetable
+Tags: seafood, oven, fried, savory, cold

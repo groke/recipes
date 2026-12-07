@@ -61,3 +61,4 @@ parts:
 ---
 
 Subcategory: Vegetable Salads
+Tags: vegetarian, no-cook, savory, cold, make-ahead

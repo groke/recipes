@@ -71,3 +71,4 @@ parts:
 ---
 
 Subcategory: Cookies and Bars
+Tags: vegetarian, oven, sweet, cold, make-ahead

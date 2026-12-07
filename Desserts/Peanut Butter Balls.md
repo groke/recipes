@@ -38,3 +38,4 @@ parts:
 ---
 
 Subcategory: Candies
+Tags: vegetarian, sweet, cold

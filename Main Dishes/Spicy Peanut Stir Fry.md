@@ -59,3 +59,4 @@ parts:
 ---
 
 Subcategory: Poultry - Chicken
+Tags: chicken, stovetop, quick, sweet, savory, warm

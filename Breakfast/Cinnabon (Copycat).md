@@ -117,3 +117,4 @@ parts:
 ---
 
 Subcategory: Baked Goods
+Tags: vegetarian, oven, sweet, warm

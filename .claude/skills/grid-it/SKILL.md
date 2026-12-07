@@ -60,10 +60,18 @@ Optional one-line description, in your own words (only if the source has one).
 ---
 
 Subcategory: Cookies and Bars
+Tags: vegetarian, oven, sweet, warm
 ````
 
 - `**Cuisine:**` is optional. `**Serves:**`, `**Prep:**`, `**Cook:**`, and `**Total:**` are always there. Use `0 min` when a time is unknown. Rising, chilling, and marinating time counts only toward Total.
 - **Wording:** for a URL, write the Directions and the description in your own words, shorter than the source, and keep every step, time, and temperature. A website's recipe text is the author's writing, so don't copy it word for word. Ingredient lists are plain facts: keep them close to the source, only tidying clutter such as doubled brackets. For pasted text, keep the user's own wording.
+- **Tags:** pick only from `TAGS` in `build_site.py`, comma-separated, on the line after Subcategory. The build rejects any other tag. Use the tags that apply:
+  - main ingredient: `chicken` (any poultry), `beef`, `pork`, `seafood`, or `vegetarian` (no meat or fish)
+  - how it's cooked: `instant-pot`, `slow-cooker`, `grill` (smoker too), `oven`, `stovetop`, `fried`, `no-cook`
+  - `quick`: ready in about 30 minutes start to finish; chilling, marinating and rising count against it
+  - taste: `sweet`, `savory`, `spicy` (only when clearly hot)
+  - served: `cold` or `warm`; skip both for spice mixes and sauces
+  - `keto` only when the recipe is low-carb by design; `make-ahead` only when it keeps, freezes or is made ahead
 - The grid holds the short, cleaned-up version of the steps.
 - Never add BigOven links. The user removed them on purpose.
 
@@ -108,6 +116,6 @@ No message body and no trailers. If the push is rejected, run `git pull` once an
 Tell the user, briefly:
 
 - the file path and its page: `site/<Category>/<Title>.html`
-- the category and subcategory you chose
+- the category, subcategory and tags you chose
 - every judgment call: ingredients you added or split, lines moved to notes, parts split for width, and wording you made up because the source gave none
 - the commit that was pushed

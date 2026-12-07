@@ -76,3 +76,4 @@ parts:
 ---
 
 Subcategory: Stir-Fries
+Tags: pork, stovetop, quick, savory, warm

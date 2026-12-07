@@ -52,3 +52,4 @@ parts:
 ---
 
 Subcategory: Slow Cooker
+Tags: beef, slow-cooker, oven, savory, warm

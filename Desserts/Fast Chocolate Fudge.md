@@ -62,3 +62,4 @@ parts:
 ---
 
 Subcategory: Chocolate
+Tags: vegetarian, stovetop, sweet, cold, make-ahead

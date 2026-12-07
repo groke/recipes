@@ -58,3 +58,4 @@ parts:
 ---
 
 Subcategory: Pies
+Tags: vegetarian, oven, stovetop, sweet

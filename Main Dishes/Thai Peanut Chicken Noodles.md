@@ -77,3 +77,4 @@ parts:
 ---
 
 Subcategory: Stir-Fries
+Tags: chicken, stovetop, quick, savory, warm

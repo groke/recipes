@@ -88,3 +88,4 @@ parts:
 ---
 
 Subcategory: Poultry - Chicken
+Tags: chicken, grill, savory, warm

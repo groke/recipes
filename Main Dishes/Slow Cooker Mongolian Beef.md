@@ -54,3 +54,4 @@ parts:
 ---
 
 Subcategory: Meat - Other
+Tags: beef, slow-cooker, sweet, savory, warm

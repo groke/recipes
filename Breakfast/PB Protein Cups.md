@@ -49,3 +49,4 @@ parts:
 ---
 
 Subcategory: Cereals
+Tags: vegetarian, no-cook, sweet, cold, make-ahead

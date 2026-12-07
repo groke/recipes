@@ -35,3 +35,4 @@ parts:
 ---
 
 Subcategory: Main Dish - Other
+Tags: beef, slow-cooker, stovetop, sweet, savory, warm

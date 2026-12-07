@@ -67,3 +67,4 @@ parts:
 ---
 
 Subcategory: Wraps and Rolls
+Tags: chicken, quick, savory, cold

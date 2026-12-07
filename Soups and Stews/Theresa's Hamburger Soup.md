@@ -61,3 +61,4 @@ parts:
 ---
 
 Subcategory: Meat and Poultry
+Tags: beef, stovetop, savory, warm

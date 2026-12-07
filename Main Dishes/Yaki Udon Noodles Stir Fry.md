@@ -90,3 +90,7 @@ parts:
       - do: Garnish
         with: [toss, green_onion, sesame]
 ```
+
+---
+
+Tags: pork, stovetop, quick, savory, warm

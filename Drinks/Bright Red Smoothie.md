@@ -32,3 +32,4 @@ parts:
 ---
 
 Subcategory: Smoothies
+Tags: vegetarian, no-cook, quick, sweet, cold

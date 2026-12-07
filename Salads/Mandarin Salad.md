@@ -88,3 +88,4 @@ parts:
 ---
 
 Subcategory: Green Salads
+Tags: vegetarian, stovetop, quick, sweet, savory, cold

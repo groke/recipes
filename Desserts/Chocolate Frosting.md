@@ -34,3 +34,4 @@ parts:
 ---
 
 Subcategory: Desserts - Other
+Tags: vegetarian, no-cook, quick, sweet

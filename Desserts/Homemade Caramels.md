@@ -66,3 +66,4 @@ parts:
 ---
 
 Subcategory: Candies
+Tags: vegetarian, stovetop, sweet, make-ahead

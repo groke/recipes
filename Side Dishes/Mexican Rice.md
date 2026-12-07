@@ -66,3 +66,4 @@ parts:
 ---
 
 Subcategory: Rice
+Tags: vegetarian, stovetop, quick, savory, warm
