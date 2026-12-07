@@ -310,7 +310,7 @@ def main():
         tabs += f'<button class="tab" data-cat="{html.escape(cat)}">{html.escape(cat)} <span class="cnt">{cat_counts[cat]}</span></button>'
     tabs += '</nav>'
     body = ['<h1 class="site-title">The Dragon Mist Cookbook</h1>',
-            f'<p class="site-sub">{len(recipes)} family recipes.</p>',
+            f'<p class="site-sub">{len(recipes)} family recipes. <a href="https://dragonmistforge.com">Tested in the forge.</a></p>',
             tabs,
             '<input id="search" type="search" placeholder="Search recipes or tags" autofocus>']
 
