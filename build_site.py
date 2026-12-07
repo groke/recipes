@@ -52,7 +52,9 @@ h1 { margin: .1rem 0 .3rem; }
 .photo { float: right; max-width: 40%; max-height: 16rem; margin: 0 0 .5rem 1rem; border-radius: 6px; }
 #search { width: 100%; font-size: 1.1rem; padding: .4rem; margin: .5rem 0; }
 section ul { columns: 2; }
+@media (max-width: 480px) { section ul { columns: 1; } }
 table.grid { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; clear: both; }
+@media (max-width: 480px) { table.grid { display: block; overflow-x: auto; font-size: .82rem; } }
 .grid caption { text-align: left; font-weight: bold; font-size: 1.1rem; padding: .3rem 0; }
 .grid td { border: 1px solid #555; padding: .3rem .5rem; vertical-align: middle; min-width: 5rem; }
 .grid td.ing, .grid td.part { min-width: 11rem; }
