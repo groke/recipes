@@ -45,6 +45,8 @@ CSS = """
 body { font: 16px/1.45 Georgia, serif; max-width: 52rem; margin: 1rem auto; padding: 0 1rem; color: #222; }
 a { color: #8a3b12; }
 h1 { margin: .1rem 0 .3rem; }
+.site-title { font-size: clamp(1.8rem, 5vw, 2.8rem); letter-spacing: -.02em; margin: .2rem 0 .1rem; color: #3a1a08; }
+.site-sub { font-size: .95rem; color: #8a6a58; margin: 0 0 .6rem; font-style: italic; }
 .nav, .footer { font-size: .85rem; color: #777; }
 .footer { clear: both; margin-top: .5rem; }
 .photo { float: right; max-width: 40%; max-height: 16rem; margin: 0 0 .5rem 1rem; border-radius: 6px; }
@@ -58,7 +60,11 @@ table.grid { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 
 .grid td.step { background: #fbf1e3; }
 .grid td.setup { background: #e8eef5; font-style: italic; }
 .tags a { display: inline-block; margin: 0 .3rem .3rem 0; padding: .05rem .5rem; border-radius: 1rem; background: #f3e6da; text-decoration: none; font-size: .85rem; }
-#cloud { text-align: center; line-height: 1.8; margin: .3rem 0 .5rem; }
+details.prose { margin-top: 1.5rem; font-size: .9rem; color: #555; }
+details.prose summary { cursor: pointer; color: #8a3b12; font-size: .9rem; }
+details.prose summary:hover { text-decoration: underline; }
+@media print { details.prose { display: none; } }
+#cloud { text-align: center; line-height: 1.2; margin: .3rem 0 .5rem; }
 #cloud button { font: inherit; color: #8a3b12; background: none; border: 1px solid transparent; border-radius: 1rem; padding: 0 .4rem; cursor: pointer; }
 #cloud button.on { background: #8a3b12; color: #fff; }
 #tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin: .4rem 0 .3rem; }
@@ -246,7 +252,7 @@ def build_recipe(md_path, failures):
         if unknown:
             failures.append((md_path, [f"unknown tags {unknown}; add them to TAGS or fix the spelling"]))
     header = re.sub(r"^!\[.*\]\(.*\)\s*$", "", header, flags=re.M)
-    body = [f'<p class="nav"><a href="../index.html">All recipes</a> › {html.escape(category)}</p>']
+    body = [f'<p class="nav"><a href="../index.html">The Dragon Mist Cookbook</a> › {html.escape(category)}</p>']
     photo = md_path.with_suffix(".jpg")
     if photo.exists():
         copy_photo(photo, SITE / "img" / category / photo.name)
@@ -268,12 +274,11 @@ def build_recipe(md_path, failures):
     if grid:
         body.append(grid_html(grid))
         sections.pop("Ingredients", None)
-        body.append('<div class="prose">')
     for name, text in sections.items():
-        heading = "Original directions" if grid and name == "Directions" else name
-        body.append(f"<h2>{html.escape(heading)}</h2>{markdown.markdown(text)}")
-    if grid:
-        body.append("</div>")
+        if grid and name == "Directions":
+            body.append(f'<details class="prose"><summary>Original directions</summary>{markdown.markdown(text)}</details>')
+        else:
+            body.append(f"<h2>{html.escape(name)}</h2>{markdown.markdown(text)}")
     body.append(f'<p class="footer">{html.escape(footer)}</p>')
 
     out = SITE / category / (md_path.stem + ".html")
@@ -297,15 +302,15 @@ def main():
             counts[t] = counts.get(t, 0) + 1
     cat_counts = {cat: sum(1 for r in recipes if r[0] == cat) for cat in categories}
 
-    body = ['<h1>Recipes</h1>',
-            '<input id="search" type="search" placeholder="Search recipes or tags" autofocus>']
-
     # Category tab bar
     tabs = '<nav id="tabs"><button class="tab on" data-cat="">All</button>'
     for cat in categories:
         tabs += f'<button class="tab" data-cat="{html.escape(cat)}">{html.escape(cat)} <span class="cnt">{cat_counts[cat]}</span></button>'
     tabs += '</nav>'
-    body.append(tabs)
+    body = ['<h1 class="site-title">The Dragon Mist Cookbook</h1>',
+            f'<p class="site-sub">{len(recipes)} family recipes.</p>',
+            tabs,
+            '<input id="search" type="search" placeholder="Search recipes or tags" autofocus>']
 
     # Tag cloud
     if counts:
@@ -366,7 +371,7 @@ document.getElementById('tabs').addEventListener('click', e => {
 const m = location.hash.match(/^#tag=(.+)/);
 if (m) { decodeURIComponent(m[1]).split(',').forEach(t => picked.add(t)); filter(); }
 </script>""")
-    (SITE / "index.html").write_text(page("Recipes", "\n".join(body), "style.css"), encoding="utf-8")
+    (SITE / "index.html").write_text(page("The Dragon Mist Cookbook", "\n".join(body), "style.css"), encoding="utf-8")
 
     grids = sum(r[3] for r in recipes)
     print(f"{len(recipes)} recipes, {grids} with a grid, {len(failures)} failed the check")
