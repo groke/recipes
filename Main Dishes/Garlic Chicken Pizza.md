@@ -8,7 +8,7 @@
 - 1 cooked chicken breast chopped
 - 1/4 pound Parmesan cheese
 - garlic powder
-- 1/2 po mozzarella cheese
+- 1/2 pound mozzarella cheese
 - red onion diced
 - 2 Tbsp butter or olive oil
 
@@ -23,6 +23,7 @@ setup:
   - Preheat oven to 425°F
 notes:
   - There is no red sauce on this pizza.
+  - The original card said "1/2 po" mozzarella; 1/2 pound (about 2 cups shredded) matches the 1/4 pound Parmesan line and similar recipes.
 parts:
   - ingredients:
       - dough: Pan pizza dough

@@ -13,7 +13,7 @@ Easy and delicious dish for when company comes.
 - 1/3 cup Italian seasoned bread crumbs (panko okay)
 - 1/3 cup grated Parmesan cheese (Kraft okay)
 - 1 egg whisked
-- 1/2 flour
+- 1/2 cup flour
 - 1 small zucchini sliced at an angle
 - 1 14 oz can Italian stewed tomatoes
 - 6 oz cooked penne pasta
@@ -39,6 +39,7 @@ setup:
 notes:
   - Flattening the thick end lets the chicken cook evenly and quickly.
   - The low oven finishes the chicken and melts the cheese while keeping the breading crisp.
+  - The original card said "1/2 flour" with no unit; 1/2 cup matches similar recipes.
 parts:
   - title: Chicken
     id: breaded

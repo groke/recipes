@@ -16,7 +16,7 @@ Cheesy potatoes with onions
 - 1 Tbsp flour
 - 1/2 cup shredded cheddar cheese
 - 1 tsp salt
-- 1/2 panko bread crumbs
+- 1/2 cup panko bread crumbs
 - 1/4 tsp pepper
 - Opt. French's fried onions
 
@@ -30,6 +30,8 @@ Cheesy potatoes with onions
 ## Grid
 
 ```yaml
+notes:
+  - The original card said "1/2 panko" with no unit; 1/2 cup matches similar recipes.
 setup:
   - Preheat oven to 400°F
 parts:
@@ -43,7 +45,7 @@ parts:
       - milk: 2 cups milk
       - cheese: 1 1/2 cups shredded cheddar cheese
       - cheese_top: 1/2 cup shredded cheddar cheese
-      - panko: 1/2 panko bread crumbs (unit not given)
+      - panko: 1/2 cup panko bread crumbs
       - fried_onions: French's fried onions (optional)
     steps:
       - id: dish
