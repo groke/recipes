@@ -42,13 +42,13 @@ TAGS = {
     "quick", "sweet", "savory", "spicy", "cold", "warm", "keto", "make-ahead",
 }
 CSS = """
-body { font: 16px/1.45 Georgia, serif; max-width: 52rem; margin: 2rem auto; padding: 0 1rem; color: #222; }
+body { font: 16px/1.45 Georgia, serif; max-width: 52rem; margin: 1rem auto; padding: 0 1rem; color: #222; }
 a { color: #8a3b12; }
-h1 { margin: .2rem 0; }
+h1 { margin: .1rem 0 .3rem; }
 .nav, .footer { font-size: .85rem; color: #777; }
-.footer { clear: both; }
+.footer { clear: both; margin-top: .5rem; }
 .photo { float: right; max-width: 40%; max-height: 16rem; margin: 0 0 .5rem 1rem; border-radius: 6px; }
-#search { width: 100%; font-size: 1.1rem; padding: .4rem; margin: 1rem 0; }
+#search { width: 100%; font-size: 1.1rem; padding: .4rem; margin: .5rem 0; }
 section ul { columns: 2; }
 table.grid { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; clear: both; }
 .grid caption { text-align: left; font-weight: bold; font-size: 1.1rem; padding: .3rem 0; }
@@ -58,10 +58,10 @@ table.grid { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 
 .grid td.step { background: #fbf1e3; }
 .grid td.setup { background: #e8eef5; font-style: italic; }
 .tags a { display: inline-block; margin: 0 .3rem .3rem 0; padding: .05rem .5rem; border-radius: 1rem; background: #f3e6da; text-decoration: none; font-size: .85rem; }
-#cloud { text-align: center; line-height: 2; margin: .5rem 0 1rem; }
+#cloud { text-align: center; line-height: 1.8; margin: .3rem 0 .5rem; }
 #cloud button { font: inherit; color: #8a3b12; background: none; border: 1px solid transparent; border-radius: 1rem; padding: 0 .4rem; cursor: pointer; }
 #cloud button.on { background: #8a3b12; color: #fff; }
-#tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1rem 0; }
+#tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin: .4rem 0 .3rem; }
 .tab { font: inherit; cursor: pointer; border: 1px solid #c9a08a; border-radius: 1.5rem; padding: .25rem .8rem; background: none; color: #8a3b12; white-space: nowrap; }
 .tab.on { background: #8a3b12; color: #fff; border-color: #8a3b12; }
 .tab:hover:not(.on) { background: #f3e6da; }
@@ -313,7 +313,7 @@ def main():
         body.append('<div id="cloud">' + " ".join(
             f'<button data-tag="{html.escape(t)}" '
             f'style="font-size:{0.85 + 1.4 * (n / most) ** 0.5:.2f}rem">'
-            f'{html.escape(t)} <span class="cnt">{n}</span></button>'
+            f'{html.escape(t)}</button>'
             for t, n in sorted(counts.items())) + "</div>")
 
     # Category sections
