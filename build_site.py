@@ -61,6 +61,11 @@ table.grid { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 
 #cloud { text-align: center; line-height: 2; margin: .5rem 0 1rem; }
 #cloud button { font: inherit; color: #8a3b12; background: none; border: 1px solid transparent; border-radius: 1rem; padding: 0 .4rem; cursor: pointer; }
 #cloud button.on { background: #8a3b12; color: #fff; }
+#tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1rem 0; }
+.tab { font: inherit; cursor: pointer; border: 1px solid #c9a08a; border-radius: 1.5rem; padding: .25rem .8rem; background: none; color: #8a3b12; white-space: nowrap; }
+.tab.on { background: #8a3b12; color: #fff; border-color: #8a3b12; }
+.tab:hover:not(.on) { background: #f3e6da; }
+.cnt { font-size: .78em; opacity: .75; }
 @media print {
   body { margin: 0; max-width: none; font-size: 11pt; }
   .nav, .footer, #search, .tags { display: none; }
@@ -285,49 +290,79 @@ def main():
         if md_path.parent.name != "site":
             recipes.append(build_recipe(md_path, failures))
 
-    body = ['<h1>Recipes</h1>',
-            '<input id="search" type="search" placeholder="Search recipes or tags" autofocus>']
+    categories = sorted({r[0] for r in recipes})
     counts = {}
     for r in recipes:
         for t in r[4]:
             counts[t] = counts.get(t, 0) + 1
+    cat_counts = {cat: sum(1 for r in recipes if r[0] == cat) for cat in categories}
+
+    body = ['<h1>Recipes</h1>',
+            '<input id="search" type="search" placeholder="Search recipes or tags" autofocus>']
+
+    # Category tab bar
+    tabs = '<nav id="tabs"><button class="tab on" data-cat="">All</button>'
+    for cat in categories:
+        tabs += f'<button class="tab" data-cat="{html.escape(cat)}">{html.escape(cat)} <span class="cnt">{cat_counts[cat]}</span></button>'
+    tabs += '</nav>'
+    body.append(tabs)
+
+    # Tag cloud
     if counts:
         most = max(counts.values())
         body.append('<div id="cloud">' + " ".join(
-            f'<button data-tag="{html.escape(t)}" title="{n} recipes" '
-            f'style="font-size:{0.85 + 1.4 * (n / most) ** 0.5:.2f}rem">{html.escape(t)}</button>'
+            f'<button data-tag="{html.escape(t)}" '
+            f'style="font-size:{0.85 + 1.4 * (n / most) ** 0.5:.2f}rem">'
+            f'{html.escape(t)} <span class="cnt">{n}</span></button>'
             for t, n in sorted(counts.items())) + "</div>")
-    for category in sorted({r[0] for r in recipes}):
-        items = "".join(f'<li data-tags="{" ".join(tags)}"><a href="{href}">{html.escape(t)}</a>'
-                        f'{" ▦" if g else ""}</li>'
+
+    # Category sections
+    for category in categories:
+        items = "".join(f'<li data-tags="{" ".join(tags)}"><a href="{href}">{html.escape(t)}</a></li>'
                         for c, t, href, g, tags in recipes if c == category)
-        body.append(f'<section><h2>{html.escape(category)}</h2><ul>{items}</ul></section>')
+        body.append(f'<section data-cat="{html.escape(category)}"><h2>{html.escape(category)}</h2><ul>{items}</ul></section>')
+
     body.append("""<script>
 const search = document.getElementById('search');
 const picked = new Set();
+let activeCat = '';
+
 function filter() {
   const q = search.value.toLowerCase();
   for (const s of document.querySelectorAll('section')) {
+    const catMatch = !activeCat || s.dataset.cat === activeCat;
     let any = false;
     for (const li of s.querySelectorAll('li')) {
-      const tags = li.dataset.tags.split(' ');
-      const hit = (li.textContent.toLowerCase().includes(q) || tags.some(t => t.startsWith(q)))
+      const tags = li.dataset.tags ? li.dataset.tags.split(' ') : [];
+      const hit = catMatch
+        && (li.textContent.toLowerCase().includes(q) || tags.some(t => t.startsWith(q)))
         && [...picked].every(t => tags.includes(t));
       li.hidden = !hit; any ||= hit;
     }
-    s.hidden = !any;
+    s.hidden = !catMatch || !any;
   }
   for (const b of document.querySelectorAll('#cloud button'))
     b.classList.toggle('on', picked.has(b.dataset.tag));
-  history.replaceState(null, '', picked.size ? '#tag=' + [...picked].join(',') : location.pathname);
+  for (const b of document.querySelectorAll('.tab'))
+    b.classList.toggle('on', b.dataset.cat === activeCat);
 }
+
 search.addEventListener('input', filter);
+
 document.getElementById('cloud')?.addEventListener('click', e => {
-  const t = e.target.dataset.tag;
+  const t = e.target.closest('button')?.dataset.tag;
   if (!t) return;
   picked.has(t) ? picked.delete(t) : picked.add(t);
   filter();
 });
+
+document.getElementById('tabs').addEventListener('click', e => {
+  const b = e.target.closest('.tab');
+  if (!b) return;
+  activeCat = b.dataset.cat;
+  filter();
+});
+
 const m = location.hash.match(/^#tag=(.+)/);
 if (m) { decodeURIComponent(m[1]).split(',').forEach(t => picked.add(t)); filter(); }
 </script>""")
