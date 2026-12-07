@@ -42,47 +42,210 @@ TAGS = {
     "quick", "sweet", "savory", "spicy", "cold", "warm", "keto", "make-ahead",
 }
 CSS = """
-body { font: 16px/1.45 Georgia, serif; max-width: 52rem; margin: 1rem auto; padding: 0 1rem; color: #222; }
-a { color: #8a3b12; }
-h1 { margin: .1rem 0 .3rem; }
-.site-title { font-size: clamp(1.8rem, 5vw, 2.8rem); letter-spacing: -.02em; margin: .2rem 0 .1rem; color: #3a1a08; }
-.site-sub { font-size: .95rem; color: #8a6a58; margin: 0 0 .6rem; font-style: italic; }
-.nav, .footer { font-size: .85rem; color: #777; }
-.footer { clear: both; margin-top: .5rem; }
-.photo { float: right; max-width: 40%; max-height: 16rem; margin: 0 0 .5rem 1rem; border-radius: 6px; }
-#search { width: 100%; font-size: 1.1rem; padding: .4rem; margin: .5rem 0; }
-section ul { columns: 2; }
+/* ── Palette & tokens ───────────────────────────────── */
+:root {
+  --charcoal:  #1e1a17;
+  --cream:     #f7f2ea;
+  --brown:     #2e1b0e;
+  --copper:    #a0522d;
+  --rust:      #8a3b12;
+  --warm-mid:  #8a6a58;
+  --chip-bg:   #ede3d8;
+  --chip-sel:  #a0522d;
+  --row-tint:  #f9f4ee;
+  --rule:      rgba(160,82,45,.30);
+  --grid-line: #d4bfae;
+  --setup-bg:  #e8eef5;
+  --step-bg:   #fdf6ed;
+  --part-bg:   #f3ede5;
+}
+
+/* ── Base ───────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  font: 16px/1.5 Georgia, 'Times New Roman', serif;
+  background: var(--cream);
+  color: var(--brown);
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 0 1rem 2rem;
+}
+a { color: var(--rust); }
+a:hover { color: var(--copper); }
+
+/* ── Masthead ───────────────────────────────────────── */
+.masthead {
+  padding: 1.2rem 0 .6rem;
+}
+.site-title {
+  font: 700 clamp(1.8rem, 5vw, 2.6rem)/1.1 Georgia, serif;
+  letter-spacing: -.02em;
+  color: var(--brown);
+  margin: 0 0 .25rem;
+}
+.site-sub {
+  font-size: .95rem;
+  color: var(--warm-mid);
+  margin: 0;
+  font-style: italic;
+}
+.site-sub a { color: var(--rust); }
+.site-sub a:hover { color: var(--copper); }
+.copper-rule {
+  height: 1.5px;
+  background: linear-gradient(90deg, var(--copper) 0%, #c8793a 40%, transparent 100%);
+  margin: .6rem 0 .7rem;
+}
+
+/* ── Search ─────────────────────────────────────────── */
+#search {
+  width: 100%;
+  font: 1rem/1.4 'Helvetica Neue', Arial, sans-serif;
+  padding: .45rem .65rem;
+  margin: 0 0 .6rem;
+  border: 1.5px solid #c4aa95;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--brown);
+  outline-offset: 2px;
+}
+#search:focus { border-color: var(--copper); outline: 2px solid rgba(160,82,45,.25); }
+
+/* ── Category tabs ──────────────────────────────────── */
+#tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  margin: 0 0 .5rem;
+}
+.tab {
+  font: .82rem/1.2 'Helvetica Neue', Arial, sans-serif;
+  cursor: pointer;
+  border: 1.5px solid #c9a08a;
+  border-radius: 2rem;
+  padding: .22rem .75rem;
+  background: none;
+  color: var(--rust);
+  white-space: nowrap;
+  transition: background .12s, color .12s;
+}
+.tab.on { background: var(--rust); color: #fff; border-color: var(--rust); }
+.tab:hover:not(.on) { background: #f0e3d4; }
+.tab:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+.cnt { font-size: .78em; opacity: .7; }
+
+/* ── Tag cloud ──────────────────────────────────────── */
+#cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem;
+  margin: 0 0 .7rem;
+  align-items: center;
+}
+#cloud button {
+  font: .82rem/1.3 'Helvetica Neue', Arial, sans-serif;
+  color: var(--rust);
+  background: var(--chip-bg);
+  border: 1.5px solid transparent;
+  border-radius: 2rem;
+  padding: .18rem .6rem;
+  cursor: pointer;
+  transition: background .12s, color .12s, border-color .12s;
+}
+#cloud button:hover { background: #e0cfc2; border-color: var(--copper); }
+#cloud button.on { background: var(--chip-sel); color: #fff; border-color: var(--chip-sel); }
+#cloud button:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+
+/* ── Recipe index sections ──────────────────────────── */
+section { margin: .6rem 0 .3rem; }
+section h2 {
+  font: 700 .95rem/1.2 'Helvetica Neue', Arial, sans-serif;
+  color: var(--brown);
+  margin: 0 0 .3rem;
+  padding-bottom: .2rem;
+  border-bottom: 1.5px solid;
+  border-image: linear-gradient(90deg, var(--copper) 0%, #c8793a 40%, transparent 100%) 1;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+section ul {
+  columns: 2;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
 @media (max-width: 480px) { section ul { columns: 1; } }
-table.grid { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .95rem; clear: both; }
-@media (max-width: 480px) { table.grid { display: block; overflow-x: auto; font-size: .82rem; } }
-.grid caption { text-align: left; font-weight: bold; font-size: 1.1rem; padding: .3rem 0; }
-.grid td { border: 1px solid #555; padding: .3rem .5rem; vertical-align: middle; min-width: 5rem; }
+section li {
+  border-bottom: 1px solid var(--rule);
+  padding: 0;
+  break-inside: avoid;
+}
+section li a {
+  display: block;
+  font: 1rem/1.3 Georgia, serif;
+  color: var(--brown);
+  text-decoration: none;
+  padding: .28rem .2rem;
+  border-radius: 3px;
+  transition: color .1s, background .1s;
+  min-height: 2.6rem;
+  display: flex;
+  align-items: center;
+}
+section li a:hover { color: var(--rust); background: rgba(160,82,45,.07); }
+
+/* ── Recipe pages ───────────────────────────────────── */
+h1 { font: 700 1.6rem/1.2 Georgia, serif; color: var(--brown); margin: .1rem 0 .3rem; }
+h2 { font: 700 1.1rem/1.3 Georgia, serif; color: var(--brown); margin: 1rem 0 .3rem; }
+.nav { font: .82rem/1.3 'Helvetica Neue', Arial, sans-serif; color: var(--warm-mid); margin-bottom: .3rem; }
+.nav a { color: var(--rust); }
+.footer { font-size: .82rem; color: var(--warm-mid); clear: both; margin-top: .8rem; }
+.photo { float: right; max-width: 40%; max-height: 16rem; margin: 0 0 .5rem 1rem; border-radius: 6px; }
+
+/* ── Tags on recipe pages ───────────────────────────── */
+.tags { display: flex; flex-wrap: wrap; gap: .3rem; margin: .3rem 0 .5rem; }
+.tags a {
+  display: inline-block;
+  padding: .15rem .55rem;
+  border-radius: 2rem;
+  background: var(--chip-bg);
+  color: var(--rust);
+  text-decoration: none;
+  font: .82rem/1.3 'Helvetica Neue', Arial, sans-serif;
+  border: 1.5px solid transparent;
+  transition: background .12s, border-color .12s;
+}
+.tags a:hover { background: #e0cfc2; border-color: var(--copper); }
+
+/* ── Grid table ─────────────────────────────────────── */
+.grid-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1rem 0; clear: both; }
+table.grid { border-collapse: collapse; width: 100%; font-size: .93rem; min-width: 28rem; }
+.grid caption { text-align: left; font: 700 1rem/1.2 Georgia, serif; padding: .2rem 0 .4rem; color: var(--brown); }
+.grid td { border: 1px solid var(--grid-line); padding: .3rem .5rem; vertical-align: middle; min-width: 5rem; }
 .grid td.ing, .grid td.part { min-width: 11rem; }
-.grid td.part { font-style: italic; background: #f3f3f3; }
-.grid td.step { background: #fbf1e3; }
-.grid td.setup { background: #e8eef5; font-style: italic; }
-.tags a { display: inline-block; margin: 0 .3rem .3rem 0; padding: .05rem .5rem; border-radius: 1rem; background: #f3e6da; text-decoration: none; font-size: .85rem; }
+.grid td.part { font-style: italic; background: var(--part-bg); }
+.grid td.step { background: var(--step-bg); }
+.grid td.setup { background: var(--setup-bg); font-style: italic; font-size: .9rem; }
+
+/* ── Original-directions disclosure ─────────────────── */
 details.prose { margin-top: 1.5rem; font-size: .9rem; color: #555; }
-details.prose summary { cursor: pointer; color: #8a3b12; font-size: .9rem; }
+details.prose summary { cursor: pointer; color: var(--rust); font-size: .9rem; font-family: 'Helvetica Neue', Arial, sans-serif; }
 details.prose summary:hover { text-decoration: underline; }
-@media print { details.prose { display: block; } details.prose summary { display: none; } }
-#cloud { text-align: center; line-height: 1.2; margin: .3rem 0 .5rem; }
-#cloud button { font: inherit; color: #8a3b12; background: none; border: 1px solid transparent; border-radius: 1rem; padding: 0 .4rem; cursor: pointer; }
-#cloud button.on { background: #8a3b12; color: #fff; }
-#tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin: .4rem 0 .3rem; }
-.tab { font: inherit; cursor: pointer; border: 1px solid #c9a08a; border-radius: 1.5rem; padding: .25rem .8rem; background: none; color: #8a3b12; white-space: nowrap; }
-.tab.on { background: #8a3b12; color: #fff; border-color: #8a3b12; }
-.tab:hover:not(.on) { background: #f3e6da; }
-.cnt { font-size: .78em; opacity: .75; }
+
+/* ── Print ──────────────────────────────────────────── */
 @media print {
-  body { margin: 0; max-width: none; font-size: 11pt; }
-  .nav, .footer, #search, .tags { display: none; }
+  body { margin: 0; max-width: none; font-size: 11pt; background: #fff; }
+  .nav, .footer, #search, #tabs, #cloud, .tags { display: none; }
+  .masthead { padding: 0; }
+  .copper-rule { display: none; }
   h1 { font-size: 18pt; }
   h2 { font-size: 13pt; margin: .4rem 0; }
   .photo { max-height: 1.3in; }
+  .grid-wrap { overflow: visible; }
   table.grid { break-inside: avoid; font-size: 10pt; margin: .4rem 0; }
   .grid td { padding: .15rem .35rem; }
-  .prose { display: none; }
+  details.prose { display: block; }
+  details.prose summary { display: none; }
   @page { margin: .5in; }
 }
 """
@@ -254,7 +417,9 @@ def build_recipe(md_path, failures):
         if unknown:
             failures.append((md_path, [f"unknown tags {unknown}; add them to TAGS or fix the spelling"]))
     header = re.sub(r"^!\[.*\]\(.*\)\s*$", "", header, flags=re.M)
-    body = [f'<p class="nav"><a href="../index.html">The Dragon Mist Cookbook</a> › {html.escape(category)}</p>']
+    body = [
+        f'<p class="nav"><a href="../index.html">The Dragon Mist Cookbook</a> › {html.escape(category)}</p>',
+    ]
     photo = md_path.with_suffix(".jpg")
     if photo.exists():
         copy_photo(photo, SITE / "img" / category / photo.name)
@@ -274,7 +439,7 @@ def build_recipe(md_path, failures):
             failures.append((md_path, errors))
             grid = None
     if grid:
-        body.append(grid_html(grid))
+        body.append(f'<div class="grid-wrap">{grid_html(grid)}</div>')
         sections.pop("Ingredients", None)
     for name, text in sections.items():
         if grid and name == "Directions":
@@ -309,19 +474,21 @@ def main():
     for cat in categories:
         tabs += f'<button class="tab" data-cat="{html.escape(cat)}">{html.escape(cat)} <span class="cnt">{cat_counts[cat]}</span></button>'
     tabs += '</nav>'
-    body = ['<h1 class="site-title">The Dragon Mist Cookbook</h1>',
-            f'<p class="site-sub">{len(recipes)} family recipes. <a href="https://dragonmistforge.com">Tested in the forge.</a></p>',
-            tabs,
-            '<input id="search" type="search" placeholder="Search recipes or tags" autofocus>']
+    body = [
+        '<header class="masthead">'
+        '<h1 class="site-title">The Dragon Mist Cookbook</h1>'
+        f'<p class="site-sub">{len(recipes)} family recipes. <a href="https://dragonmistforge.com">Tested in the forge.</a></p>'
+        '</header>',
+        '<div class="copper-rule"></div>',
+        '<input id="search" type="search" placeholder="Search recipes or tags" autofocus>',
+        tabs,
+    ]
 
-    # Tag cloud
+    # Tag cloud — evenly sized chips
     if counts:
-        most = max(counts.values())
         body.append('<div id="cloud">' + " ".join(
-            f'<button data-tag="{html.escape(t)}" '
-            f'style="font-size:{0.85 + 1.4 * (n / most) ** 0.5:.2f}rem">'
-            f'{html.escape(t)}</button>'
-            for t, n in sorted(counts.items())) + "</div>")
+            f'<button data-tag="{html.escape(t)}">{html.escape(t)}</button>'
+            for t in sorted(counts.keys())) + "</div>")
 
     # Category sections
     for category in categories:
