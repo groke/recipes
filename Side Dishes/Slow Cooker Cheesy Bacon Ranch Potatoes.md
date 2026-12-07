@@ -1,4 +1,4 @@
-# Slow Cooker Cheesy Bacon Ranch Potatoes (customized)
+# Slow Cooker Cheesy Bacon Ranch Potatoes
 
 ![Slow Cooker Cheesy Bacon Ranch Potatoes (customized)](<Slow Cooker Cheesy Bacon Ranch Potatoes (customized).jpg>)
 

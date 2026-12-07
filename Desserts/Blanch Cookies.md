@@ -1,4 +1,4 @@
-# Z Blanch Cookies
+# Blanch Cookies
 
 Passed down from Grandma's Grace Walker Maupin and Ruby June Maupin Emerson. These cookies were originally baked in a wood-burning stove.
 

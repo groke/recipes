@@ -1,4 +1,4 @@
-# IPot Chicken and Rice
+# Instant Pot Chicken and Rice
 
 Tastes like homemade Rice-a-Roni
 

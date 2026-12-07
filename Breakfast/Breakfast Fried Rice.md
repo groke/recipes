@@ -1,4 +1,4 @@
-# Breakfast Fried Rice (customized)
+# Breakfast Fried Rice
 
 ![Breakfast Fried Rice (customized)](<Breakfast Fried Rice (customized).jpg>)
 

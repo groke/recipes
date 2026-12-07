@@ -1,4 +1,4 @@
-# Tartar Sauce (customized)
+# Tartar Sauce
 
 ![Tartar Sauce (customized)](<Tartar Sauce (customized).jpg>)
 

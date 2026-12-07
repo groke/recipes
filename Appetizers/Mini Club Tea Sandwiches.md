@@ -1,4 +1,4 @@
-# Mini Club Tea Sandwiches (customized)
+# Mini Club Tea Sandwiches
 
 ![Mini Club Tea Sandwiches (customized)](<Mini Club Tea Sandwiches (customized).jpg>)
 

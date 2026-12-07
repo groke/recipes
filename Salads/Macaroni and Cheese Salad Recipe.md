@@ -1,4 +1,4 @@
-# Macaroni and Cheese Salad Recipe (customized)
+# Macaroni and Cheese Salad Recipe
 
 ![Macaroni and Cheese Salad Recipe (customized)](<Macaroni and Cheese Salad Recipe (customized).jpg>)
 
