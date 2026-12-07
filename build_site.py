@@ -63,7 +63,7 @@ table.grid { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 
 details.prose { margin-top: 1.5rem; font-size: .9rem; color: #555; }
 details.prose summary { cursor: pointer; color: #8a3b12; font-size: .9rem; }
 details.prose summary:hover { text-decoration: underline; }
-@media print { details.prose { display: none; } }
+@media print { details.prose { display: block; } details.prose summary { display: none; } }
 #cloud { text-align: center; line-height: 1.2; margin: .3rem 0 .5rem; }
 #cloud button { font: inherit; color: #8a3b12; background: none; border: 1px solid transparent; border-radius: 1rem; padding: 0 .4rem; cursor: pointer; }
 #cloud button.on { background: #8a3b12; color: #fff; }
