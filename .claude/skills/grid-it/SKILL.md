@@ -1,38 +1,27 @@
 ---
 name: grid-it
-description: Add a recipe to the D:\recipes collection and its local website, with a Cooking for Engineers style grid (tabular recipe). Takes a pasted recipe or a recipe URL, pulls the repo, writes the recipe's .md file with its grid YAML, updates README.md, rebuilds site/, then commits and pushes. Use this whenever the user pastes a recipe, shares a recipe link, or says "grid it", "add this recipe", "save this recipe", or "put this on the recipe site" — even if they don't mention the grid.
+description: Add a recipe to this recipe collection and its website, with a Cooking for Engineers style grid (tabular recipe), from a pasted recipe or a recipe URL, and push it. Use this whenever the user pastes a recipe, shares a recipe link, or says "grid it", "add this recipe", "save this recipe", or "put this on the recipe site", even if they don't mention the grid.
 ---
 
 # grid-it
 
-Turn one recipe into a `.md` file in this repo, with a grid tree, rebuild the site, and push. Run everything from the repo root (`D:\recipes`).
+One recipe becomes one `.md` file in this repo, listed in `README.md`, built into `site/`, and
+pushed on top of the latest collection.
 
-## 1. Pull
+## The finished recipe
 
-Run `git pull` first, so the new recipe lands on top of the latest collection. If the pull fails (conflict, no network, uncommitted changes in the way), tell the user what git said and stop. Don't stash, reset, or force anything.
+**Where it goes.** One of the existing top-level folders (Appetizers, Bread, Breakfast, Desserts,
+Drinks, Main Dishes, Marinades and Sauces, Other, Salads, Side Dishes, Soups and Stews), never a
+new one. The file name is the recipe title without the characters Windows forbids
+(`: / \ * ? " < > |`), like `Desserts/Lemon Bars.md`. The subcategory is one the collection
+already uses. When the category is a toss-up, pick the likeliest and say so in the report.
 
-## 2. Get the recipe
-
-- **Pasted text:** use it as given.
-- **URL:** fetch the page and read the recipe from it. Most recipe sites embed a JSON-LD `Recipe` object (`recipeIngredient`, `recipeInstructions`, `recipeYield`, `prepTime`, `cookTime`, `totalTime`, `recipeCuisine`, `image`), which is cleaner than the visible page. Keep the URL for the `**Source:**` line.
-
-If the page has no recipe, or the fetch fails, say so and stop. Don't fill in a recipe from memory.
-
-## 3. Pick the place
-
-- **Category** is one of the existing top-level folders (Appetizers, Bread, Breakfast, Desserts, Drinks, Main Dishes, Marinades and Sauces, Other, Salads, Side Dishes, Soups and Stews). Don't create new folders.
-- **Subcategory**: reuse an existing one. List them with `grep -h "^Subcategory" */*.md | sort | uniq -c`.
-- **File name** is the recipe title, e.g. `Desserts/Lemon Bars.md`. Leave out characters Windows forbids in file names (`: / \ * ? " < > |`). If a recipe with that name exists, ask the user before changing anything.
-- If the category is a toss-up, pick the likeliest and name it in your report, rather than stopping to ask.
-
-## 4. Write the .md file
-
-Match the existing files. `Main Dishes/Chicken Shawarma.md` is a good model. Layout:
+**What it looks like.** Like the existing files; `Main Dishes/Chicken Shawarma.md` is a good model:
 
 ````markdown
 # Title
 
-![Title](<Title.jpg>)          ← only if a photo is saved (step 6)
+![Title](<Title.jpg>)          ← only if a photo is saved
 
 Optional one-line description, in your own words (only if the source has one).
 
@@ -63,59 +52,65 @@ Subcategory: Cookies and Bars
 Tags: vegetarian, oven, sweet, warm
 ````
 
-- `**Cuisine:**` is optional. `**Serves:**`, `**Prep:**`, `**Cook:**`, and `**Total:**` are always there. Use `0 min` when a time is unknown. Rising, chilling, and marinating time counts only toward Total.
-- **Wording:** for a URL, write the Directions and the description in your own words, shorter than the source, and keep every step, time, and temperature. A website's recipe text is the author's writing, so don't copy it word for word. Ingredient lists are plain facts: keep them close to the source, only tidying clutter such as doubled brackets. For pasted text, keep the user's own wording.
-- **Tags:** pick only from `TAGS` in `build_site.py`, comma-separated, on the line after Subcategory. The build rejects any other tag. Use the tags that apply:
-  - main ingredient: `chicken` (any poultry), `beef`, `pork`, `seafood`, or `vegetarian` (no meat or fish)
-  - how it's cooked: `instant-pot`, `slow-cooker`, `grill` (smoker too), `oven`, `stovetop`, `fried`, `no-cook`
-  - `quick`: ready in about 30 minutes start to finish; chilling, marinating and rising count against it
+- `**Cuisine:**` is optional. `**Serves:**`, `**Prep:**`, `**Cook:**` and `**Total:**` are always
+  there, `0 min` when unknown. Rising, chilling and marinating count only toward Total.
+- **Wording.** From a URL, the Directions and description are in your own words, shorter than
+  the source, keeping every step, time and temperature: a site's recipe text is its author's
+  writing. Ingredient lists are plain facts, kept close to the source with clutter tidied. Pasted
+  text keeps the user's own wording.
+- **Tags** come only from `TAGS` in `build_site.py`, comma-separated, on the line after
+  Subcategory. Use the ones that apply:
+  - main ingredient: `chicken` (any poultry), `beef`, `pork`, `seafood`, or `vegetarian` (no
+    meat or fish)
+  - how it's cooked: `instant-pot`, `slow-cooker`, `grill` (smoker too), `oven`, `stovetop`,
+    `fried`, `no-cook`
+  - `quick`: ready in about 30 minutes start to finish, chilling, marinating and rising included
   - taste: `sweet`, `savory`, `spicy` (only when clearly hot)
-  - served: `cold` or `warm`; skip both for spice mixes and sauces
-  - `keto` only when the recipe is low-carb by design; `make-ahead` only when it keeps, freezes or is made ahead
-- The grid holds the short, cleaned-up version of the steps.
-- Never add BigOven links. The user removed them on purpose.
+  - served: `cold` or `warm`; neither for spice mixes and sauces
+  - `keto` only when low-carb by design; `make-ahead` only when it keeps, freezes or is made ahead
+- No BigOven links. The user removed them on purpose.
 
-## 5. Write the grid tree
+**The grid** holds the short, cleaned-up version of the steps. Its format is documented at the top
+of `build_site.py`; `Desserts/Oreo Balls.md` (one part) and `Main Dishes/Coconut Popcorn Chicken
+with sauces.md` (several parts and setup rows) show it in use. A good grid:
 
-The format is documented at the top of `build_site.py`. Read it, and look at the `## Grid` block in two existing recipes before writing one: `Desserts/Oreo Balls.md` (one part) and `Main Dishes/Coconut Popcorn Chicken with sauces.md` (several parts and setup rows).
+- puts preheating, greasing or lining a pan and other before-cooking work in `setup:`, with a
+  preheat row whenever the source gives a baking temperature;
+- lists each step's inputs in the order they're used, so ingredient rows come out in use order;
+- uses short imperative step text with times and temperatures in it ("Cream together", "Bake
+  375°F 8 min", "Toss to coat");
+- turns an ingredient that appears only in the directions (a garnish, a sauce item) into a row,
+  with no amount if the source gives none;
+- splits an ingredient used in two places into two rows ("3/4 cup sugar", "rest of the sugar"),
+  each feeding one step;
+- moves tips, serving ideas and background ("doubled from the original", "serve with naan") into
+  the grid's `notes:`, leaving them in Directions too;
+- gives separate components (a sauce, a glaze, a filling) their own part with an `id`, used by id
+  in a later step;
+- stays within 5 step columns, a printed page's width, by splitting a long chain at a natural
+  break into a part with an `id`.
 
-How to turn a recipe into a tree:
+`python build_site.py` checks the tags and the grid, and the recipe is done when it ends with
+`0 failed the check`.
 
-- **Setup rows:** preheating, greasing or lining a pan, and other things done before cooking go in `setup:`. If the source only gives a baking temperature, add the preheat row anyway.
-- **Steps:** each step combines its inputs. Its `with:` list sets the row order, so list inputs in the order they are used. The ingredient rows then come out in use order, whatever order the source listed them in.
-- **Step text:** short and imperative, like "Cream together", "Bake 375°F 8 min", or "Toss to coat". Put times and temperatures in the step.
-- **Hidden ingredients:** an ingredient that appears only in the directions (a garnish, a sauce item) becomes an ingredient row. Give no amount if the source gives none.
-- **Split ingredients:** if one ingredient is used in two places, split it into two rows ("3/4 cup sugar" and "rest of the sugar"). Each row feeds only one step.
-- **Tips:** sentences that are tips, serving ideas, or background ("doubled from the original", "serve with naan") go in the grid's `notes:` list, not in a step. Don't remove them from the Directions section.
-- **Parts:** separate components (a sauce, a glaze, a filling) get their own part with an `id`. The part that uses them lists that id in a step's `with:`.
-- **Width:** a table can have at most 5 step columns, because a 6th runs off a printed page. If a chain of steps is longer, split it at a natural break (dough, filling) into a part with an `id`, and finish in a part that uses it.
+## Rules
 
-## 6. Photo (URLs only)
+- Start from the latest collection. If pulling fails, tell the user what git said and stop; never
+  stash, reset or force anything.
+- From a URL, the recipe comes from the page; most sites embed a JSON-LD `Recipe` object that is
+  cleaner than the visible text. If there is no recipe or the fetch fails, say so and stop. Never
+  fill in a recipe from memory.
+- If a recipe with that name exists, ask before changing anything.
+- Ask before downloading a photo, naming the file and the site. With a yes it is saved as
+  `<Category>/<Title>.jpg`, JPEG at the original size; the build makes its own resized copy.
+- `README.md` lists the recipe under its category in alphabetical order, and the `N recipes.`
+  count goes up by one.
+- The commit holds only this recipe's files and `README.md`, never `site/`, which is generated. Its
+  message is one line in the repo's style ("Add Lemon Bars"), with no body or trailers. If the push
+  is rejected, pull once and push again; if it still fails, report what git said.
 
-If the source has a recipe photo, ask the user before downloading it. Say the file name and the site it comes from. With a yes, save it as `<Category>/<Title>.jpg` (convert to JPEG with Pillow if needed) and add the image line to the `.md`. Save the original size; the build makes its own resized copy.
+## Report
 
-## 7. README and build
-
-1. In `README.md`, add `- [Title](<Category/Title.md>)` under the category's heading, in alphabetical order, and increase the count in the `N recipes.` line by one.
-2. Run `python build_site.py`. It must end with `0 failed the check`. If the new recipe fails, read the reported problems, fix the tree, and run it again.
-
-## 8. Commit and push
-
-Commit only the files this recipe added or changed: its `.md`, its `.jpg` if any, and `README.md`. Never `git add -A`, and never commit `site/`, which is generated. Use a one-line message in the repo's style:
-
-```
-git add "Desserts/Lemon Bars.md" README.md
-git commit -m "Add Lemon Bars"
-git push
-```
-
-No message body and no trailers. If the push is rejected, run `git pull` once and push again. If it still fails, tell the user what git said and stop.
-
-## 9. Report
-
-Tell the user, briefly:
-
-- the file path and its page: `site/<Category>/<Title>.html`
-- the category, subcategory and tags you chose
-- every judgment call: ingredients you added or split, lines moved to notes, parts split for width, and wording you made up because the source gave none
-- the commit that was pushed
+Briefly: the file path and its page (`site/<Category>/<Title>.html`), the category, subcategory
+and tags, every judgment call (ingredients added or split, lines moved to notes, parts split for
+width, wording invented because the source gave none), and the commit that was pushed.
