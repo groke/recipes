@@ -1,4 +1,62 @@
-# Recipes
+# The Dragon Mist Cookbook
+
+Source repository for [The Dragon Mist Cookbook](https://dragonmistforge.com/recipes/), a collection of 187 family recipes originally exported from BigOven. Each recipe is a Markdown file with a Cooking for Engineers–style YAML `## Grid` and a `Tags:` line. `build_site.py` validates every recipe and compiles the collection into a searchable, printable static HTML/CSS site.
+
+## How it is put together
+
+- **11 category folders** (`Appetizers`, `Bread`, `Breakfast`, `Desserts`, `Drinks`, `Main Dishes`, `Marinades and Sauces`, `Other`, `Salads`, `Side Dishes`, `Soups and Stews`) hold 187 `.md` recipes and 117 companion `<Title>.jpg` photos.
+- **`build_site.py`** reads every `<Category>/*.md` file and builds `site/`:
+  - Validates each recipe's `## Grid` YAML: single root part, ordered step and part references, every ingredient/step/sub-part used once, and at most 5 step columns so tables fit a printed letter page.
+  - Validates `Tags:` against its 20-tag vocabulary (`TAGS`).
+  - Resizes companion `.jpg` photos to 800px wide into `site/img/<Category>/`.
+  - Renders `site/style.css`, printable per-recipe HTML pages (hiding the original `## Directions` prose inside `<details>` when a grid is present), and `site/index.html` with live title/tag search, category tabs, tag filter chips, and `#tag=` links.
+- **`.claude/skills/grid-it/SKILL.md`** defines the `/grid-it` Claude Code skill for adding a new recipe from pasted text or a URL, writing the Markdown and YAML grid, updating this `README.md`, checking the build, and pushing without committing `site/`.
+
+```mermaid
+flowchart LR
+  src["Category/Title.md + .jpg (manual or /grid-it)"]
+  build["python3 build_site.py (validate, resize, render site/)"]
+  sub["dragonmistforge/dragonmistforge.com (recipes-src/ submodule + build.sh)"]
+  cf["Cloudflare (dragonmistforge.com/recipes/)"]
+  src --> build --> sub --> cf
+```
+
+## Setup and usage
+
+Requires Python 3 and three packages:
+
+```bash
+pip install markdown pillow pyyaml
+```
+
+Build the static site and validate all grids and tags:
+
+```bash
+python3 build_site.py
+```
+
+The script exits non-zero if any recipe fails validation. Preview the built site locally:
+
+```bash
+python3 -m http.server -d site 8000
+```
+
+### Adding a recipe
+
+- **With Claude Code:** run `/grid-it` and paste the recipe text or a recipe URL.
+- **Manually:** add `<Category>/<Title>.md` (and an optional `<Title>.jpg`) inside one of the 11 existing category folders, add the link in alphabetical order under its category below, bump the `N recipes.` count, and run `python3 build_site.py` until it reports `0 failed the check`.
+
+Never commit `site/`. It is gitignored and rebuilt during deploy.
+
+### Publishing
+
+Push changes to this repo, then update the `recipes-src` submodule pointer in `dragonmistforge/dragonmistforge.com` and push that repo to trigger a deploy.
+
+## Interactions with other repos
+
+`dragonmistforge/dragonmistforge.com` includes this repository as a git submodule at `recipes-src/`. On Cloudflare, its `build.sh` (wired through `wrangler.toml`) runs `build_site.py` and serves the generated files at `https://dragonmistforge.com/recipes/`. The generated cookbook header links back to `https://dragonmistforge.com`.
+
+---
 
 187 recipes.
 
@@ -8,7 +66,7 @@
 - [Crostini with Thyme-Roasted Tomatoes](<Appetizers/Crostini with Thyme-Roasted Tomatoes.md>)
 - [Crushed Potatoes & Salmon](<Appetizers/Crushed Potatoes & Salmon.md>)
 - [MaLynda's Cheeseball](<Appetizers/MaLynda's Cheeseball.md>)
-- [Mini Club Tea Sandwiches (customized)](<Appetizers/Mini Club Tea Sandwiches (customized).md>)
+- [Mini Club Tea Sandwiches](<Appetizers/Mini Club Tea Sandwiches.md>)
 - [Vince's Ham-and-Cheese Croquettes](<Appetizers/Vince's Ham-and-Cheese Croquettes.md>)
 
 ## Bread
@@ -26,7 +84,7 @@
 ## Breakfast
 
 - [Baked Bacon](<Breakfast/Baked Bacon.md>)
-- [Breakfast Fried Rice (customized)](<Breakfast/Breakfast Fried Rice (customized).md>)
+- [Breakfast Fried Rice](<Breakfast/Breakfast Fried Rice.md>)
 - [Cinnabon (Copycat)](<Breakfast/Cinnabon (Copycat).md>)
 - [Crepes](<Breakfast/Crepes.md>)
 - [English Muffins Breakfast Pizza](<Breakfast/English Muffins Breakfast Pizza.md>)
@@ -44,6 +102,7 @@
 - [Almond Biscotti](<Desserts/Almond Biscotti.md>)
 - [Apple Crisp](<Desserts/Apple Crisp.md>)
 - [Bakery Soft Sugar Cookies](<Desserts/Bakery Soft Sugar Cookies.md>)
+- [Blanch Cookies](<Desserts/Blanch Cookies.md>)
 - [Blondies](<Desserts/Blondies.md>)
 - [Browned Butter Pecan Pie](<Desserts/Browned Butter Pecan Pie.md>)
 - [Caramel Gold](<Desserts/Caramel Gold.md>)
@@ -82,7 +141,6 @@
 - [Watermelon Slushie](<Desserts/Watermelon Slushie.md>)
 - [White Chocolate Chip Macadamia Nut Cookies](<Desserts/White Chocolate Chip Macadamia Nut Cookies.md>)
 - [White Chocolate Dipped Peppermint Sugar Cookies](<Desserts/White Chocolate Dipped Peppermint Sugar Cookies.md>)
-- [Z Blanch Cookies](<Desserts/Z Blanch Cookies.md>)
 
 ## Drinks
 
@@ -130,9 +188,9 @@
 - [Hawaiian BBQ Chicken Wraps](<Main Dishes/Hawaiian BBQ Chicken Wraps.md>)
 - [Hawaiian Haystacks](<Main Dishes/Hawaiian Haystacks.md>)
 - [Herb Roasted Chicken](<Main Dishes/Herb Roasted Chicken.md>)
+- [Instant Pot Chicken and Rice](<Main Dishes/Instant Pot Chicken and Rice.md>)
 - [Instant Pot Chicken Parmesan Pasta](<Main Dishes/Instant Pot Chicken Parmesan Pasta.md>)
 - [Instant Pot Spaghetti in Red Sauce](<Main Dishes/Instant Pot Spaghetti in Red Sauce.md>)
-- [IPot Chicken and Rice](<Main Dishes/IPot Chicken and Rice.md>)
 - [Italian Chicken](<Main Dishes/Italian Chicken.md>)
 - [Keto Cheesesteak Pepper Boats](<Main Dishes/Keto Cheesesteak Pepper Boats.md>)
 - [Lil Smokies with BBQ Sauce](<Main Dishes/Lil Smokies with BBQ Sauce.md>)
@@ -168,7 +226,7 @@
 - [Chick-fil-A Sauce Copycat](<Marinades and Sauces/Chick-fil-A Sauce Copycat.md>)
 - [Homemade Fry Sauce](<Marinades and Sauces/Homemade Fry Sauce.md>)
 - [Honey Mustard Sauce](<Marinades and Sauces/Honey Mustard Sauce.md>)
-- [Tartar Sauce (customized)](<Marinades and Sauces/Tartar Sauce (customized).md>)
+- [Tartar Sauce](<Marinades and Sauces/Tartar Sauce.md>)
 
 ## Other
 
@@ -182,15 +240,15 @@
 
 ## Salads
 
+- [Cafe Rio Sweet Pork Salad Assembly](<Salads/Cafe Rio Sweet Pork Salad Assembly.md>)
 - [Cilantro Ranch Dressing](<Salads/Cilantro Ranch Dressing.md>)
 - [Cucumber Tomato Salad](<Salads/Cucumber Tomato Salad.md>)
 - [Keto Broccoli Salad](<Salads/Keto Broccoli Salad.md>)
-- [Macaroni and Cheese Salad Recipe (customized)](<Salads/Macaroni and Cheese Salad Recipe (customized).md>)
+- [Macaroni and Cheese Salad Recipe](<Salads/Macaroni and Cheese Salad Recipe.md>)
 - [Mandarin Salad](<Salads/Mandarin Salad.md>)
 - [Panzanella (Bread Salad with Summer Vegetables)](<Salads/Panzanella (Bread Salad with Summer Vegetables).md>)
 - [Simple Cole Slaw Dressing](<Salads/Simple Cole Slaw Dressing.md>)
 - [Sweet Onion Salad](<Salads/Sweet Onion Salad.md>)
-- [Z Cafe Rio Sweet Pork Salad Assembly](<Salads/Z Cafe Rio Sweet Pork Salad Assembly.md>)
 
 ## Side Dishes
 
@@ -202,7 +260,7 @@
 - [Mexican Rice](<Side Dishes/Mexican Rice.md>)
 - [Prince Funeral Potatoes](<Side Dishes/Prince Funeral Potatoes.md>)
 - [Roasted Vegetables](<Side Dishes/Roasted Vegetables.md>)
-- [Slow Cooker Cheesy Bacon Ranch Potatoes (customized)](<Side Dishes/Slow Cooker Cheesy Bacon Ranch Potatoes (customized).md>)
+- [Slow Cooker Cheesy Bacon Ranch Potatoes](<Side Dishes/Slow Cooker Cheesy Bacon Ranch Potatoes.md>)
 - [Twice Baked Potatoes](<Side Dishes/Twice Baked Potatoes.md>)
 - [White Rice](<Side Dishes/White Rice.md>)
 
