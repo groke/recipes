@@ -5,7 +5,7 @@ description: Add a recipe to this recipe collection and its website, with a Cook
 
 # grid-it
 
-One recipe becomes one `.md` file in this repo, listed in `README.md`, built into `site/`, and
+One recipe becomes one `.md` file in this repo, built into `site/`, and
 pushed on top of the latest collection.
 
 ## The finished recipe
@@ -103,9 +103,7 @@ with sauces.md` (several parts and setup rows) show it in use. A good grid:
 - If a recipe with that name exists, ask before changing anything.
 - Ask before downloading a photo, naming the file and the site. With a yes it is saved as
   `<Category>/<Title>.jpg`, JPEG at the original size; the build makes its own resized copy.
-- `README.md` lists the recipe under its category in alphabetical order, and the `N recipes.`
-  count goes up by one.
-- The commit holds only this recipe's files and `README.md`, never `site/`, which is generated. Its
+- The commit holds only this recipe's files, never `site/`, which is generated. Its
   message is one line in the repo's style ("Add Lemon Bars"), with no body or trailers. If the push
   is rejected, pull once and push again; if it still fails, report what git said.
 
