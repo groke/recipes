@@ -466,6 +466,8 @@ def build_recipe(md_path, failures):
     if grid:
         body.append(f'<div class="grid-wrap">{grid_html(grid)}</div>')
         sections.pop("Ingredients", None)
+        if grid.get("notes"):
+            sections.pop("Notes", None)
     for name, text in sections.items():
         if grid and name == "Directions":
             body.append(f'<details class="prose"><summary>Original directions</summary>{markdown.markdown(text)}</details>')

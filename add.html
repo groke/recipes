@@ -497,7 +497,7 @@ function showPreview(data, keepPhoto) {
     dirs.appendChild(li);
   }
 
-  const notes = currentDraft.notes || [];
+  const notes = currentDraft.grid?.notes?.length ? [] : (currentDraft.notes || []);
   $('preview-notes').innerHTML = '';
   if (notes.length) {
     for (const n of notes) {
