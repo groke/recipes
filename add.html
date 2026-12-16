@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add Recipe — The Dragon Mist Cookbook</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.add-card {
+  background: #fff;
+  border: 1px solid var(--grid-line);
+  border-radius: 8px;
+  padding: 1rem 1.15rem;
+  margin: .8rem 0 1.2rem;
+}
+.field { margin: 0 0 .85rem; }
+.field label {
+  display: block;
+  font: 700 .85rem/1.3 'Helvetica Neue', Arial, sans-serif;
+  color: var(--brown);
+  margin: 0 0 .25rem;
+}
+.field .hint {
+  font: .8rem/1.35 'Helvetica Neue', Arial, sans-serif;
+  color: var(--warm-mid);
+  margin: .2rem 0 0;
+}
+input[type="text"], input[type="url"], input[type="password"], select, textarea {
+  width: 100%;
+  font: .95rem/1.4 'Helvetica Neue', Arial, sans-serif;
+  padding: .45rem .6rem;
+  border: 1.5px solid #c4aa95;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--brown);
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--copper);
+  outline: 2px solid rgba(160,82,45,.25);
+}
+textarea { resize: vertical; font-family: 'Helvetica Neue', Arial, sans-serif; }
+.field-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: .75rem;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  align-items: center;
+  margin-top: .75rem;
+}
+.btn {
+  font: 700 .9rem/1.2 'Helvetica Neue', Arial, sans-serif;
+  padding: .5rem 1.05rem;
+  border-radius: 6px;
+  border: 1.5px solid var(--rust);
+  background: var(--rust);
+  color: #fff;
+  cursor: pointer;
+  transition: background .12s, opacity .12s;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn:hover:not(:disabled) { background: var(--copper); border-color: var(--copper); color: #fff; }
+.btn:disabled { opacity: .55; cursor: wait; }
+.btn-secondary {
+  background: none;
+  color: var(--rust);
+  border-color: #c9a08a;
+}
+.btn-secondary:hover:not(:disabled) { background: #f0e3d4; color: var(--rust); border-color: var(--copper); }
+.msg {
+  font: .9rem/1.4 'Helvetica Neue', Arial, sans-serif;
+  padding: .65rem .85rem;
+  border-radius: 6px;
+  margin: .75rem 0;
+}
+.msg-error { background: #fdf0ed; border: 1px solid #d98a7c; color: #7a1f14; }
+.msg-info { background: var(--setup-bg); border: 1px solid #b5c6da; color: #20374d; }
+.msg-ok { background: #edf6ee; border: 1px solid #96c29b; color: #1d4a22; }
+.tag-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem;
+}
+.tag-picker button {
+  font: .82rem/1.3 'Helvetica Neue', Arial, sans-serif;
+  color: var(--rust);
+  background: var(--chip-bg);
+  border: 1.5px solid transparent;
+  border-radius: 2rem;
+  padding: .18rem .6rem;
+  cursor: pointer;
+}
+.tag-picker button.on { background: var(--chip-sel); color: #fff; border-color: var(--chip-sel); }
+.photo-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .85rem;
+  align-items: center;
+  padding: .6rem .75rem;
+  background: var(--row-tint);
+  border: 1px solid var(--grid-line);
+  border-radius: 6px;
+}
+.photo-box img {
+  max-width: 120px;
+  max-height: 90px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+.photo-box label.check {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  font: .88rem/1.3 'Helvetica Neue', Arial, sans-serif;
+  cursor: pointer;
+  margin: 0;
+}
+.photo-box input[type="checkbox"] { width: auto; }
+.calls {
+  background: var(--row-tint);
+  border-left: 3px solid var(--copper);
+  padding: .5rem .8rem;
+  margin: .75rem 0;
+  font: .88rem/1.45 'Helvetica Neue', Arial, sans-serif;
+}
+.calls ul { margin: .25rem 0 0 1.1rem; padding: 0; }
+.gate-row { display: flex; gap: .5rem; max-width: 24rem; }
+.gate-row input { flex: 1; }
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+.link-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  font: .82rem/1.3 'Helvetica Neue', Arial, sans-serif;
+  color: var(--warm-mid);
+  cursor: pointer;
+  text-decoration: underline;
+}
+.link-btn:hover { color: var(--rust); }
+.tweak-row { display: flex; gap: .5rem; margin-top: .75rem; }
+.tweak-row input { flex: 1; }
+@media (max-width: 520px) {
+  .gate-row, .tweak-row { flex-direction: column; }
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <p class="nav"><a href="index.html">The Dragon Mist Cookbook</a> › Add recipe</p>
+  <button id="lock-btn" class="link-btn" hidden>Lock</button>
+</div>
+<h1>Add a Recipe</h1>
+<div class="copper-rule"></div>
+
+<div id="error-box" class="msg msg-error" hidden></div>
+
+<section id="gate" class="add-card">
+  <form id="gate-form">
+    <div class="field">
+      <label for="passcode">Family passcode</label>
+      <div class="gate-row">
+        <input id="passcode" type="password" autocomplete="current-password" placeholder="Enter passcode" required autofocus>
+        <button id="unlock-btn" class="btn" type="submit">Unlock</button>
+      </div>
+    </div>
+  </form>
+</section>
+
+<div id="app" hidden>
+  <section id="input-section" class="add-card">
+    <form id="generate-form">
+      <div class="field">
+        <label for="recipe-url">Recipe URL</label>
+        <input id="recipe-url" type="url" placeholder="https://example.com/recipe">
+        <p class="hint">Paste a link to a recipe page, or paste the recipe text below (or both if a site blocks fetching).</p>
+      </div>
+      <div class="field">
+        <label for="recipe-text">Or paste recipe text</label>
+        <textarea id="recipe-text" rows="8" placeholder="Paste the title, ingredients, directions, and any notes..."></textarea>
+      </div>
+      <div class="field">
+        <label for="photo-file">Photo (optional)</label>
+        <input id="photo-file" type="file" accept="image/*">
+        <p class="hint">If you leave this blank and give a URL, we'll offer the recipe's photo during review.</p>
+      </div>
+      <div class="actions">
+        <button id="generate-btn" class="btn" type="submit">Build recipe grid</button>
+        <span id="generate-status" class="hint"></span>
+      </div>
+    </form>
+  </section>
+
+  <section id="preview-section" hidden>
+    <div class="add-card">
+      <h2 style="margin-top:0">Review before saving</h2>
+      <div class="field-row">
+        <div class="field">
+          <label for="edit-title">Title</label>
+          <input id="edit-title" type="text" required>
+        </div>
+        <div class="field">
+          <label for="edit-category">Category</label>
+          <select id="edit-category"></select>
+        </div>
+        <div class="field">
+          <label for="edit-subcategory">Subcategory</label>
+          <input id="edit-subcategory" type="text" list="subcat-list">
+          <datalist id="subcat-list"></datalist>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Tags</label>
+        <div id="tag-picker" class="tag-picker"></div>
+      </div>
+
+      <div id="photo-review" class="field" hidden>
+        <label>Photo</label>
+        <div class="photo-box">
+          <img id="photo-thumb" alt="Recipe photo preview" referrerpolicy="no-referrer">
+          <div>
+            <label class="check" id="photo-toggle-wrap">
+              <input id="include-photo" type="checkbox" checked>
+              <span id="photo-label">Include photo</span>
+            </label>
+            <p class="hint" id="photo-hint"></p>
+          </div>
+        </div>
+      </div>
+
+      <div id="calls-box" class="calls" hidden>
+        <strong>AI notes:</strong>
+        <ul id="calls-list"></ul>
+      </div>
+
+      <div class="tweak-row">
+        <input id="feedback-input" type="text" placeholder="Want a tweak? e.g. 'split the sauce into its own part' or 'serves 6'">
+        <button id="regen-btn" class="btn btn-secondary" type="button">Regenerate</button>
+      </div>
+
+      <div class="actions">
+        <button id="save-btn" class="btn" type="button">Save to Cookbook</button>
+        <button id="back-btn" class="btn btn-secondary" type="button">Start over</button>
+        <span id="save-status" class="hint"></span>
+      </div>
+    </div>
+
+    <article id="rendered-preview" class="add-card">
+      <h1 id="preview-title"></h1>
+      <p id="preview-desc"></p>
+      <p id="preview-meta"></p>
+      <div id="preview-grid" class="grid-wrap"></div>
+      <details class="prose" id="preview-directions-wrap">
+        <summary>Original directions</summary>
+        <ol id="preview-directions"></ol>
+      </details>
+      <div id="preview-notes-wrap" hidden>
+        <h2>Notes</h2>
+        <ul id="preview-notes"></ul>
+      </div>
+    </article>
+  </section>
+
+  <section id="done-section" class="add-card" hidden>
+    <div id="done-msg" class="msg msg-ok"></div>
+    <p id="deploy-status" class="msg msg-info"></p>
+    <div class="actions">
+      <a id="live-link" class="btn" href="#" hidden>Open recipe page</a>
+      <a id="commit-link" class="btn btn-secondary" href="#" target="_blank" rel="noopener" hidden>View commit on GitHub</a>
+      <button id="another-btn" class="btn btn-secondary" type="button">Add another recipe</button>
+    </div>
+  </section>
+</div>
+
+<script id="cookbook-meta" type="application/json">__COOKBOOK_META__</script>
+<script>
+const META = JSON.parse(document.getElementById('cookbook-meta').textContent);
+const STORAGE_KEY = 'dmc_passcode';
+
+const $ = id => document.getElementById(id);
+const errorBox = $('error-box');
+let passcode = sessionStorage.getItem(STORAGE_KEY) || '';
+let currentDraft = null;
+let uploadedPhotoBase64 = null;
+let detectedPhotoUrl = null;
+let detectedPhotoOk = false;
+let pickedTags = new Set();
+let pollTimer = null;
+
+function showError(msg) {
+  if (!msg) { errorBox.hidden = true; errorBox.textContent = ''; return; }
+  errorBox.textContent = msg;
+  errorBox.hidden = false;
+  errorBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
+function setUnlocked(unlocked) {
+  $('gate').hidden = unlocked;
+  $('app').hidden = !unlocked;
+  $('lock-btn').hidden = !unlocked;
+}
+
+async function apiPost(path, body) {
+  const res = await fetch(path, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      'X-Family-Passcode': passcode,
+    },
+    body: JSON.stringify(body),
+  });
+  const data = await res.json().catch(() => ({ error: `HTTP ${res.status}` }));
+  if (res.status === 401) {
+    sessionStorage.removeItem(STORAGE_KEY);
+    passcode = '';
+    setUnlocked(false);
+    throw new Error(data.error || 'Incorrect passcode.');
+  }
+  if (!res.ok) throw new Error(data.error || `Request failed (${res.status})`);
+  return data;
+}
+
+// Populate category select, subcategory datalist, and tag picker
+for (const cat of META.categories) {
+  const opt = document.createElement('option');
+  opt.value = cat;
+  opt.textContent = cat;
+  $('edit-category').appendChild(opt);
+}
+for (const sub of META.subcategories) {
+  const opt = document.createElement('option');
+  opt.value = sub;
+  $('subcat-list').appendChild(opt);
+}
+for (const tag of META.tags) {
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.textContent = tag;
+  btn.dataset.tag = tag;
+  btn.addEventListener('click', () => {
+    pickedTags.has(tag) ? pickedTags.delete(tag) : pickedTags.add(tag);
+    btn.classList.toggle('on', pickedTags.has(tag));
+  });
+  $('tag-picker').appendChild(btn);
+}
+
+if (passcode) setUnlocked(true);
+
+$('lock-btn').addEventListener('click', () => {
+  sessionStorage.removeItem(STORAGE_KEY);
+  passcode = '';
+  setUnlocked(false);
+  $('passcode').value = '';
+  $('passcode').focus();
+});
+
+$('gate-form').addEventListener('submit', async e => {
+  e.preventDefault();
+  showError('');
+  const val = $('passcode').value.trim();
+  if (!val) return;
+  passcode = val;
+  $('unlock-btn').disabled = true;
+  try {
+    await apiPost('/api/recipes/auth', {});
+    sessionStorage.setItem(STORAGE_KEY, passcode);
+    setUnlocked(true);
+    $('recipe-url').focus();
+  } catch (err) {
+    showError(err.message);
+  } finally {
+    $('unlock-btn').disabled = false;
+  }
+});
+
+async function fileToJpegBase64(file) {
+  const url = URL.createObjectURL(file);
+  try {
+    const img = await new Promise((resolve, reject) => {
+      const el = new Image();
+      el.onload = () => resolve(el);
+      el.onerror = () => reject(new Error('Could not read that image file.'));
+      el.src = url;
+    });
+    const maxW = 1600;
+    const scale = img.width > maxW ? maxW / img.width : 1;
+    const canvas = document.createElement('canvas');
+    canvas.width = Math.round(img.width * scale);
+    canvas.height = Math.round(img.height * scale);
+    canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+    const dataUrl = canvas.toDataURL('image/jpeg', 0.85);
+    return dataUrl.split(',')[1];
+  } finally {
+    URL.revokeObjectURL(url);
+  }
+}
+
+$('photo-file').addEventListener('change', async e => {
+  const file = e.target.files?.[0];
+  if (!file) { uploadedPhotoBase64 = null; return; }
+  showError('');
+  try {
+    uploadedPhotoBase64 = await fileToJpegBase64(file);
+  } catch (err) {
+    uploadedPhotoBase64 = null;
+    showError(err.message);
+  }
+});
+
+function updatePhotoReview() {
+  const box = $('photo-review');
+  const thumb = $('photo-thumb');
+  const chk = $('include-photo');
+  const lbl = $('photo-label');
+  const hint = $('photo-hint');
+  if (uploadedPhotoBase64) {
+    thumb.onload = null;
+    thumb.onerror = null;
+    thumb.src = 'data:image/jpeg;base64,' + uploadedPhotoBase64;
+    chk.checked = true;
+    lbl.textContent = 'Include uploaded photo';
+    hint.textContent = 'Will be saved alongside the recipe and resized for the site.';
+    box.hidden = false;
+  } else if (detectedPhotoUrl) {
+    detectedPhotoOk = false;
+    let host = detectedPhotoUrl;
+    try { host = new URL(detectedPhotoUrl).hostname; } catch {}
+    thumb.onload = () => { detectedPhotoOk = true; };
+    thumb.onerror = () => {
+      detectedPhotoOk = false;
+      chk.checked = false;
+      hint.textContent = 'Preview could not load from source site; you can still upload a photo above.';
+    };
+    thumb.src = detectedPhotoUrl;
+    chk.checked = true;
+    lbl.textContent = `Download and include photo from ${host}`;
+    hint.textContent = 'Uncheck to save the recipe without a photo.';
+    box.hidden = false;
+  } else {
+    box.hidden = true;
+  }
+}
+
+function showPreview(data, keepPhoto) {
+  currentDraft = data.recipe;
+  if (!keepPhoto || data.photoUrl) detectedPhotoUrl = data.photoUrl || null;
+  $('edit-title').value = currentDraft.title;
+  $('edit-category').value = currentDraft.category;
+  $('edit-subcategory').value = currentDraft.subcategory || '';
+
+  pickedTags = new Set(currentDraft.tags || []);
+  for (const btn of $('tag-picker').querySelectorAll('button')) {
+    btn.classList.toggle('on', pickedTags.has(btn.dataset.tag));
+  }
+
+  updatePhotoReview();
+
+  const calls = data.judgmentCalls || [];
+  if (calls.length) {
+    $('calls-list').innerHTML = '';
+    for (const c of calls) {
+      const li = document.createElement('li');
+      li.textContent = c;
+      $('calls-list').appendChild(li);
+    }
+    $('calls-box').hidden = false;
+  } else {
+    $('calls-box').hidden = true;
+  }
+
+  $('preview-title').textContent = currentDraft.title;
+  $('preview-desc').textContent = currentDraft.description || '';
+  $('preview-desc').hidden = !currentDraft.description;
+  const metaBits = [];
+  if (currentDraft.cuisine) metaBits.push(`Cuisine: ${currentDraft.cuisine}`);
+  metaBits.push(`Serves: ${currentDraft.serves || '0'}`);
+  metaBits.push(`Prep: ${currentDraft.prep || '0 min'}`);
+  metaBits.push(`Cook: ${currentDraft.cook || '0 min'}`);
+  metaBits.push(`Total: ${currentDraft.total || '0 min'}`);
+  $('preview-meta').textContent = metaBits.join(' · ');
+  $('preview-grid').innerHTML = data.gridHtml;
+
+  const dirs = $('preview-directions');
+  dirs.innerHTML = '';
+  for (const step of currentDraft.directions || []) {
+    const li = document.createElement('li');
+    li.textContent = step;
+    dirs.appendChild(li);
+  }
+
+  const notes = currentDraft.notes || [];
+  $('preview-notes').innerHTML = '';
+  if (notes.length) {
+    for (const n of notes) {
+      const li = document.createElement('li');
+      li.textContent = n;
+      $('preview-notes').appendChild(li);
+    }
+    $('preview-notes-wrap').hidden = false;
+  } else {
+    $('preview-notes-wrap').hidden = true;
+  }
+
+  $('input-section').hidden = true;
+  $('done-section').hidden = true;
+  $('preview-section').hidden = false;
+  $('feedback-input').value = '';
+}
+
+$('edit-title').addEventListener('input', e => {
+  $('preview-title').textContent = e.target.value;
+});
+
+async function runGenerate(feedback) {
+  showError('');
+  const url = $('recipe-url').value.trim();
+  const text = $('recipe-text').value.trim();
+  if (!url && !text && !feedback) {
+    showError('Paste a recipe URL or recipe text first.');
+    return;
+  }
+  const btn = feedback ? $('regen-btn') : $('generate-btn');
+  const status = feedback ? $('save-status') : $('generate-status');
+  btn.disabled = true;
+  if (feedback) $('save-btn').disabled = true;
+  status.textContent = feedback
+    ? 'Updating grid with your feedback…'
+    : 'Reading recipe and building grid (usually 10–20 seconds)…';
+  try {
+    const payload = { url: url || undefined, text: text || undefined };
+    if (feedback && currentDraft) {
+      payload.feedback = feedback;
+      payload.previousRecipe = {
+        ...currentDraft,
+        title: $('edit-title').value.trim() || currentDraft.title,
+        category: $('edit-category').value,
+        subcategory: $('edit-subcategory').value.trim(),
+        tags: [...pickedTags],
+      };
+    }
+    const data = await apiPost('/api/recipes/generate', payload);
+    showPreview(data, Boolean(feedback));
+  } catch (err) {
+    showError(err.message);
+  } finally {
+    btn.disabled = false;
+    $('save-btn').disabled = false;
+    status.textContent = '';
+  }
+}
+
+$('generate-form').addEventListener('submit', e => {
+  e.preventDefault();
+  runGenerate('');
+});
+
+$('regen-btn').addEventListener('click', () => {
+  const fb = $('feedback-input').value.trim();
+  if (!fb) { showError('Describe what you want changed before regenerating.'); return; }
+  runGenerate(fb);
+});
+
+$('back-btn').addEventListener('click', () => {
+  showError('');
+  $('preview-section').hidden = true;
+  $('input-section').hidden = false;
+});
+
+function pollLivePage(liveUrl) {
+  if (pollTimer) clearInterval(pollTimer);
+  let attempts = 0;
+  const check = async () => {
+    attempts++;
+    try {
+      const res = await fetch(liveUrl, { method: 'HEAD', cache: 'no-store' });
+      if (res.ok) {
+        clearInterval(pollTimer);
+        pollTimer = null;
+        $('deploy-status').textContent = 'Live on the site now!';
+        $('deploy-status').className = 'msg msg-ok';
+        $('live-link').hidden = false;
+        return;
+      }
+    } catch {}
+    if (attempts >= 24) {
+      clearInterval(pollTimer);
+      pollTimer = null;
+      $('deploy-status').textContent = 'Still rebuilding — try opening the recipe link in a minute.';
+      $('live-link').hidden = false;
+    }
+  };
+  pollTimer = setInterval(check, 5000);
+}
+
+$('save-btn').addEventListener('click', async () => {
+  showError('');
+  const title = $('edit-title').value.trim();
+  if (!title) { showError('Please enter a recipe title.'); return; }
+  const recipe = {
+    ...currentDraft,
+    title,
+    category: $('edit-category').value,
+    subcategory: $('edit-subcategory').value.trim() || 'Other - Misc',
+    tags: [...pickedTags],
+  };
+  const includePhoto = !$('photo-review').hidden && $('include-photo').checked;
+  const payload = { recipe };
+  if (includePhoto) {
+    if (uploadedPhotoBase64) payload.photoBase64 = uploadedPhotoBase64;
+    else if (detectedPhotoUrl) payload.photoUrl = detectedPhotoUrl;
+  }
+
+  $('save-btn').disabled = true;
+  $('regen-btn').disabled = true;
+  $('save-status').textContent = 'Saving to cookbook…';
+  try {
+    const res = await apiPost('/api/recipes/save', payload);
+    $('preview-section').hidden = true;
+    $('done-section').hidden = false;
+    $('done-msg').textContent = `Saved "${res.title}" to ${res.category}.`;
+    if (res.commitUrl) {
+      $('commit-link').href = res.commitUrl;
+      $('commit-link').hidden = false;
+    }
+    if (res.liveUrl) {
+      $('live-link').href = res.liveUrl;
+      $('live-link').hidden = !res.deployTriggered;
+    }
+    if (res.deployTriggered) {
+      $('deploy-status').className = 'msg msg-info';
+      $('deploy-status').textContent = 'Cloudflare is rebuilding the cookbook (usually 30–60 seconds). We\'ll check automatically…';
+      $('live-link').hidden = true;
+      pollLivePage(res.liveUrl);
+    } else {
+      $('deploy-status').className = 'msg msg-info';
+      $('deploy-status').textContent = res.deployWarning || 'Saved to GitHub. Site rebuild was not triggered automatically.';
+    }
+  } catch (err) {
+    showError(err.message);
+  } finally {
+    $('save-btn').disabled = false;
+    $('regen-btn').disabled = false;
+    $('save-status').textContent = '';
+  }
+});
+
+$('another-btn').addEventListener('click', () => {
+  if (pollTimer) { clearInterval(pollTimer); pollTimer = null; }
+  showError('');
+  currentDraft = null;
+  uploadedPhotoBase64 = null;
+  detectedPhotoUrl = null;
+  $('recipe-url').value = '';
+  $('recipe-text').value = '';
+  $('photo-file').value = '';
+  $('done-section').hidden = true;
+  $('preview-section').hidden = true;
+  $('input-section').hidden = false;
+  $('recipe-url').focus();
+});
+</script>
+</body>
+</html>

@@ -23,6 +23,7 @@ and must come from TAGS.
 Run: python build_site.py
 """
 import html
+import json
 import re
 import sys
 from pathlib import Path
@@ -77,6 +78,24 @@ a:hover { color: var(--copper); }
 .masthead {
   padding: 1.2rem 0 .6rem;
 }
+.masthead-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .5rem 1rem;
+}
+.add-link {
+  font: 700 .85rem/1.2 'Helvetica Neue', Arial, sans-serif;
+  color: var(--rust);
+  text-decoration: none;
+  border: 1.5px solid #c9a08a;
+  border-radius: 2rem;
+  padding: .25rem .8rem;
+  white-space: nowrap;
+  transition: background .12s, color .12s, border-color .12s;
+}
+.add-link:hover { background: var(--rust); color: #fff; border-color: var(--rust); }
 .site-title {
   font: 700 clamp(1.8rem, 5vw, 2.6rem)/1.1 Georgia, serif;
   letter-spacing: -.02em;
@@ -235,7 +254,7 @@ details.prose summary:hover { text-decoration: underline; }
 /* ── Print ──────────────────────────────────────────── */
 @media print {
   body { margin: 0; max-width: none; font-size: 11pt; background: #fff; }
-  .nav, .footer, #search, #tabs, #cloud, .tags { display: none; }
+  .nav, .footer, #search, #tabs, #cloud, .tags, .add-link { display: none; }
   .masthead { padding: 0; }
   .copper-rule { display: none; }
   h1 { font-size: 18pt; }
@@ -448,10 +467,12 @@ def build_recipe(md_path, failures):
             body.append(f"<h2>{html.escape(name)}</h2>{markdown.markdown(text)}")
     body.append(f'<p class="footer">{html.escape(footer)}</p>')
 
+    sub_match = re.search(r"^Subcategory:(.*)$", footer, flags=re.M)
+    subcategory = sub_match.group(1).strip() if sub_match else ""
     out = SITE / category / (md_path.stem + ".html")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(page(title, "\n".join(body), "../style.css"), encoding="utf-8")
-    return category, title, f"{quote(category)}/{quote(out.name)}", bool(grid), tags
+    return category, title, f"{quote(category)}/{quote(out.name)}", bool(grid), tags, subcategory
 
 
 def main():
@@ -463,6 +484,7 @@ def main():
             recipes.append(build_recipe(md_path, failures))
 
     categories = sorted({r[0] for r in recipes})
+    subcategories = sorted({r[5] for r in recipes if r[5]})
     counts = {}
     for r in recipes:
         for t in r[4]:
@@ -476,7 +498,10 @@ def main():
     tabs += '</nav>'
     body = [
         '<header class="masthead">'
+        '<div class="masthead-row">'
         '<h1 class="site-title">The Dragon Mist Cookbook</h1>'
+        '<a class="add-link" href="add.html">+ Add recipe</a>'
+        '</div>'
         f'<p class="site-sub">{len(recipes)} family recipes. <a href="https://dragonmistforge.com">Tested in the forge.</a></p>'
         '</header>',
         '<div class="copper-rule"></div>',
@@ -493,7 +518,7 @@ def main():
     # Category sections
     for category in categories:
         items = "".join(f'<li data-tags="{" ".join(tags)}"><a href="{href}">{html.escape(t)}</a></li>'
-                        for c, t, href, g, tags in recipes if c == category)
+                        for c, t, href, g, tags, _ in recipes if c == category)
         body.append(f'<section data-cat="{html.escape(category)}"><h2>{html.escape(category)}</h2><ul>{items}</ul></section>')
 
     body.append("""<script>
@@ -541,6 +566,18 @@ const m = location.hash.match(/^#tag=(.+)/);
 if (m) { decodeURIComponent(m[1]).split(',').forEach(t => picked.add(t)); filter(); }
 </script>""")
     (SITE / "index.html").write_text(page("The Dragon Mist Cookbook", "\n".join(body), "style.css"), encoding="utf-8")
+
+    add_template = ROOT / "add.html"
+    if add_template.exists():
+        meta_json = json.dumps({
+            "categories": categories,
+            "subcategories": subcategories,
+            "tags": sorted(TAGS),
+        }).replace("</", "<\\/")
+        (SITE / "add.html").write_text(
+            add_template.read_text(encoding="utf-8").replace("__COOKBOOK_META__", meta_json),
+            encoding="utf-8",
+        )
 
     grids = sum(r[3] for r in recipes)
     print(f"{len(recipes)} recipes, {grids} with a grid, {len(failures)} failed the check")
