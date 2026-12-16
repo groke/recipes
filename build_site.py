@@ -220,6 +220,7 @@ h2 { font: 700 1.1rem/1.3 Georgia, serif; color: var(--brown); margin: 1rem 0 .3
 .nav a { color: var(--rust); }
 .footer { font-size: .82rem; color: var(--warm-mid); clear: both; margin-top: .8rem; }
 .photo { float: right; max-width: 40%; max-height: 16rem; margin: 0 0 .5rem 1rem; border-radius: 6px; }
+.source { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 /* ── Tags on recipe pages ───────────────────────────── */
 .tags { display: flex; flex-wrap: wrap; gap: .3rem; margin: .3rem 0 .5rem; }
@@ -447,7 +448,12 @@ def build_recipe(md_path, failures):
     if tags:
         body.append('<p class="tags">' + "".join(
             f'<a href="../index.html#tag={quote(t)}">{html.escape(t)}</a>' for t in tags) + "</p>")
-    body.append(markdown.markdown(header))
+    header_html = re.sub(
+        r'<p>(<strong>Source:</strong>\s*<a\s+href="([^"]+)")',
+        r'<p class="source">\1 title="\2"',
+        markdown.markdown(header),
+    )
+    body.append(header_html)
 
     grid = None
     if "Grid" in sections:
